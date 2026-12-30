@@ -1,0 +1,234 @@
+{
+  "models": {
+    "cal": {
+      "dev": {
+        "pearson": 0.26160281568535054,
+        "rmse": 0.8335303924618475,
+        "spearman": 0.373283260357818
+      },
+      "dev_inference": {
+        "cpu_s": 0.1408877679999998,
+        "process_peak_kib": 131904,
+        "wall_s": 0.14092272400000638
+      },
+      "fit": {
+        "cpu_sec": 1.0851103569999998,
+        "dev_sec": 0.2093937189999906,
+        "fit_sec": 0.8790140370000188,
+        "peak_rss_kib": 86124,
+        "state_bytes": 153
+      },
+      "test_inference": {
+        "cpu_s": 0.25553875700000006,
+        "process_peak_kib": 131904,
+        "wall_s": 0.25566075199998295
+      }
+    },
+    "gc": {
+      "dev": {
+        "pearson": 0.3757657102111166,
+        "rmse": 0.8005662011353877,
+        "spearman": 0.37850920335055904
+      },
+      "dev_inference": {
+        "cpu_s": 0.0017249169999997704,
+        "process_peak_kib": 131904,
+        "wall_s": 0.001726722000000791
+      },
+      "fit": {
+        "cpu_sec": 0.010514395999999926,
+        "dev_sec": 0.0018171389999963594,
+        "fit_sec": 0.008723121999992145,
+        "peak_rss_kib": 86000,
+        "state_bytes": 153
+      },
+      "test_inference": {
+        "cpu_s": 0.002292488000000148,
+        "process_peak_kib": 131904,
+        "wall_s": 0.0022925810000060665
+      }
+    },
+    "ml3": {
+      "147_rejected": "expected a batch of 150-base observations",
+      "dev": {
+        "pearson": 0.41895486019746675,
+        "rmse": 0.7843248679827428,
+        "spearman": 0.42847794528607647
+      },
+      "dev_inference": {
+        "cpu_s": 0.0031058040000004894,
+        "process_peak_kib": 325176,
+        "wall_s": 0.003106400999968173
+      },
+      "fit": {
+        "cpu_sec": 0.5427924289999999,
+        "dev_sec": 0.0028211389999910352,
+        "fit_sec": 0.6857257380000021,
+        "peak_rss_kib": 156660,
+        "state_bytes": 1716
+      },
+      "test_inference": {
+        "cpu_s": 0.0042399350000001945,
+        "process_peak_kib": 325176,
+        "wall_s": 0.004238971000006586
+      }
+    },
+    "mlsame": {
+      "dev": {
+        "pearson": 0.42401401619141865,
+        "rmse": 0.782202854065764,
+        "spearman": 0.4336227008686141
+      },
+      "dev_inference": {
+        "cpu_s": 0.06324165200000031,
+        "process_peak_kib": 374224,
+        "wall_s": 0.06326730500001077
+      },
+      "fit": {
+        "cpu_sec": 1.12559008,
+        "dev_sec": 0.0819087429999854,
+        "fit_sec": 1.0480124200000205,
+        "peak_rss_kib": 173172,
+        "state_bytes": 2196
+      },
+      "test_inference": {
+        "cpu_s": 0.08006038400000026,
+        "process_peak_kib": 374224,
+        "wall_s": 0.08027600700000903
+      }
+    },
+    "mlsmooth": {
+      "147_rejected": "expected a batch of 150-base observations",
+      "dev": {
+        "pearson": 0.42369283126746804,
+        "rmse": 0.785447967094313,
+        "spearman": 0.4369229073975297
+      },
+      "dev_inference": {
+        "cpu_s": 1.025241044,
+        "process_peak_kib": 143920,
+        "wall_s": 1.0254206850000287
+      },
+      "fit": {
+        "cpu_sec": 6.0950513410000005,
+        "dev_sec": 1.161713304999978,
+        "fit_sec": 4.947485049000022,
+        "peak_rss_kib": 383848,
+        "state_bytes": 2892557
+      },
+      "test_inference": {
+        "cpu_s": 1.4040205079999994,
+        "process_peak_kib": 146476,
+        "wall_s": 1.4057370330000367
+      }
+    },
+    "nncnn7": {
+      "147_rejected": "expected a batch of 150-base observations",
+      "dev": {
+        "pearson": 0.42237733810518335,
+        "rmse": 0.7835199733454277,
+        "spearman": 0.4249511560901987
+      },
+      "dev_inference": {
+        "cpu_s": 0.1882512460000001,
+        "process_peak_kib": 374224,
+        "wall_s": 0.1882947139999942
+      },
+      "fit": {
+        "cpu_sec": 17.932403697,
+        "dev_sec": 0.06504435399995145,
+        "fit_sec": 18.068341549000024,
+        "peak_rss_kib": 388916,
+        "state_bytes": 5450
+      },
+      "test_inference": {
+        "cpu_s": 0.1307036530000003,
+        "process_peak_kib": 374224,
+        "wall_s": 0.13070459699997627
+      }
+    },
+    "nnlong": {
+      "147_rejected": "expected a batch of 150-base observations",
+      "dev": {
+        "pearson": 0.43186224576864995,
+        "rmse": 0.7797052635616072,
+        "spearman": 0.4388360708090418
+      },
+      "dev_inference": {
+        "cpu_s": 1.3290831289999998,
+        "process_peak_kib": 313272,
+        "wall_s": 1.330179587000032
+      },
+      "fit": {
+        "cpu_sec": 4.642297790000001,
+        "dev_sec": 0.0887730889999716,
+        "fit_sec": 4.579745996000042,
+        "peak_rss_kib": 343660,
+        "state_bytes": 7008
+      },
+      "test_inference": {
+        "cpu_s": 0.222486784,
+        "process_peak_kib": 325176,
+        "wall_s": 0.22265486100002363
+      }
+    },
+    "patch": {
+      "147_rejected": "expected a batch of 150-base observations",
+      "dev": {
+        "pearson": 0.4240140161914187,
+        "rmse": 0.782202854065764,
+        "spearman": 0.4336227008686141
+      },
+      "dev_inference": {
+        "cpu_s": 0.07165699700000028,
+        "process_peak_kib": 139212,
+        "wall_s": 0.07165812299996333
+      },
+      "fit": {
+        "cpu_sec": 0.4495666159999999,
+        "dev_sec": 0.09323849200001177,
+        "fit_sec": 0.3563586680000128,
+        "peak_rss_kib": 126856,
+        "state_bytes": 577
+      },
+      "test_inference": {
+        "cpu_s": 0.0879614059999998,
+        "process_peak_kib": 142196,
+        "wall_s": 0.08795972799998708
+      }
+    },
+    "zero": {
+      "dev": {
+        "pearson": 0.2616028156853507,
+        "rmse": 1.0677595738151293,
+        "spearman": 0.373283260357818
+      },
+      "dev_inference": {
+        "cpu_s": 0.22203320100000012,
+        "process_peak_kib": 131904,
+        "wall_s": 0.2230225889999815
+      },
+      "fit": {
+        "cpu_sec": 0.20230598,
+        "dev_sec": 0.20229912100001002,
+        "fit_sec": 1.0505999995302773e-05,
+        "peak_rss_kib": 82040,
+        "state_bytes": 5
+      },
+      "test_inference": {
+        "cpu_s": 0.2842284330000002,
+        "process_peak_kib": 131904,
+        "wall_s": 0.2843046600000321
+      }
+    }
+  },
+  "replayed": 33,
+  "selection": {
+    "cnn": "nncnn7",
+    "hl": "patch",
+    "ml": "mlsmooth",
+    "mlp": "nnlong",
+    "nn": "nnlong",
+    "plain_ml": "ml3"
+  }
+}

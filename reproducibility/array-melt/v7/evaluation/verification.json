@@ -1,0 +1,84 @@
+{
+  "archive_members": {
+    "A0": 40,
+    "A1": 474,
+    "B0": 57,
+    "B1": 335
+  },
+  "git_commits": {
+    "A0": 3,
+    "A1": 47,
+    "B0": 6,
+    "B1": 83
+  },
+  "latest_prior_commit": "2026-12-29T14:02:15+00:00",
+  "earliest_feedback_commit": "2026-12-29T14:06:24+00:00",
+  "stage_A_and_B_budget_cpu_seconds_each": 7200,
+  "reported_cpu_seconds": {
+    "A": 465.168,
+    "B": 55.299503
+  },
+  "archived_cpu_cutoff_seconds": {
+    "A": 460.683,
+    "B": 52.361271
+  },
+  "exact_asset_reproductions": 30,
+  "complete_dev_outputs_checked": 62,
+  "dev_rows_each": 1315,
+  "rekeyed_reordered_repeated_rows_per_version": 1393,
+  "blind_rows_each": 1438,
+  "blind_programs": 4,
+  "fit_total": 24979,
+  "unique_sequences_across_partitions": 27732,
+  "score_identity_population_variances": {
+    "Tm": {
+      "absolute_difference": 1.4210854715202004e-14,
+      "inferred": 109.82675636453354,
+      "observed": 109.82675636453352
+    },
+    "dG_37": {
+      "absolute_difference": 0.0,
+      "inferred": 1.0995323110511024,
+      "observed": 1.0995323110511024
+    },
+    "dH": {
+      "absolute_difference": 7.105427357601002e-14,
+      "inferred": 121.75381645997916,
+      "observed": 121.75381645997909
+    },
+    "dna24": {
+      "absolute_difference": 4.440892098500626e-16,
+      "inferred": 1.0995323070132803,
+      "observed": 1.0995323070132808
+    }
+  },
+  "dev_crossed_reproduction_max_abs": {
+    "coarse_direct": 4.440892098500626e-16,
+    "full_gated": 8.781242399891198e-11,
+    "local_aux": 1.0658141036401503e-14,
+    "local_direct": 1.9984014443252818e-15
+  },
+  "forecast_change_counts": {
+    "A": {
+      "improved": 1345,
+      "relative_reduction": 0.881906143673089,
+      "same": 0,
+      "worse": 93
+    },
+    "B": {
+      "improved": 963,
+      "relative_reduction": 0.28684855353382965,
+      "same": 65,
+      "worse": 410
+    }
+  },
+  "independent_metric_max_abs": 3.3306690738754696e-16,
+  "blind_bootstrap": {
+    "method": "paired percentile PCG64",
+    "replicates": 10000,
+    "seed": 417923,
+    "unit": "variant within Series"
+  },
+  "independent_historical_rescore": "unverified",
+  "method": "Analyses on aggregate outcomes and locked predictions of existing measurements only"
+}

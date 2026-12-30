@@ -1,0 +1,82 @@
+{
+  "sha": "f27fb1f61a7e835a1c05aa7fd3c2ea9fbbdf8508",
+  "siblings": [
+    {
+      "lfs": {
+        "sha256": "ac9aa702ef30cb3767c8204f82455d4522ca56b9973e6c133e119ceafb05d33c"
+      },
+      "rfilename": "AlphaFold_model_PDBs/data/train-00000-of-00001.parquet",
+      "size": 22129369
+    },
+    {
+      "lfs": {
+        "sha256": "9b3ea8204974ee80084990a4bd3a187e59cb0192044cd981cbe33467cbb261c3"
+      },
+      "rfilename": "dataset1/data/train-00000-of-00002.parquet",
+      "size": 286070300
+    },
+    {
+      "lfs": {
+        "sha256": "8c2048d6879419d95e38fb954591ead68d43aed4b4ddd12432be7b2b524a9b2d"
+      },
+      "rfilename": "dataset1/data/train-00001-of-00002.parquet",
+      "size": 276317701
+    },
+    {
+      "lfs": {
+        "sha256": "407c0d310ec4018de1ec69dfaa68decd06176ce077136c32f6661e728ff0bd9b"
+      },
+      "rfilename": "dataset2/data/train-00000-of-00002.parquet",
+      "size": 148383792
+    },
+    {
+      "lfs": {
+        "sha256": "04ada6ee2b4873432731e4c00d62156c335bcb77b77c44daf7d8cea5c88dc7be"
+      },
+      "rfilename": "dataset2/data/train-00001-of-00002.parquet",
+      "size": 143104796
+    },
+    {
+      "lfs": {
+        "sha256": "02b805b7cecb2d895dabf249d9699745a6bd1161981c422302b7062267cbe14d"
+      },
+      "rfilename": "dataset3/data/train-00000-of-00001.parquet",
+      "size": 233585731
+    },
+    {
+      "lfs": {
+        "sha256": "3563237017dd58e5227baf640ce2f86ae8939e8ef48036afcd403241b0236dea"
+      },
+      "rfilename": "dataset3_single/data/test-00000-of-00001.parquet",
+      "size": 15536868
+    },
+    {
+      "lfs": {
+        "sha256": "7813eb2d9267403c126760d6197991a700fe994f0cb66275bbb7938d491895bf"
+      },
+      "rfilename": "dataset3_single/data/train-00000-of-00003.parquet",
+      "size": 39774719
+    },
+    {
+      "lfs": {
+        "sha256": "a353fcb69c74a46b5a80e3c34df6a6ee69d9d5f916b02c0cd4a1fa0ce8506f7e"
+      },
+      "rfilename": "dataset3_single/data/train-00001-of-00003.parquet",
+      "size": 41244133
+    },
+    {
+      "lfs": {
+        "sha256": "e92364102ba5554ac1fd7e87a564694a340e89c4de371042eec89036e049c073"
+      },
+      "rfilename": "dataset3_single/data/train-00002-of-00003.parquet",
+      "size": 39979841
+    },
+    {
+      "lfs": {
+        "sha256": "c51cff015dd7e59245c688c5e5742789d5173acd7b7a069d5e043ad5bf032022"
+      },
+      "rfilename": "dataset3_single/data/val-00000-of-00001.parquet",
+      "size": 14913421
+    }
+  ]
+}

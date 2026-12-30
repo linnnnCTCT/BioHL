@@ -1,0 +1,21 @@
+def calculate(ds,z,ys):
+    # One single() per distinct (method, chain). All interval and panel summaries reuse these records.
+    by={}
+    scores={}
+    for k,p in z.items():
+        rows=ds['panel'] if k=='D' else ds['test']+(ds['dev'] if k in NAMES else [])
+        by[k]={x['id']:score.single(x,ys,p) for x in rows}
+        scores[k]={}
+        for scope in (('panel',) if k=='D' else ('test','panel','dev')):
+            if k in ('E0','E1') and scope=='dev':
+                # Existing sealed DEV results are reused, never rescored.
+                s=state(0 if k=='E0' else 15)[1]
+            else:
+                s=score.summary([by[k][x['id']] for x in ds[scope]],True)
+            require((s['chains'],s['groups'],s['n'])==SIZES[scope] and s['valid']==s['chains'],'counts')
+            scores[k][scope]=s
+    pairs={}
+    for a,b in [('E1','E0'),('D','E0'),('D','E1')]+[(k,u) for k in ('D','E0','E1') for u in NAMES]:
+        pairs[a+'-minus-'+b]={sc:paired_items(ds[sc],by[a],by[b]) for sc in (('panel',) if a=='D' else ('test','panel'))}
+    require(len(pairs)==18 and sum(map(len,pairs.values()))==29,'comparison inventory')
+    return scores,pairs

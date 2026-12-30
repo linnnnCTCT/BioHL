@@ -1,0 +1,974 @@
+[
+  {
+    "batch": 1,
+    "leader": 5,
+    "ap": 0.21889586096993127,
+    "pooled": {
+      "n": 6540,
+      "p": 286,
+      "top1": 66,
+      "high_FP": 33,
+      "bottom_FN": 72,
+      "missed_at_P": 204,
+      "hits_top100": 47
+    },
+    "block": {
+      "1": {
+        "n": 1273,
+        "p": 27,
+        "top1": 15,
+        "high_FP": 9,
+        "bottom_FN": 2,
+        "missed_at_P": 15,
+        "hits_top100": 6
+      },
+      "3": {
+        "n": 1166,
+        "p": 63,
+        "top1": 10,
+        "high_FP": 4,
+        "bottom_FN": 14,
+        "missed_at_P": 48,
+        "hits_top100": 8
+      },
+      "7": {
+        "n": 229,
+        "p": 19,
+        "top1": 3,
+        "high_FP": 1,
+        "bottom_FN": 11,
+        "missed_at_P": 15,
+        "hits_top100": 3
+      },
+      "8": {
+        "n": 1549,
+        "p": 83,
+        "top1": 18,
+        "high_FP": 9,
+        "bottom_FN": 20,
+        "missed_at_P": 61,
+        "hits_top100": 12
+      },
+      "12": {
+        "n": 517,
+        "p": 18,
+        "top1": 5,
+        "high_FP": 2,
+        "bottom_FN": 1,
+        "missed_at_P": 9,
+        "hits_top100": 4
+      },
+      "17": {
+        "n": 1806,
+        "p": 76,
+        "top1": 15,
+        "high_FP": 8,
+        "bottom_FN": 24,
+        "missed_at_P": 56,
+        "hits_top100": 14
+      }
+    },
+    "summaries": {
+      "loss_D": {
+        "n": 1487,
+        "p": 80,
+        "top1": 31,
+        "high_FP": 14,
+        "bottom_FN": 21,
+        "missed_at_P": 49,
+        "hits_top100": 21
+      },
+      "new_D": {
+        "n": 1906,
+        "p": 68,
+        "top1": 6,
+        "high_FP": 3,
+        "bottom_FN": 20,
+        "missed_at_P": 54,
+        "hits_top100": 4
+      },
+      "strong_loss_D": {
+        "n": 82,
+        "p": 23,
+        "top1": 27,
+        "high_FP": 12,
+        "bottom_FN": 1,
+        "missed_at_P": 3,
+        "hits_top100": 17
+      },
+      "weakens_D": {
+        "n": 251,
+        "p": 36,
+        "top1": 18,
+        "high_FP": 12,
+        "bottom_FN": 2,
+        "missed_at_P": 6,
+        "hits_top100": 16
+      },
+      "loss_A": {
+        "n": 1596,
+        "p": 70,
+        "top1": 28,
+        "high_FP": 11,
+        "bottom_FN": 14,
+        "missed_at_P": 39,
+        "hits_top100": 21
+      },
+      "new_A": {
+        "n": 1630,
+        "p": 77,
+        "top1": 14,
+        "high_FP": 9,
+        "bottom_FN": 21,
+        "missed_at_P": 51,
+        "hits_top100": 13
+      },
+      "strong_loss_A": {
+        "n": 200,
+        "p": 22,
+        "top1": 20,
+        "high_FP": 7,
+        "bottom_FN": 2,
+        "missed_at_P": 7,
+        "hits_top100": 14
+      },
+      "weakens_A": {
+        "n": 372,
+        "p": 23,
+        "top1": 6,
+        "high_FP": 5,
+        "bottom_FN": 2,
+        "missed_at_P": 17,
+        "hits_top100": 2
+      },
+      "transition": {
+        "n": 4536,
+        "p": 193,
+        "top1": 45,
+        "high_FP": 20,
+        "bottom_FN": 57,
+        "missed_at_P": 140,
+        "hits_top100": 36
+      },
+      "no_core_change": {
+        "n": 1408,
+        "p": 61,
+        "top1": 4,
+        "high_FP": 3,
+        "bottom_FN": 12,
+        "missed_at_P": 50,
+        "hits_top100": 3
+      }
+    }
+  },
+  {
+    "batch": 2,
+    "leader": 10,
+    "ap": 0.2528577463021857,
+    "pooled": {
+      "n": 6540,
+      "p": 286,
+      "top1": 66,
+      "high_FP": 28,
+      "bottom_FN": 75,
+      "missed_at_P": 191,
+      "hits_top100": 45
+    },
+    "block": {
+      "1": {
+        "n": 1273,
+        "p": 27,
+        "top1": 13,
+        "high_FP": 6,
+        "bottom_FN": 3,
+        "missed_at_P": 14,
+        "hits_top100": 7
+      },
+      "3": {
+        "n": 1166,
+        "p": 63,
+        "top1": 6,
+        "high_FP": 0,
+        "bottom_FN": 17,
+        "missed_at_P": 48,
+        "hits_top100": 6
+      },
+      "7": {
+        "n": 229,
+        "p": 19,
+        "top1": 1,
+        "high_FP": 0,
+        "bottom_FN": 6,
+        "missed_at_P": 15,
+        "hits_top100": 2
+      },
+      "8": {
+        "n": 1549,
+        "p": 83,
+        "top1": 16,
+        "high_FP": 6,
+        "bottom_FN": 23,
+        "missed_at_P": 54,
+        "hits_top100": 12
+      },
+      "12": {
+        "n": 517,
+        "p": 18,
+        "top1": 5,
+        "high_FP": 2,
+        "bottom_FN": 0,
+        "missed_at_P": 10,
+        "hits_top100": 3
+      },
+      "17": {
+        "n": 1806,
+        "p": 76,
+        "top1": 25,
+        "high_FP": 14,
+        "bottom_FN": 26,
+        "missed_at_P": 50,
+        "hits_top100": 15
+      }
+    },
+    "summaries": {
+      "loss_D": {
+        "n": 1487,
+        "p": 80,
+        "top1": 28,
+        "high_FP": 10,
+        "bottom_FN": 17,
+        "missed_at_P": 44,
+        "hits_top100": 18
+      },
+      "new_D": {
+        "n": 1906,
+        "p": 68,
+        "top1": 8,
+        "high_FP": 5,
+        "bottom_FN": 18,
+        "missed_at_P": 52,
+        "hits_top100": 3
+      },
+      "strong_loss_D": {
+        "n": 82,
+        "p": 23,
+        "top1": 24,
+        "high_FP": 7,
+        "bottom_FN": 1,
+        "missed_at_P": 1,
+        "hits_top100": 17
+      },
+      "weakens_D": {
+        "n": 251,
+        "p": 36,
+        "top1": 18,
+        "high_FP": 11,
+        "bottom_FN": 4,
+        "missed_at_P": 8,
+        "hits_top100": 13
+      },
+      "loss_A": {
+        "n": 1596,
+        "p": 70,
+        "top1": 22,
+        "high_FP": 6,
+        "bottom_FN": 14,
+        "missed_at_P": 37,
+        "hits_top100": 17
+      },
+      "new_A": {
+        "n": 1630,
+        "p": 77,
+        "top1": 17,
+        "high_FP": 10,
+        "bottom_FN": 23,
+        "missed_at_P": 49,
+        "hits_top100": 11
+      },
+      "strong_loss_A": {
+        "n": 200,
+        "p": 22,
+        "top1": 20,
+        "high_FP": 5,
+        "bottom_FN": 1,
+        "missed_at_P": 5,
+        "hits_top100": 16
+      },
+      "weakens_A": {
+        "n": 372,
+        "p": 23,
+        "top1": 8,
+        "high_FP": 7,
+        "bottom_FN": 5,
+        "missed_at_P": 11,
+        "hits_top100": 2
+      },
+      "transition": {
+        "n": 4536,
+        "p": 193,
+        "top1": 42,
+        "high_FP": 14,
+        "bottom_FN": 53,
+        "missed_at_P": 134,
+        "hits_top100": 33
+      },
+      "no_core_change": {
+        "n": 1408,
+        "p": 61,
+        "top1": 9,
+        "high_FP": 5,
+        "bottom_FN": 17,
+        "missed_at_P": 46,
+        "hits_top100": 6
+      }
+    }
+  },
+  {
+    "batch": 3,
+    "leader": 14,
+    "ap": 0.29010813901901084,
+    "pooled": {
+      "n": 6540,
+      "p": 286,
+      "top1": 66,
+      "high_FP": 27,
+      "bottom_FN": 69,
+      "missed_at_P": 180,
+      "hits_top100": 55
+    },
+    "block": {
+      "1": {
+        "n": 1273,
+        "p": 27,
+        "top1": 17,
+        "high_FP": 8,
+        "bottom_FN": 4,
+        "missed_at_P": 12,
+        "hits_top100": 10
+      },
+      "3": {
+        "n": 1166,
+        "p": 63,
+        "top1": 7,
+        "high_FP": 1,
+        "bottom_FN": 15,
+        "missed_at_P": 46,
+        "hits_top100": 10
+      },
+      "7": {
+        "n": 229,
+        "p": 19,
+        "top1": 2,
+        "high_FP": 1,
+        "bottom_FN": 7,
+        "missed_at_P": 13,
+        "hits_top100": 2
+      },
+      "8": {
+        "n": 1549,
+        "p": 83,
+        "top1": 11,
+        "high_FP": 2,
+        "bottom_FN": 21,
+        "missed_at_P": 50,
+        "hits_top100": 12
+      },
+      "12": {
+        "n": 517,
+        "p": 18,
+        "top1": 4,
+        "high_FP": 1,
+        "bottom_FN": 0,
+        "missed_at_P": 9,
+        "hits_top100": 4
+      },
+      "17": {
+        "n": 1806,
+        "p": 76,
+        "top1": 25,
+        "high_FP": 14,
+        "bottom_FN": 22,
+        "missed_at_P": 50,
+        "hits_top100": 17
+      }
+    },
+    "summaries": {
+      "loss_D": {
+        "n": 1487,
+        "p": 80,
+        "top1": 30,
+        "high_FP": 11,
+        "bottom_FN": 18,
+        "missed_at_P": 42,
+        "hits_top100": 25
+      },
+      "new_D": {
+        "n": 1906,
+        "p": 68,
+        "top1": 7,
+        "high_FP": 2,
+        "bottom_FN": 16,
+        "missed_at_P": 45,
+        "hits_top100": 10
+      },
+      "strong_loss_D": {
+        "n": 82,
+        "p": 23,
+        "top1": 22,
+        "high_FP": 5,
+        "bottom_FN": 1,
+        "missed_at_P": 1,
+        "hits_top100": 18
+      },
+      "weakens_D": {
+        "n": 251,
+        "p": 36,
+        "top1": 22,
+        "high_FP": 14,
+        "bottom_FN": 6,
+        "missed_at_P": 8,
+        "hits_top100": 14
+      },
+      "loss_A": {
+        "n": 1596,
+        "p": 70,
+        "top1": 27,
+        "high_FP": 8,
+        "bottom_FN": 13,
+        "missed_at_P": 34,
+        "hits_top100": 25
+      },
+      "new_A": {
+        "n": 1630,
+        "p": 77,
+        "top1": 11,
+        "high_FP": 5,
+        "bottom_FN": 22,
+        "missed_at_P": 44,
+        "hits_top100": 12
+      },
+      "strong_loss_A": {
+        "n": 200,
+        "p": 22,
+        "top1": 17,
+        "high_FP": 2,
+        "bottom_FN": 1,
+        "missed_at_P": 4,
+        "hits_top100": 16
+      },
+      "weakens_A": {
+        "n": 372,
+        "p": 23,
+        "top1": 7,
+        "high_FP": 6,
+        "bottom_FN": 4,
+        "missed_at_P": 8,
+        "hits_top100": 6
+      },
+      "transition": {
+        "n": 4536,
+        "p": 193,
+        "top1": 38,
+        "high_FP": 12,
+        "bottom_FN": 50,
+        "missed_at_P": 131,
+        "hits_top100": 35
+      },
+      "no_core_change": {
+        "n": 1408,
+        "p": 61,
+        "top1": 9,
+        "high_FP": 5,
+        "bottom_FN": 15,
+        "missed_at_P": 46,
+        "hits_top100": 6
+      }
+    }
+  },
+  {
+    "batch": 4,
+    "leader": 20,
+    "ap": 0.28410379049557327,
+    "pooled": {
+      "n": 6540,
+      "p": 286,
+      "top1": 66,
+      "high_FP": 27,
+      "bottom_FN": 46,
+      "missed_at_P": 193,
+      "hits_top100": 54
+    },
+    "block": {
+      "1": {
+        "n": 1273,
+        "p": 27,
+        "top1": 18,
+        "high_FP": 7,
+        "bottom_FN": 3,
+        "missed_at_P": 10,
+        "hits_top100": 13
+      },
+      "3": {
+        "n": 1166,
+        "p": 63,
+        "top1": 8,
+        "high_FP": 2,
+        "bottom_FN": 7,
+        "missed_at_P": 47,
+        "hits_top100": 8
+      },
+      "7": {
+        "n": 229,
+        "p": 19,
+        "top1": 2,
+        "high_FP": 1,
+        "bottom_FN": 1,
+        "missed_at_P": 15,
+        "hits_top100": 3
+      },
+      "8": {
+        "n": 1549,
+        "p": 83,
+        "top1": 14,
+        "high_FP": 5,
+        "bottom_FN": 15,
+        "missed_at_P": 57,
+        "hits_top100": 12
+      },
+      "12": {
+        "n": 517,
+        "p": 18,
+        "top1": 5,
+        "high_FP": 2,
+        "bottom_FN": 2,
+        "missed_at_P": 8,
+        "hits_top100": 5
+      },
+      "17": {
+        "n": 1806,
+        "p": 76,
+        "top1": 19,
+        "high_FP": 10,
+        "bottom_FN": 18,
+        "missed_at_P": 56,
+        "hits_top100": 13
+      }
+    },
+    "summaries": {
+      "loss_D": {
+        "n": 1487,
+        "p": 80,
+        "top1": 28,
+        "high_FP": 8,
+        "bottom_FN": 13,
+        "missed_at_P": 47,
+        "hits_top100": 22
+      },
+      "new_D": {
+        "n": 1906,
+        "p": 68,
+        "top1": 7,
+        "high_FP": 1,
+        "bottom_FN": 8,
+        "missed_at_P": 47,
+        "hits_top100": 9
+      },
+      "strong_loss_D": {
+        "n": 82,
+        "p": 23,
+        "top1": 20,
+        "high_FP": 4,
+        "bottom_FN": 1,
+        "missed_at_P": 4,
+        "hits_top100": 16
+      },
+      "weakens_D": {
+        "n": 251,
+        "p": 36,
+        "top1": 23,
+        "high_FP": 15,
+        "bottom_FN": 2,
+        "missed_at_P": 10,
+        "hits_top100": 16
+      },
+      "loss_A": {
+        "n": 1596,
+        "p": 70,
+        "top1": 29,
+        "high_FP": 10,
+        "bottom_FN": 4,
+        "missed_at_P": 36,
+        "hits_top100": 23
+      },
+      "new_A": {
+        "n": 1630,
+        "p": 77,
+        "top1": 18,
+        "high_FP": 9,
+        "bottom_FN": 13,
+        "missed_at_P": 46,
+        "hits_top100": 12
+      },
+      "strong_loss_A": {
+        "n": 200,
+        "p": 22,
+        "top1": 16,
+        "high_FP": 2,
+        "bottom_FN": 1,
+        "missed_at_P": 7,
+        "hits_top100": 14
+      },
+      "weakens_A": {
+        "n": 372,
+        "p": 23,
+        "top1": 7,
+        "high_FP": 5,
+        "bottom_FN": 3,
+        "missed_at_P": 9,
+        "hits_top100": 4
+      },
+      "transition": {
+        "n": 4536,
+        "p": 193,
+        "top1": 40,
+        "high_FP": 13,
+        "bottom_FN": 32,
+        "missed_at_P": 140,
+        "hits_top100": 33
+      },
+      "no_core_change": {
+        "n": 1408,
+        "p": 61,
+        "top1": 6,
+        "high_FP": 6,
+        "bottom_FN": 13,
+        "missed_at_P": 48,
+        "hits_top100": 6
+      }
+    }
+  },
+  {
+    "batch": 5,
+    "leader": 24,
+    "ap": 0.3205427048782358,
+    "pooled": {
+      "n": 6540,
+      "p": 286,
+      "top1": 66,
+      "high_FP": 24,
+      "bottom_FN": 44,
+      "missed_at_P": 183,
+      "hits_top100": 57
+    },
+    "block": {
+      "1": {
+        "n": 1273,
+        "p": 27,
+        "top1": 18,
+        "high_FP": 8,
+        "bottom_FN": 1,
+        "missed_at_P": 12,
+        "hits_top100": 11
+      },
+      "3": {
+        "n": 1166,
+        "p": 63,
+        "top1": 7,
+        "high_FP": 1,
+        "bottom_FN": 8,
+        "missed_at_P": 46,
+        "hits_top100": 8
+      },
+      "7": {
+        "n": 229,
+        "p": 19,
+        "top1": 2,
+        "high_FP": 1,
+        "bottom_FN": 2,
+        "missed_at_P": 14,
+        "hits_top100": 2
+      },
+      "8": {
+        "n": 1549,
+        "p": 83,
+        "top1": 13,
+        "high_FP": 2,
+        "bottom_FN": 14,
+        "missed_at_P": 49,
+        "hits_top100": 15
+      },
+      "12": {
+        "n": 517,
+        "p": 18,
+        "top1": 5,
+        "high_FP": 2,
+        "bottom_FN": 0,
+        "missed_at_P": 9,
+        "hits_top100": 4
+      },
+      "17": {
+        "n": 1806,
+        "p": 76,
+        "top1": 21,
+        "high_FP": 10,
+        "bottom_FN": 19,
+        "missed_at_P": 53,
+        "hits_top100": 17
+      }
+    },
+    "summaries": {
+      "loss_D": {
+        "n": 1487,
+        "p": 80,
+        "top1": 33,
+        "high_FP": 12,
+        "bottom_FN": 13,
+        "missed_at_P": 44,
+        "hits_top100": 26
+      },
+      "new_D": {
+        "n": 1906,
+        "p": 68,
+        "top1": 8,
+        "high_FP": 1,
+        "bottom_FN": 14,
+        "missed_at_P": 49,
+        "hits_top100": 11
+      },
+      "strong_loss_D": {
+        "n": 82,
+        "p": 23,
+        "top1": 23,
+        "high_FP": 6,
+        "bottom_FN": 1,
+        "missed_at_P": 3,
+        "hits_top100": 18
+      },
+      "weakens_D": {
+        "n": 251,
+        "p": 36,
+        "top1": 20,
+        "high_FP": 11,
+        "bottom_FN": 2,
+        "missed_at_P": 8,
+        "hits_top100": 13
+      },
+      "loss_A": {
+        "n": 1596,
+        "p": 70,
+        "top1": 29,
+        "high_FP": 9,
+        "bottom_FN": 9,
+        "missed_at_P": 35,
+        "hits_top100": 24
+      },
+      "new_A": {
+        "n": 1630,
+        "p": 77,
+        "top1": 12,
+        "high_FP": 4,
+        "bottom_FN": 11,
+        "missed_at_P": 44,
+        "hits_top100": 12
+      },
+      "strong_loss_A": {
+        "n": 200,
+        "p": 22,
+        "top1": 17,
+        "high_FP": 2,
+        "bottom_FN": 2,
+        "missed_at_P": 5,
+        "hits_top100": 16
+      },
+      "weakens_A": {
+        "n": 372,
+        "p": 23,
+        "top1": 6,
+        "high_FP": 4,
+        "bottom_FN": 4,
+        "missed_at_P": 9,
+        "hits_top100": 7
+      },
+      "transition": {
+        "n": 4536,
+        "p": 193,
+        "top1": 39,
+        "high_FP": 12,
+        "bottom_FN": 31,
+        "missed_at_P": 128,
+        "hits_top100": 35
+      },
+      "no_core_change": {
+        "n": 1408,
+        "p": 61,
+        "top1": 6,
+        "high_FP": 3,
+        "bottom_FN": 7,
+        "missed_at_P": 45,
+        "hits_top100": 6
+      }
+    }
+  },
+  {
+    "batch": 6,
+    "leader": 26,
+    "ap": 0.32355945931432056,
+    "pooled": {
+      "n": 6540,
+      "p": 286,
+      "top1": 66,
+      "high_FP": 22,
+      "bottom_FN": 41,
+      "missed_at_P": 183,
+      "hits_top100": 59
+    },
+    "block": {
+      "1": {
+        "n": 1273,
+        "p": 27,
+        "top1": 18,
+        "high_FP": 8,
+        "bottom_FN": 3,
+        "missed_at_P": 13,
+        "hits_top100": 11
+      },
+      "3": {
+        "n": 1166,
+        "p": 63,
+        "top1": 7,
+        "high_FP": 1,
+        "bottom_FN": 11,
+        "missed_at_P": 46,
+        "hits_top100": 8
+      },
+      "7": {
+        "n": 229,
+        "p": 19,
+        "top1": 3,
+        "high_FP": 1,
+        "bottom_FN": 3,
+        "missed_at_P": 14,
+        "hits_top100": 3
+      },
+      "8": {
+        "n": 1549,
+        "p": 83,
+        "top1": 12,
+        "high_FP": 1,
+        "bottom_FN": 13,
+        "missed_at_P": 51,
+        "hits_top100": 15
+      },
+      "12": {
+        "n": 517,
+        "p": 18,
+        "top1": 5,
+        "high_FP": 2,
+        "bottom_FN": 0,
+        "missed_at_P": 10,
+        "hits_top100": 4
+      },
+      "17": {
+        "n": 1806,
+        "p": 76,
+        "top1": 21,
+        "high_FP": 9,
+        "bottom_FN": 11,
+        "missed_at_P": 49,
+        "hits_top100": 18
+      }
+    },
+    "summaries": {
+      "loss_D": {
+        "n": 1487,
+        "p": 80,
+        "top1": 30,
+        "high_FP": 9,
+        "bottom_FN": 12,
+        "missed_at_P": 46,
+        "hits_top100": 26
+      },
+      "new_D": {
+        "n": 1906,
+        "p": 68,
+        "top1": 10,
+        "high_FP": 2,
+        "bottom_FN": 13,
+        "missed_at_P": 48,
+        "hits_top100": 12
+      },
+      "strong_loss_D": {
+        "n": 82,
+        "p": 23,
+        "top1": 24,
+        "high_FP": 6,
+        "bottom_FN": 1,
+        "missed_at_P": 3,
+        "hits_top100": 18
+      },
+      "weakens_D": {
+        "n": 251,
+        "p": 36,
+        "top1": 19,
+        "high_FP": 9,
+        "bottom_FN": 1,
+        "missed_at_P": 6,
+        "hits_top100": 14
+      },
+      "loss_A": {
+        "n": 1596,
+        "p": 70,
+        "top1": 28,
+        "high_FP": 8,
+        "bottom_FN": 8,
+        "missed_at_P": 35,
+        "hits_top100": 23
+      },
+      "new_A": {
+        "n": 1630,
+        "p": 77,
+        "top1": 13,
+        "high_FP": 4,
+        "bottom_FN": 12,
+        "missed_at_P": 44,
+        "hits_top100": 13
+      },
+      "strong_loss_A": {
+        "n": 200,
+        "p": 22,
+        "top1": 17,
+        "high_FP": 2,
+        "bottom_FN": 0,
+        "missed_at_P": 5,
+        "hits_top100": 15
+      },
+      "weakens_A": {
+        "n": 372,
+        "p": 23,
+        "top1": 8,
+        "high_FP": 5,
+        "bottom_FN": 5,
+        "missed_at_P": 9,
+        "hits_top100": 8
+      },
+      "transition": {
+        "n": 4536,
+        "p": 193,
+        "top1": 40,
+        "high_FP": 11,
+        "bottom_FN": 25,
+        "missed_at_P": 127,
+        "hits_top100": 36
+      },
+      "no_core_change": {
+        "n": 1408,
+        "p": 61,
+        "top1": 6,
+        "high_FP": 3,
+        "bottom_FN": 7,
+        "missed_at_P": 46,
+        "hits_top100": 6
+      }
+    }
+  }
+]

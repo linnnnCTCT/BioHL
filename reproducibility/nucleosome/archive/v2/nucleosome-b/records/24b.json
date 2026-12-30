@@ -1,0 +1,111 @@
+{
+  "began": "2026-12-29T03:36:12+00:00",
+  "cv": 0.41960655316384693,
+  "dev": 0.48638542691694703,
+  "elapsed_s": 679.42,
+  "evaluations": [
+    {
+      "chromosomes": [
+        3,
+        5
+      ],
+      "complexity": {
+        "features": 79,
+        "kernel_axes": 40,
+        "landmarks": 300,
+        "nodes": 135,
+        "residual_features": 45,
+        "slopes": 379
+      },
+      "fit_cpu_s": 1.106053,
+      "fit_wall_s": 1.106044,
+      "model_bytes": 2620081,
+      "n": 2845,
+      "pearson": 0.41450067200434515,
+      "predict_cpu_s": 0.240649,
+      "predict_wall_s": 0.240635,
+      "rmse": 0.765631588697736,
+      "spearman": 0.4059542209043772
+    },
+    {
+      "chromosomes": [
+        2,
+        4,
+        11
+      ],
+      "complexity": {
+        "features": 79,
+        "kernel_axes": 40,
+        "landmarks": 300,
+        "nodes": 135,
+        "residual_features": 45,
+        "slopes": 379
+      },
+      "fit_cpu_s": 1.129519,
+      "fit_wall_s": 1.129534,
+      "model_bytes": 2683329,
+      "n": 2647,
+      "pearson": 0.4395860905744529,
+      "predict_cpu_s": 0.21251,
+      "predict_wall_s": 0.2125,
+      "rmse": 0.7563595532612924,
+      "spearman": 0.43078996491335725
+    },
+    {
+      "chromosomes": [
+        9,
+        10,
+        12,
+        15
+      ],
+      "complexity": {
+        "features": 79,
+        "kernel_axes": 40,
+        "landmarks": 300,
+        "nodes": 135,
+        "residual_features": 45,
+        "slopes": 379
+      },
+      "fit_cpu_s": 0.982913,
+      "fit_wall_s": 0.982899,
+      "model_bytes": 2616433,
+      "n": 2855,
+      "pearson": 0.4151835201869302,
+      "predict_cpu_s": 0.227742,
+      "predict_wall_s": 0.227737,
+      "rmse": 0.7877942328532005,
+      "spearman": 0.4220754736738064
+    },
+    {
+      "chromosomes": [
+        1,
+        7,
+        14
+      ],
+      "complexity": {
+        "features": 79,
+        "kernel_axes": 40,
+        "landmarks": 300,
+        "nodes": 135,
+        "residual_features": 45,
+        "slopes": 379
+      },
+      "fit_cpu_s": 1.578833,
+      "fit_wall_s": 1.581486,
+      "model_bytes": 3530889,
+      "n": 1849,
+      "pearson": 0.47930997278268306,
+      "predict_cpu_s": 0.141667,
+      "predict_wall_s": 0.141658,
+      "rmse": 0.7579626883178278,
+      "spearman": 0.48638542691694703
+    }
+  ],
+  "finished": "2026-12-29T03:36:19+00:00",
+  "hypothesis": "Boosted marginal threshold correction on composition scans",
+  "id": "24b",
+  "program_sha256": "9bcb507f90310b95ed667e51f25bedd335dd3b8608cb882d8586c53e5c262c6a",
+  "rss_kib": 284376,
+  "score": 0.44186617774821363,
+  "source_bytes": 33741
+}

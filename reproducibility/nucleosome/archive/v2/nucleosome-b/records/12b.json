@@ -1,0 +1,103 @@
+{
+  "began": "2026-12-29T03:32:18+00:00",
+  "cv": 0.4158163347944544,
+  "dev": 0.4776592102925804,
+  "elapsed_s": 442.73,
+  "evaluations": [
+    {
+      "chromosomes": [
+        3,
+        5
+      ],
+      "complexity": {
+        "features": 60,
+        "kernel_axes": 60,
+        "landmarks": 300,
+        "slopes": 360
+      },
+      "fit_cpu_s": 0.461396,
+      "fit_wall_s": 0.461641,
+      "model_bytes": 871280,
+      "n": 2845,
+      "pearson": 0.4133698058451254,
+      "predict_cpu_s": 0.209743,
+      "predict_wall_s": 0.209813,
+      "rmse": 0.7659838975532072,
+      "spearman": 0.39957343425648467
+    },
+    {
+      "chromosomes": [
+        2,
+        4,
+        11
+      ],
+      "complexity": {
+        "features": 60,
+        "kernel_axes": 60,
+        "landmarks": 300,
+        "slopes": 360
+      },
+      "fit_cpu_s": 0.468291,
+      "fit_wall_s": 0.468367,
+      "model_bytes": 871280,
+      "n": 2647,
+      "pearson": 0.43861055647345876,
+      "predict_cpu_s": 0.190604,
+      "predict_wall_s": 0.1907,
+      "rmse": 0.7569094927512536,
+      "spearman": 0.43000934125272583
+    },
+    {
+      "chromosomes": [
+        9,
+        10,
+        12,
+        15
+      ],
+      "complexity": {
+        "features": 60,
+        "kernel_axes": 60,
+        "landmarks": 300,
+        "slopes": 360
+      },
+      "fit_cpu_s": 0.469409,
+      "fit_wall_s": 0.469648,
+      "model_bytes": 871280,
+      "n": 2855,
+      "pearson": 0.40997662766165227,
+      "predict_cpu_s": 0.213363,
+      "predict_wall_s": 0.213342,
+      "rmse": 0.7893772930270133,
+      "spearman": 0.41786622887415287
+    },
+    {
+      "chromosomes": [
+        1,
+        7,
+        14
+      ],
+      "complexity": {
+        "features": 60,
+        "kernel_axes": 60,
+        "landmarks": 300,
+        "slopes": 360
+      },
+      "fit_cpu_s": 0.695277,
+      "fit_wall_s": 0.695641,
+      "model_bytes": 871280,
+      "n": 1849,
+      "pearson": 0.4727701128705819,
+      "predict_cpu_s": 0.139804,
+      "predict_wall_s": 0.139859,
+      "rmse": 0.7611516776310507,
+      "spearman": 0.4776592102925804
+    }
+  ],
+  "finished": "2026-12-29T03:32:22+00:00",
+  "hypothesis": "Joint similarity of compact descriptors and lag profiles",
+  "id": "12b",
+  "program_sha256": "a4ffa5ffff2fae1dad0ed5c38becd34573fd68dafa5a4919dadba300638c7d60",
+  "rss_kib": 272572,
+  "score": 0.4364306266271631,
+  "source_bytes": 17515
+}

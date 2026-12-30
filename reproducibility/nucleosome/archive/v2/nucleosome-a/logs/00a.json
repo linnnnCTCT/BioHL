@@ -1,0 +1,74 @@
+{
+  "S": 0.35135373676004156,
+  "code": {
+    "PROTOCOL.md": "dd4f6fce2992658f4b1064de656fe971ce94f6dd0868a69d4bbe94852128871f",
+    "data-lock.json": "bcf5e94dbbb75b189b9ceb9e6292b1409635096e8d39cfc963f906405fe816e3",
+    "features.py": "d1e2ba1eb783a47d09072c693b9bbd1bc9649389bd6b102c0c6b84731fec96e8",
+    "learn.py": "467fcaf734acf926418f3b7338c17facebcd13dc0452c8b2c6aeac87849ff05a",
+    "metrics.py": "ce5a9ba6cdfc6a66be0a65918307de5a8ded41dbd04c686fc36281d2e41af3d8",
+    "rounds/r00.py": "14601a4f98b4733b3c8a21a860b7c4f816bf4b99b86a0b1f94050d094027e53c",
+    "search.py": "0c74c1f64dbbc3cec176db29cc802abb5134af6cf70730cfbd3dfbc0d354f687"
+  },
+  "cv": {
+    "pearson": 0.24815066099576355,
+    "rho": 0.32942421316226517,
+    "rmse": 0.8258625276579581
+  },
+  "dev": {
+    "pearson": 0.2616028156853506,
+    "rho": 0.373283260357818,
+    "rmse": 0.8335303924618475
+  },
+  "finished": "2026-12-29T03:29:13+00:00",
+  "folds": [
+    {
+      "pearson": 0.2610821450192982,
+      "rho": 0.3290297268661501,
+      "rmse": 0.813021814215206
+    },
+    {
+      "pearson": 0.27841604854964236,
+      "rho": 0.3372103277244542,
+      "rmse": 0.8109566836827842
+    },
+    {
+      "pearson": 0.20495378941835002,
+      "rho": 0.32203258489619113,
+      "rmse": 0.8536090850758842
+    }
+  ],
+  "id": "00a",
+  "nbytes": 190,
+  "ncols": 1,
+  "peak_kib": 146872,
+  "resources": {
+    "cv_fit_predict": {
+      "cpu": 0.006261418000000019,
+      "wall": 0.00626055399999359
+    },
+    "dev_features": {
+      "cpu": 0.025985339999999857,
+      "wall": 0.02602713699997139
+    },
+    "fit": {
+      "cpu": 0.000634891999999887,
+      "wall": 0.0006329220000225178
+    },
+    "predict": {
+      "cpu": 2.9142999999898223e-05,
+      "wall": 2.895000000080472e-05
+    },
+    "train_features": {
+      "cpu": 0.17861814700000012,
+      "wall": 0.179291945999978
+    }
+  },
+  "scalars": 2,
+  "spec": {
+    "alpha": 0,
+    "blocks": "prior",
+    "fit": "ridge",
+    "idea": "Affine sequence prior"
+  },
+  "started": "2026-12-29T03:29:13+00:00"
+}

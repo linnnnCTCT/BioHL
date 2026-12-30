@@ -1,0 +1,111 @@
+{
+  "began": "2026-12-29T03:36:12+00:00",
+  "cv": 0.4199059590527094,
+  "dev": 0.4862695300830729,
+  "elapsed_s": 679.02,
+  "evaluations": [
+    {
+      "chromosomes": [
+        3,
+        5
+      ],
+      "complexity": {
+        "features": 79,
+        "kernel_axes": 40,
+        "landmarks": 300,
+        "nodes": 225,
+        "residual_features": 15,
+        "slopes": 379
+      },
+      "fit_cpu_s": 1.01787,
+      "fit_wall_s": 1.018951,
+      "model_bytes": 2614865,
+      "n": 2845,
+      "pearson": 0.41529087745332677,
+      "predict_cpu_s": 0.20149,
+      "predict_wall_s": 0.202783,
+      "rmse": 0.7654848335459558,
+      "spearman": 0.4057110171904396
+    },
+    {
+      "chromosomes": [
+        2,
+        4,
+        11
+      ],
+      "complexity": {
+        "features": 79,
+        "kernel_axes": 40,
+        "landmarks": 300,
+        "nodes": 225,
+        "residual_features": 15,
+        "slopes": 379
+      },
+      "fit_cpu_s": 1.059161,
+      "fit_wall_s": 1.059921,
+      "model_bytes": 2678305,
+      "n": 2647,
+      "pearson": 0.43719348386192686,
+      "predict_cpu_s": 0.193851,
+      "predict_wall_s": 0.19396,
+      "rmse": 0.7574051060244411,
+      "spearman": 0.43010293125282134
+    },
+    {
+      "chromosomes": [
+        9,
+        10,
+        12,
+        15
+      ],
+      "complexity": {
+        "features": 79,
+        "kernel_axes": 40,
+        "landmarks": 300,
+        "nodes": 225,
+        "residual_features": 15,
+        "slopes": 379
+      },
+      "fit_cpu_s": 0.948412,
+      "fit_wall_s": 0.94901,
+      "model_bytes": 2611657,
+      "n": 2855,
+      "pearson": 0.41693878610877627,
+      "predict_cpu_s": 0.206967,
+      "predict_wall_s": 0.207018,
+      "rmse": 0.787062951535826,
+      "spearman": 0.4239039287148672
+    },
+    {
+      "chromosomes": [
+        1,
+        7,
+        14
+      ],
+      "complexity": {
+        "features": 79,
+        "kernel_axes": 40,
+        "landmarks": 300,
+        "nodes": 225,
+        "residual_features": 15,
+        "slopes": 379
+      },
+      "fit_cpu_s": 1.469882,
+      "fit_wall_s": 1.470635,
+      "model_bytes": 3525489,
+      "n": 1849,
+      "pearson": 0.4790648617495513,
+      "predict_cpu_s": 0.129281,
+      "predict_wall_s": 0.129677,
+      "rmse": 0.7580386539604159,
+      "spearman": 0.4862695300830729
+    }
+  ],
+  "finished": "2026-12-29T03:36:19+00:00",
+  "hypothesis": "Second-stage low-order conditional residual trees",
+  "id": "24a",
+  "program_sha256": "9bcb507f90310b95ed667e51f25bedd335dd3b8608cb882d8586c53e5c262c6a",
+  "rss_kib": 283436,
+  "score": 0.4420271493961639,
+  "source_bytes": 33741
+}

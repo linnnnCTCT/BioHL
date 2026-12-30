@@ -1,0 +1,12 @@
+{
+  "agent_seconds": 345.2916944026947,
+  "best": "02a",
+  "best_S": 0.4100782198210289,
+  "finished": "2026-12-29T03:30:40+00:00",
+  "leader": "02a",
+  "leader_S": 0.4100782198210289,
+  "plan": "Does a symmetric positional profile add predictive information after global GC and words?",
+  "round": 2,
+  "round_wall": 2.8454218420000075,
+  "stale": 1
+}

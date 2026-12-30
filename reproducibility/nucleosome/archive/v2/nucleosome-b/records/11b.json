@@ -1,0 +1,99 @@
+{
+  "began": "2026-12-29T03:31:57+00:00",
+  "cv": 0.41402895986295013,
+  "dev": 0.47530354558973603,
+  "elapsed_s": 420.45,
+  "evaluations": [
+    {
+      "chromosomes": [
+        3,
+        5
+      ],
+      "complexity": {
+        "features": 40,
+        "landmarks": 300,
+        "slopes": 340
+      },
+      "fit_cpu_s": 0.250758,
+      "fit_wall_s": 0.250742,
+      "model_bytes": 822575,
+      "n": 2845,
+      "pearson": 0.40892415532131104,
+      "predict_cpu_s": 0.106828,
+      "predict_wall_s": 0.106802,
+      "rmse": 0.7675444294887565,
+      "spearman": 0.3977660248455742
+    },
+    {
+      "chromosomes": [
+        2,
+        4,
+        11
+      ],
+      "complexity": {
+        "features": 40,
+        "landmarks": 300,
+        "slopes": 340
+      },
+      "fit_cpu_s": 0.220102,
+      "fit_wall_s": 0.220097,
+      "model_bytes": 822575,
+      "n": 2647,
+      "pearson": 0.43729674854411565,
+      "predict_cpu_s": 0.087403,
+      "predict_wall_s": 0.087384,
+      "rmse": 0.7575100146301783,
+      "spearman": 0.43184801049359806
+    },
+    {
+      "chromosomes": [
+        9,
+        10,
+        12,
+        15
+      ],
+      "complexity": {
+        "features": 40,
+        "landmarks": 300,
+        "slopes": 340
+      },
+      "fit_cpu_s": 0.213496,
+      "fit_wall_s": 0.213478,
+      "model_bytes": 822575,
+      "n": 2855,
+      "pearson": 0.4039235174918617,
+      "predict_cpu_s": 0.092615,
+      "predict_wall_s": 0.092597,
+      "rmse": 0.7917226797569257,
+      "spearman": 0.4124728442496781
+    },
+    {
+      "chromosomes": [
+        1,
+        7,
+        14
+      ],
+      "complexity": {
+        "features": 40,
+        "landmarks": 300,
+        "slopes": 340
+      },
+      "fit_cpu_s": 0.328447,
+      "fit_wall_s": 0.328411,
+      "model_bytes": 822575,
+      "n": 1849,
+      "pearson": 0.4714118141590681,
+      "predict_cpu_s": 0.06194,
+      "predict_wall_s": 0.061924,
+      "rmse": 0.761875052868093,
+      "spearman": 0.47530354558973603
+    }
+  ],
+  "finished": "2026-12-29T03:32:00+00:00",
+  "hypothesis": "Laplace similarity residual with absolute distances",
+  "id": "11b",
+  "program_sha256": "034bab7231e3640a004dd93afb10a29aac5579ed44956a94590596703bdeff67",
+  "rss_kib": 244940,
+  "score": 0.43445382177187875,
+  "source_bytes": 15680
+}

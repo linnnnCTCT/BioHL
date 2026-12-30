@@ -1,0 +1,74 @@
+{
+  "S": 0.45431483156535035,
+  "code": {
+    "PROTOCOL.md": "dd4f6fce2992658f4b1064de656fe971ce94f6dd0868a69d4bbe94852128871f",
+    "data-lock.json": "bcf5e94dbbb75b189b9ceb9e6292b1409635096e8d39cfc963f906405fe816e3",
+    "features.py": "2e6d57daf6ec38476638ac99f6e2a233aaf5a104ab1883637c37a53c8043a819",
+    "learn.py": "a3d5ffd4de33a2917c71c7c1e412f56ecb4ce162b0f6c6db4aa09583baf483b3",
+    "metrics.py": "ce5a9ba6cdfc6a66be0a65918307de5a8ded41dbd04c686fc36281d2e41af3d8",
+    "rounds/r28.py": "1930bf745e1010c9f8758e8a10ef69969d0fb812f785ebbe78222b720dd7d269",
+    "search.py": "1a73dbd8ed79f1aee3027c862e6afd655065342b10065b03b358cd62c406264d"
+  },
+  "cv": {
+    "pearson": 0.4227132043414658,
+    "rho": 0.4200712242073113,
+    "rmse": 0.770375019168585
+  },
+  "dev": {
+    "pearson": 0.4795766057567109,
+    "rho": 0.48855843892338946,
+    "rmse": 0.7582012251277597
+  },
+  "finished": "2026-12-29T03:39:38+00:00",
+  "folds": [
+    {
+      "pearson": 0.40983387482232025,
+      "rho": 0.40210052684014463,
+      "rmse": 0.7686596325871369
+    },
+    {
+      "pearson": 0.43875095356866856,
+      "rho": 0.43481767555724204,
+      "rmse": 0.7570572127367946
+    },
+    {
+      "pearson": 0.4195547846334086,
+      "rho": 0.42329547022454733,
+      "rmse": 0.7854082121818236
+    }
+  ],
+  "id": "28b",
+  "nbytes": 2375,
+  "ncols": 215,
+  "peak_kib": 199468,
+  "resources": {
+    "cv_fit_predict": {
+      "cpu": 1.102092743,
+      "wall": 1.104615429999967
+    },
+    "dev_features": {
+      "cpu": 0.12989541099999968,
+      "wall": 0.12988881199999014
+    },
+    "fit": {
+      "cpu": 0.8556878990000003,
+      "wall": 0.8557122800000343
+    },
+    "predict": {
+      "cpu": 0.0019895260000000192,
+      "wall": 0.0019865199999458127
+    },
+    "train_features": {
+      "cpu": 0.8715122850000001,
+      "wall": 0.8715162679999366
+    }
+  },
+  "scalars": 268,
+  "spec": {
+    "alpha": 100,
+    "blocks": "g ramp patch5 word2 word3 gc_spline gc_tri:2200 gc_runs:500 entropy:700 simplex:1400 end_contrast:950 ramp_tensor:1200 sat_ramp:1250 reflection:1400",
+    "fit": "qrobust",
+    "idea": "Concentration of opposing alignments around a center"
+  },
+  "started": "2026-12-29T03:39:35+00:00"
+}

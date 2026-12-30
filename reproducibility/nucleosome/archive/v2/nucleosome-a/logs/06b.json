@@ -1,0 +1,74 @@
+{
+  "S": 0.4147674366487265,
+  "code": {
+    "PROTOCOL.md": "dd4f6fce2992658f4b1064de656fe971ce94f6dd0868a69d4bbe94852128871f",
+    "data-lock.json": "bcf5e94dbbb75b189b9ceb9e6292b1409635096e8d39cfc963f906405fe816e3",
+    "features.py": "8336979ab994bf0bf6d9e36b719319f55493b586b914e03a85dd9c3e0b73e274",
+    "learn.py": "fb03fdbace52db5fd69486c604d80dc8ace5525fd69ed6140bc61d347f47181d",
+    "metrics.py": "ce5a9ba6cdfc6a66be0a65918307de5a8ded41dbd04c686fc36281d2e41af3d8",
+    "rounds/r06.py": "b9a9dbcee15a5eb19fbe5d3555f6bccef56f508a535aa5d3444cb96de8ebd5d7",
+    "search.py": "1a73dbd8ed79f1aee3027c862e6afd655065342b10065b03b358cd62c406264d"
+  },
+  "cv": {
+    "pearson": 0.3921171828491095,
+    "rho": 0.38490891741512656,
+    "rmse": 0.7814048634053012
+  },
+  "dev": {
+    "pearson": 0.4367892399966066,
+    "rho": 0.4446259558823265,
+    "rmse": 0.7770140785366435
+  },
+  "finished": "2026-12-29T03:31:48+00:00",
+  "folds": [
+    {
+      "pearson": 0.3839889543176174,
+      "rho": 0.37540746464288227,
+      "rmse": 0.7764369118304425
+    },
+    {
+      "pearson": 0.41001908490337596,
+      "rho": 0.39571646267392835,
+      "rmse": 0.7683982435293668
+    },
+    {
+      "pearson": 0.3823435093263352,
+      "rho": 0.383602824928569,
+      "rmse": 0.7993794348560943
+    }
+  ],
+  "id": "06b",
+  "nbytes": 10890,
+  "ncols": 58,
+  "peak_kib": 157992,
+  "resources": {
+    "cv_fit_predict": {
+      "cpu": 0.7130193330000001,
+      "wall": 0.7130104869999627
+    },
+    "dev_features": {
+      "cpu": 0.03990489099999994,
+      "wall": 0.039900176000003285
+    },
+    "fit": {
+      "cpu": 0.3561887770000003,
+      "wall": 0.35822331600002144
+    },
+    "predict": {
+      "cpu": 0.00593644900000001,
+      "wall": 0.0059331420000034996
+    },
+    "train_features": {
+      "cpu": 0.23030390900000008,
+      "wall": 0.23507472900001858
+    }
+  },
+  "scalars": 1276,
+  "spec": {
+    "alpha": 180,
+    "blocks": "g word2 word3 patch5 gc_spline",
+    "fit": "vary",
+    "idea": "Continuous local linear GC regression"
+  },
+  "started": "2026-12-29T03:31:47+00:00"
+}

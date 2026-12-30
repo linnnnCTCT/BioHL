@@ -1,0 +1,74 @@
+{
+  "S": 0.41101652981193704,
+  "code": {
+    "PROTOCOL.md": "dd4f6fce2992658f4b1064de656fe971ce94f6dd0868a69d4bbe94852128871f",
+    "data-lock.json": "bcf5e94dbbb75b189b9ceb9e6292b1409635096e8d39cfc963f906405fe816e3",
+    "features.py": "8336979ab994bf0bf6d9e36b719319f55493b586b914e03a85dd9c3e0b73e274",
+    "learn.py": "fb03fdbace52db5fd69486c604d80dc8ace5525fd69ed6140bc61d347f47181d",
+    "metrics.py": "ce5a9ba6cdfc6a66be0a65918307de5a8ded41dbd04c686fc36281d2e41af3d8",
+    "rounds/r06.py": "b9a9dbcee15a5eb19fbe5d3555f6bccef56f508a535aa5d3444cb96de8ebd5d7",
+    "search.py": "1a73dbd8ed79f1aee3027c862e6afd655065342b10065b03b358cd62c406264d"
+  },
+  "cv": {
+    "pearson": 0.3893209815049857,
+    "rho": 0.3825420381537515,
+    "rmse": 0.7824152571791184
+  },
+  "dev": {
+    "pearson": 0.4346023218919063,
+    "rho": 0.43949102147012264,
+    "rmse": 0.7779109962674069
+  },
+  "finished": "2026-12-29T03:31:47+00:00",
+  "folds": [
+    {
+      "pearson": 0.3798128007616031,
+      "rho": 0.3713648947584093,
+      "rmse": 0.777944023749819
+    },
+    {
+      "pearson": 0.407881670318148,
+      "rho": 0.393716422026547,
+      "rmse": 0.7691667537029397
+    },
+    {
+      "pearson": 0.3802684734352061,
+      "rho": 0.3825447976762983,
+      "rmse": 0.8001349940845968
+    }
+  ],
+  "id": "06a",
+  "nbytes": 1730,
+  "ncols": 58,
+  "peak_kib": 158048,
+  "resources": {
+    "cv_fit_predict": {
+      "cpu": 0.08270109699999995,
+      "wall": 0.08310791799999606
+    },
+    "dev_features": {
+      "cpu": 0.03345593899999999,
+      "wall": 0.03345048100004533
+    },
+    "fit": {
+      "cpu": 0.03251996200000007,
+      "wall": 0.032515926000030504
+    },
+    "predict": {
+      "cpu": 0.0002558039999998041,
+      "wall": 0.00025505600001451967
+    },
+    "train_features": {
+      "cpu": 0.3142047330000002,
+      "wall": 0.31450914999999213
+    }
+  },
+  "scalars": 177,
+  "spec": {
+    "alpha": 200,
+    "blocks": "g word2 word3 patch5 gc_spline",
+    "fit": "experts",
+    "idea": "Three overlapping GC experts"
+  },
+  "started": "2026-12-29T03:31:46+00:00"
+}

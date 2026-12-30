@@ -1,0 +1,12 @@
+{
+  "agent_seconds": 363.4852283000946,
+  "best": "03b",
+  "best_S": 0.4089170291651686,
+  "finished": "2026-12-29T03:30:58+00:00",
+  "leader": "02a",
+  "leader_S": 0.4100782198210289,
+  "plan": "Do latent rotational register, fixed dyad phase or two half-fragment alignment matter predictively?",
+  "round": 3,
+  "round_wall": 3.8888952169999698,
+  "stale": 2
+}

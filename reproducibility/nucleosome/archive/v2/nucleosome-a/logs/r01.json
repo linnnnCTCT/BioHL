@@ -1,0 +1,12 @@
+{
+  "agent_seconds": 297.4018168449402,
+  "best": "01a",
+  "best_S": 0.40915639545856297,
+  "finished": "2026-12-29T03:29:52+00:00",
+  "leader": "01a",
+  "leader_S": 0.40915639545856297,
+  "plan": "Can smooth composition response, local tails or a length-specific run penalty improve the original patch?",
+  "round": 1,
+  "round_wall": 3.0712203030000182,
+  "stale": 0
+}

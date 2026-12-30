@@ -1,0 +1,17 @@
+{
+  "artifact_sha256": "a20c419618364bd4d9c1a47308fbecc689f7af33835709691cb78e44837c7d94",
+  "code_sha256": "a70f7a9707bcb7acdd90acc7ef6a70ce7e6186efbcb0a2883048f4bf0eca5914",
+  "control": 0,
+  "locked": 29,
+  "prediction_hashes": {
+    "dev": "5d43dca70284b582ef88488af9f894167e3b90c805b20721f502a162dcc47d6d",
+    "fit": "46de493eaf26fa6bbd7207e2931e502a1ce4efc100b40451c33ede6c8fac6f2d",
+    "utc": "2026-12-29T12:43:42.115441+00:00"
+  },
+  "ranking_key": "I MAE ascending, I block Spearman descending, double D MAE ascending, trial ascending",
+  "result_sha256": "230772b296e68872faa5a1358ffebaef26b9230b488654b795fae4ae5ec9e2a4",
+  "submission_sha256": "2ef92aa5c06ec06fa54a1b4afaebb2f636cf3a29c1cfb3cce041b9a5ccbf24f0",
+  "unique_dev_outputs": 31,
+  "utc": "2026-12-29T12:44:14.466278+00:00",
+  "valid_new": 30
+}

@@ -1,0 +1,103 @@
+{
+  "began": "2026-12-29T03:32:57+00:00",
+  "cv": 0.41627561124908397,
+  "dev": 0.47700895997319215,
+  "elapsed_s": 481.68,
+  "evaluations": [
+    {
+      "chromosomes": [
+        3,
+        5
+      ],
+      "complexity": {
+        "features": 72,
+        "kernel_axes": 40,
+        "landmarks": 300,
+        "slopes": 372
+      },
+      "fit_cpu_s": 0.470303,
+      "fit_wall_s": 0.474703,
+      "model_bytes": 823684,
+      "n": 2845,
+      "pearson": 0.4124822331283999,
+      "predict_cpu_s": 0.206584,
+      "predict_wall_s": 0.206723,
+      "rmse": 0.7663843902855552,
+      "spearman": 0.39953584805267917
+    },
+    {
+      "chromosomes": [
+        2,
+        4,
+        11
+      ],
+      "complexity": {
+        "features": 72,
+        "kernel_axes": 40,
+        "landmarks": 300,
+        "slopes": 372
+      },
+      "fit_cpu_s": 0.48227,
+      "fit_wall_s": 0.482263,
+      "model_bytes": 823684,
+      "n": 2647,
+      "pearson": 0.4377494914522483,
+      "predict_cpu_s": 0.175211,
+      "predict_wall_s": 0.175191,
+      "rmse": 0.7572404141961493,
+      "spearman": 0.4300402458911294
+    },
+    {
+      "chromosomes": [
+        9,
+        10,
+        12,
+        15
+      ],
+      "complexity": {
+        "features": 72,
+        "kernel_axes": 40,
+        "landmarks": 300,
+        "slopes": 372
+      },
+      "fit_cpu_s": 0.416827,
+      "fit_wall_s": 0.416751,
+      "model_bytes": 823684,
+      "n": 2855,
+      "pearson": 0.41085042351195644,
+      "predict_cpu_s": 0.219225,
+      "predict_wall_s": 0.219295,
+      "rmse": 0.7890645271907089,
+      "spearman": 0.41925073980344324
+    },
+    {
+      "chromosomes": [
+        1,
+        7,
+        14
+      ],
+      "complexity": {
+        "features": 72,
+        "kernel_axes": 40,
+        "landmarks": 300,
+        "slopes": 372
+      },
+      "fit_cpu_s": 0.648895,
+      "fit_wall_s": 0.648967,
+      "model_bytes": 823684,
+      "n": 1849,
+      "pearson": 0.4723863787220772,
+      "predict_cpu_s": 0.129321,
+      "predict_wall_s": 0.129287,
+      "rmse": 0.7613177789657742,
+      "spearman": 0.47700895997319215
+    }
+  ],
+  "finished": "2026-12-29T03:33:01+00:00",
+  "hypothesis": "Reflected matches and near-symmetry at the fixed midpoint",
+  "id": "14a",
+  "program_sha256": "029e74f7e07a115a5641c5b43d46360c3fde12f028cdc57d56aad76af3b99731",
+  "rss_kib": 271568,
+  "score": 0.4365200608237867,
+  "source_bytes": 20145
+}

@@ -1,0 +1,150 @@
+{
+  "batch": "A13-A15",
+  "candidates": {
+    "A13": {
+      "prediction_sha256": "7c93c1da2fd379c49a82e6e12d8b6b52160cfebd22b6b0acfa134f798ffc06d0",
+      "preregistered_checks": {
+        "auxiliary": {
+          "passed": true,
+          "rule": "蛋白等权 Spearman 均值高于 A12",
+          "threshold": 0.6024780907284426,
+          "value": 0.6076896091098243
+        },
+        "primary_delta": 0.00010234657245578038,
+        "primary_pass": false,
+        "reference": "A12",
+        "required_minimum_delta": 0.004
+      },
+      "scores": {
+        "clusters": 18,
+        "defined_proteins": {
+          "mae": 31,
+          "pearson": 31,
+          "rmse": 31,
+          "spearman": 31
+        },
+        "n": 27328,
+        "pooled": {
+          "mae": 0.5867929511882839,
+          "pearson": 0.571548909968101,
+          "rmse": 0.7660855050252805,
+          "spearman": 0.5819489454651291
+        },
+        "primary": 0.6235371002554623,
+        "protein_mean": {
+          "mae": 0.5785875738944228,
+          "pearson": 0.627296359024433,
+          "rmse": 0.7436862191123628,
+          "spearman": 0.6076896091098243
+        },
+        "protein_median": {
+          "mae": 0.57985685345522,
+          "pearson": 0.6293262450368392,
+          "rmse": 0.7346375329617121,
+          "spearman": 0.6235371002554623
+        },
+        "proteins": 31
+      }
+    },
+    "A14": {
+      "prediction_sha256": "8a7814597ecb6ab0159587ab366b58d4567f0f24d8a024f27e69b27c6b57c61f",
+      "preregistered_checks": {
+        "auxiliary": {
+          "passed": false,
+          "rule": "合并 MAE 低于 A12",
+          "threshold": 0.570883700956381,
+          "value": 0.5718630501256327
+        },
+        "primary_delta": -0.006167010118118155,
+        "primary_pass": false,
+        "reference": "A12",
+        "required_minimum_delta": 0.003
+      },
+      "scores": {
+        "clusters": 18,
+        "defined_proteins": {
+          "mae": 31,
+          "pearson": 31,
+          "rmse": 31,
+          "spearman": 31
+        },
+        "n": 27328,
+        "pooled": {
+          "mae": 0.5718630501256327,
+          "pearson": 0.6045300335537156,
+          "rmse": 0.747860629513193,
+          "spearman": 0.589760147171955
+        },
+        "primary": 0.6172677435648883,
+        "protein_mean": {
+          "mae": 0.5668094235994823,
+          "pearson": 0.6274586282119256,
+          "rmse": 0.7311712895141573,
+          "spearman": 0.6016856914681535
+        },
+        "protein_median": {
+          "mae": 0.5685733253398412,
+          "pearson": 0.628490798993733,
+          "rmse": 0.725950443950365,
+          "spearman": 0.6172677435648883
+        },
+        "proteins": 31
+      }
+    },
+    "A15": {
+      "prediction_sha256": "44eb4e82416b94ed37a7485357a2d3e1cd04fb6c71d72aefe12b12a6a1f31b39",
+      "preregistered_checks": {
+        "auxiliary": {
+          "passed": true,
+          "rule": "蛋白等权 Spearman 均值高于 A12",
+          "threshold": 0.6024780907284426,
+          "value": 0.6027207866161419
+        },
+        "primary_delta": 0.0002405428301552881,
+        "primary_pass": false,
+        "reference": "A12",
+        "required_minimum_delta": 0.003
+      },
+      "scores": {
+        "clusters": 18,
+        "defined_proteins": {
+          "mae": 31,
+          "pearson": 31,
+          "rmse": 31,
+          "spearman": 31
+        },
+        "n": 27328,
+        "pooled": {
+          "mae": 0.5695673270868168,
+          "pearson": 0.6104295425617542,
+          "rmse": 0.7442468950087471,
+          "spearman": 0.5942219736876732
+        },
+        "primary": 0.6236752965131618,
+        "protein_mean": {
+          "mae": 0.5644088356093626,
+          "pearson": 0.6306812156248165,
+          "rmse": 0.727889295725992,
+          "spearman": 0.6027207866161419
+        },
+        "protein_median": {
+          "mae": 0.5746507279418896,
+          "pearson": 0.6316665941999086,
+          "rmse": 0.7223822802032736,
+          "spearman": 0.6236752965131618
+        },
+        "proteins": 31
+      }
+    }
+  },
+  "group": "A",
+  "primary_metric": "median of per-protein Spearman",
+  "scope": "仅本组总体 DEV。相对 A12 的未舍入主指标增量达到预登记下限才通过，辅助条件单独判定。重复使用 DEV 无法验证机制、统计显著性或独立泛化。",
+  "split": "DEV",
+  "track": "MS1-v1 sequence",
+  "units": "kcal/mol",
+  "within_group_through_15": {
+    "highest_primary": "A15",
+    "lowest_pooled_mae": "A03"
+  }
+}

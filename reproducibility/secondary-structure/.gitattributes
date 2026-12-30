@@ -1,0 +1,13 @@
+/original/** -text
+/prompts/** -text
+/evidence/** -text
+/trajectory/** -text
+/evaluation/** -text
+/weights/*.npz binary
+/README.md -text
+/SOURCES.md -text
+/verify_recovery.py -text
+/environment-at-recovery.txt -text
+/SHA256SUMS -text
+/.gitignore -text
+/.gitattributes -text

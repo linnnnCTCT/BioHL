@@ -1,0 +1,103 @@
+{
+  "began": "2026-12-29T03:33:19+00:00",
+  "cv": 0.4147360719245636,
+  "dev": 0.47883931972795274,
+  "elapsed_s": 504.56,
+  "evaluations": [
+    {
+      "chromosomes": [
+        3,
+        5
+      ],
+      "complexity": {
+        "features": 72,
+        "kernel_axes": 40,
+        "landmarks": 300,
+        "slopes": 372
+      },
+      "fit_cpu_s": 0.636004,
+      "fit_wall_s": 0.636603,
+      "model_bytes": 823684,
+      "n": 2845,
+      "pearson": 0.40784118489574234,
+      "predict_cpu_s": 0.250638,
+      "predict_wall_s": 0.250525,
+      "rmse": 0.7683704045054656,
+      "spearman": 0.39989830438813667
+    },
+    {
+      "chromosomes": [
+        2,
+        4,
+        11
+      ],
+      "complexity": {
+        "features": 72,
+        "kernel_axes": 40,
+        "landmarks": 300,
+        "slopes": 372
+      },
+      "fit_cpu_s": 0.56171,
+      "fit_wall_s": 0.561702,
+      "model_bytes": 823684,
+      "n": 2647,
+      "pearson": 0.43710900733500485,
+      "predict_cpu_s": 0.294062,
+      "predict_wall_s": 0.294067,
+      "rmse": 0.7575153109217249,
+      "spearman": 0.4290763467607632
+    },
+    {
+      "chromosomes": [
+        9,
+        10,
+        12,
+        15
+      ],
+      "complexity": {
+        "features": 72,
+        "kernel_axes": 40,
+        "landmarks": 300,
+        "slopes": 372
+      },
+      "fit_cpu_s": 0.532243,
+      "fit_wall_s": 0.532435,
+      "model_bytes": 823684,
+      "n": 2855,
+      "pearson": 0.4078459139112627,
+      "predict_cpu_s": 0.315213,
+      "predict_wall_s": 0.32394,
+      "rmse": 0.7903099944355885,
+      "spearman": 0.4152335646247908
+    },
+    {
+      "chromosomes": [
+        1,
+        7,
+        14
+      ],
+      "complexity": {
+        "features": 72,
+        "kernel_axes": 40,
+        "landmarks": 300,
+        "slopes": 372
+      },
+      "fit_cpu_s": 0.797151,
+      "fit_wall_s": 0.797219,
+      "model_bytes": 823684,
+      "n": 1849,
+      "pearson": 0.4732080081196745,
+      "predict_cpu_s": 0.13362,
+      "predict_wall_s": 0.13361,
+      "rmse": 0.7609188267948576,
+      "spearman": 0.47883931972795274
+    }
+  ],
+  "finished": "2026-12-29T03:33:24+00:00",
+  "hypothesis": "Raw and square-root overlaps of forward and reverse vocabularies",
+  "id": "15b",
+  "program_sha256": "8be1e38ba586850769cd2d6b1991733c0a038d9881839162d99173967e15d611",
+  "rss_kib": 442404,
+  "score": 0.43610382119235996,
+  "source_bytes": 21624
+}

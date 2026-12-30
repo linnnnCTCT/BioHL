@@ -1,0 +1,103 @@
+{
+  "began": "2026-12-29T03:34:33+00:00",
+  "cv": 0.418374262534162,
+  "dev": 0.48382401310929907,
+  "elapsed_s": 578.2,
+  "evaluations": [
+    {
+      "chromosomes": [
+        3,
+        5
+      ],
+      "complexity": {
+        "features": 79,
+        "kernel_axes": 40,
+        "landmarks": 300,
+        "slopes": 379
+      },
+      "fit_cpu_s": 0.526914,
+      "fit_wall_s": 0.527425,
+      "model_bytes": 2584611,
+      "n": 2845,
+      "pearson": 0.41688444771715905,
+      "predict_cpu_s": 0.210599,
+      "predict_wall_s": 0.21107,
+      "rmse": 0.7646018066126782,
+      "spearman": 0.4048382605873814
+    },
+    {
+      "chromosomes": [
+        2,
+        4,
+        11
+      ],
+      "complexity": {
+        "features": 79,
+        "kernel_axes": 40,
+        "landmarks": 300,
+        "slopes": 379
+      },
+      "fit_cpu_s": 0.539681,
+      "fit_wall_s": 0.540046,
+      "model_bytes": 2647971,
+      "n": 2647,
+      "pearson": 0.43810440722000066,
+      "predict_cpu_s": 0.193114,
+      "predict_wall_s": 0.193274,
+      "rmse": 0.7570242885243998,
+      "spearman": 0.4297350318931893
+    },
+    {
+      "chromosomes": [
+        9,
+        10,
+        12,
+        15
+      ],
+      "complexity": {
+        "features": 79,
+        "kernel_axes": 40,
+        "landmarks": 300,
+        "slopes": 379
+      },
+      "fit_cpu_s": 0.444761,
+      "fit_wall_s": 0.445138,
+      "model_bytes": 2581411,
+      "n": 2855,
+      "pearson": 0.41278464600633646,
+      "predict_cpu_s": 0.202311,
+      "predict_wall_s": 0.202468,
+      "rmse": 0.7883670270067679,
+      "spearman": 0.42054949512191536
+    },
+    {
+      "chromosomes": [
+        1,
+        7,
+        14
+      ],
+      "complexity": {
+        "features": 79,
+        "kernel_axes": 40,
+        "landmarks": 300,
+        "slopes": 379
+      },
+      "fit_cpu_s": 0.73925,
+      "fit_wall_s": 0.739969,
+      "model_bytes": 3495011,
+      "n": 1849,
+      "pearson": 0.47766199603249737,
+      "predict_cpu_s": 0.117512,
+      "predict_wall_s": 0.117496,
+      "rmse": 0.7588978376746917,
+      "spearman": 0.48382401310929907
+    }
+  ],
+  "finished": "2026-12-29T03:34:38+00:00",
+  "hypothesis": "Second-order polynomial kernel on angular midranks",
+  "id": "19c",
+  "program_sha256": "285eecdf45c9716f37f00a8cbffebd7d1483b8d1000e21d94ec063e0be41de33",
+  "rss_kib": 275508,
+  "score": 0.44019084605920766,
+  "source_bytes": 27173
+}

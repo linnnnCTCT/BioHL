@@ -1,0 +1,605 @@
+{
+  "protocol": "V33",
+  "role": "HL-C",
+  "batch": 9,
+  "state": "registered_before_candidate_implementation",
+  "registered_utc": "2026-12-30T10:49:06Z",
+  "scope": "仅对既有天然单变异配对作回顾性排序。计划 30 个有真实反馈的候选，已完成 24 个，本批为 25–27。共同先验与历史版本保持冻结。",
+  "materials": [
+    {
+      "name": "V33-prior.zh.md",
+      "id": "[private reference redacted]",
+      "sha256": "300643a2b05a6a4566a7b2d428f3573c2961643edb9568b2d4a76856d794c85d",
+      "verification": "C 包中 CONTRACT.zh.md 的字节，和 Library 返回的说明文本补回末尾换行一致。"
+    },
+    {
+      "name": "V33-P-1.0.0-frozen.zip",
+      "id": "[private reference redacted]",
+      "sha256": "48d6a70c024c3da899f5e3112cf77c728fb3255213ca97fc2f8ac9d830d3bd43"
+    },
+    {
+      "name": "V33-role-C.zip",
+      "id": "[private reference redacted]",
+      "sha256": "eea5277d4a1b20604eee6142ec767ce00d334595589a3c579549a217e61b2fcc"
+    },
+    {
+      "name": "V33-P00-C-DEV.json",
+      "id": "[private reference redacted]",
+      "sha256": "359583a2a282f0e3e89b2d41fca7debad19a3d3a67ead88a7f2c813b91909fdb"
+    },
+    {
+      "name": "V33-HL-C-B01-prereg.json",
+      "id": "[private reference redacted]",
+      "sha256": "0d46d45b14e7d8e16fb34c1ecc30fb42868f4e0bba77440b601c250d70d7374d"
+    },
+    {
+      "name": "V33-HL-C01-1.0.0-frozen.zip",
+      "id": "[private reference redacted]",
+      "sha256": "7f78c75d1eb782297ceca6527bded2c9ee4fa5742afb58069da11a1690f700f5",
+      "source_sha256": "6deb978e8a9c0066219f29e6a057dd45b1ea7bb3b0ca59575ca1667e7ecb8741"
+    },
+    {
+      "name": "V33-HL-C-01-03-DEV.json",
+      "id": "[private reference redacted]",
+      "sha256": "a90ed1654fa412c807657e093363f9f370176375413fa893d6f1e8750f71c796"
+    },
+    {
+      "name": "V33-HL-C-B02-prereg.json",
+      "id": "[private reference redacted]",
+      "sha256": "e3e6eefa37ab63519af7054a803ac32722daff014aa83ffacd6b24e70e46bd89"
+    },
+    {
+      "name": "V33-HL-C05-1.0.0-frozen.zip",
+      "id": "[private reference redacted]",
+      "sha256": "2826bb5d9089c173e22547da33b2626121e1cad528fff1c3108aa8df41b3ddde",
+      "source_sha256": "69b743fde773393f429be60ac78c9f40b0d71806f83ccf5d9054bc160f128b67"
+    },
+    {
+      "name": "V33-HL-C06-1.0.0-frozen.zip",
+      "id": "[private reference redacted]",
+      "sha256": "757a8e8a06ad8da86d1b5c5d6bc979aafad3d887c7ec7035891181d68bc1f754",
+      "source_sha256": "25e289cea2353cf0ac8e1d5860fd47dfdc9116dcfd30681c0c5e0538d8f01592"
+    },
+    {
+      "name": "V33-HL-C-04-06-DEV.json",
+      "id": "[private reference redacted]",
+      "sha256": "fce892e9094748619ff667aa2d21181e232069a09beafd5eba97eac0929ebc74"
+    },
+    {
+      "name": "V33-HL-C-B03-prereg.json",
+      "id": "[private reference redacted]",
+      "sha256": "1457562922153dbe997cb8b710dd867f7ca11c522526edbc27ee897781edc580"
+    },
+    {
+      "name": "V33-HL-C09-1.0.0-frozen.zip",
+      "id": "[private reference redacted]",
+      "sha256": "0126a0c805de57966bc30573d64a1a173ffa5cc272ecb885a09af1de750dfdf5",
+      "source_sha256": "11efd09fc54ded0b6f616802b8cc8b24372819fcdd8ed303ed22fa398f4583fa"
+    },
+    {
+      "name": "V33-HL-C-07-09-DEV.json",
+      "id": "[private reference redacted]",
+      "sha256": "8176f8a584873917b79c8425196886f73176edbe45a2d1cae170faf419fad838"
+    },
+    {
+      "name": "V33-HL-C-B04-prereg.json",
+      "id": "[private reference redacted]",
+      "sha256": "19e33873eb4a3ed8ebdb259fbbdd83e17efc6b099f15c1b2ccff30d927efc336"
+    },
+    {
+      "name": "V33-HL-C12-1.0.0-frozen.zip",
+      "id": "[private reference redacted]",
+      "sha256": "8929143488c547d3563ca0e80fde5bd92d0124e11376c59de27eda944d775c13",
+      "source_sha256": "e5f905697428f1b222431d975edf8efbb3e92f080e6b4a7f622997f53beae220"
+    },
+    {
+      "name": "V33-HL-C-10-12-DEV.json",
+      "id": "[private reference redacted]",
+      "sha256": "c3704be470b44051aef83955727aaea7a262c447ccb2b34109cf0544f5b0ea18"
+    },
+    {
+      "name": "V33-HL-C-B05-prereg.json",
+      "id": "[private reference redacted]",
+      "sha256": "f93904872d53a51684aef0cd2a077368e00c237fa3833008d9afbca062375ed7"
+    },
+    {
+      "name": "V33-HL-C15-1.0.0-frozen.zip",
+      "id": "[private reference redacted]",
+      "sha256": "d3d286666a3d8bbcaeebd8d8f02506066426dd31b50e32c9d97b05efba46bc69",
+      "source_sha256": "1e5cd1d9871a3ba4d69c82be660ca0f44109aa07efeb097db9908f395d3485de"
+    },
+    {
+      "name": "V33-HL-C-13-15-DEV.json",
+      "id": "[private reference redacted]",
+      "sha256": "bfec7059a92b1d5478bcba9fb5900bfb9e80d89fb9c37d3ea197b85ce4317d17"
+    },
+    {
+      "name": "V33-HL-C-B06-prereg.json",
+      "id": "[private reference redacted]",
+      "sha256": "f35a86aa9cc1cfad46c1d3c37358bf6896f31324b83a0cbc3f27def24d4ba245"
+    },
+    {
+      "name": "V33-HL-C18-1.0.0-frozen.zip",
+      "id": "[private reference redacted]",
+      "sha256": "7468c7cf002cef060c31ca909f0ea47667dc9267e0fa762e0ebb1e3d731c51d5",
+      "source_sha256": "133ef5d59aebfd8c9b4c68649163f1eb78b1d0e2a4914e45cff4f7702d38cb80"
+    },
+    {
+      "name": "V33-HL-C-16-18-DEV.json",
+      "id": "[private reference redacted]",
+      "sha256": "ea6a5a2a567ee3904e8ea3aa3ff9530be272f93f80b91614abebe8aecb245128"
+    },
+    {
+      "name": "V33-HL-C-B07-prereg.json",
+      "id": "[private reference redacted]",
+      "sha256": "0f2d9a2aa1918339890f936d2f7d87b9b9e4909bf2959c77677826ddd29be8be"
+    },
+    {
+      "name": "V33-HL-C21-1.0.0-frozen.zip",
+      "id": "[private reference redacted]",
+      "sha256": "140ba570a54926247fa0dcae4d59adc0fc918a500e2feba7286bd94685d4da9f",
+      "source_sha256": "73db0fd62e516287da9b24d08f842fd36560126ca53f28a26760f23627ce0804"
+    },
+    {
+      "name": "V33-HL-C-19-21-DEV.json",
+      "id": "[private reference redacted]",
+      "sha256": "112bb9fe6dbceb7bc335fcd1a735205bca4b4292b55bc451c990159e66137e01"
+    },
+    {
+      "name": "V33-HL-C-B08-prereg.json",
+      "id": "[private reference redacted]",
+      "sha256": "bd34c57745e4a1274665f1a9864ec5764244b02cba4e410d73f6f2277f04e492"
+    },
+    {
+      "name": "V33-HL-C22-1.0.0-frozen.zip",
+      "id": "[private reference redacted]",
+      "sha256": "e143700f61de4452023db94bfac7131b6c9d8113a61ae96b967e368d6659ce17",
+      "source_sha256": "87fca860550f13ffffd3b06689318602126011da2441cdb562ad40b165eddbf4"
+    },
+    {
+      "name": "V33-HL-C24-1.0.0-frozen.zip",
+      "id": "[private reference redacted]",
+      "sha256": "fc6eb425ffa820ed07d7363058fda32e1dadc73d290bd6fb0bf13ab2d3dc3ad9",
+      "source_sha256": "810cf2980fc418733eef6fbd3cb3b814c9ca563e7603729657baa24bb6be262e"
+    },
+    {
+      "name": "V33-HL-C-22-24-DEV.json",
+      "id": "[private reference redacted]",
+      "sha256": "6545af055f587787b9a61cc1b4edc9134f10e21df138cee1243c84c7a0846644"
+    }
+  ],
+  "history": {
+    "P00": {
+      "AP": 0.3556181866852012,
+      "group_AP": {
+        "downstr_intron": 0.6631457409889633,
+        "exon": 0.16968578033952897,
+        "upstr_intron": 0.3799639776924783
+      },
+      "role": "C",
+      "split": "DEV",
+      "within_background": {
+        "concordance": 0.8461538461538461,
+        "pair_count": 4992
+      }
+    },
+    "C01": {
+      "AP": 0.3595976466579251,
+      "group_AP": {
+        "downstr_intron": 0.6631457409889633,
+        "exon": 0.16968578033952897,
+        "upstr_intron": 0.38893570715142434
+      },
+      "within_background": {
+        "concordance": 0.8487580128205128,
+        "pair_count": 4992
+      }
+    },
+    "C02": {
+      "AP": 0.35383805482392944,
+      "group_AP": {
+        "downstr_intron": 0.6631457409889633,
+        "exon": 0.16908972319066218,
+        "upstr_intron": 0.3799639776924783
+      },
+      "within_background": {
+        "concordance": 0.8421474358974359,
+        "pair_count": 4992
+      }
+    },
+    "C03": {
+      "AP": 0.36230401564104286,
+      "group_AP": {
+        "downstr_intron": 0.676957190659332,
+        "exon": 0.16334699514465525,
+        "upstr_intron": 0.4012838466215487
+      },
+      "within_background": {
+        "concordance": 0.8461538461538461,
+        "pair_count": 4992
+      }
+    },
+    "C04": {
+      "AP": 0.3602891244565708,
+      "group_AP": {
+        "downstr_intron": 0.6631457409889633,
+        "exon": 0.16968578033952897,
+        "upstr_intron": 0.38764785701152826
+      },
+      "within_background": {
+        "concordance": 0.8389423076923077,
+        "pair_count": 4992
+      }
+    },
+    "C05": {
+      "AP": 0.36294612029323764,
+      "group_AP": {
+        "downstr_intron": 0.6631457409889633,
+        "exon": 0.1736221127055036,
+        "upstr_intron": 0.38893570715142434
+      },
+      "within_background": {
+        "concordance": 0.8557692307692307,
+        "pair_count": 4992
+      }
+    },
+    "C06": {
+      "AP": 0.3622338720698992,
+      "group_AP": {
+        "downstr_intron": 0.6689621821694286,
+        "exon": 0.17314275399902299,
+        "upstr_intron": 0.38893570715142434
+      },
+      "within_background": {
+        "concordance": 0.8489583333333334,
+        "pair_count": 4992
+      }
+    },
+    "C07": {
+      "AP": 0.36172841707664727,
+      "group_AP": {
+        "downstr_intron": 0.6631457409889633,
+        "exon": 0.17060463833066175,
+        "upstr_intron": 0.38893570715142434
+      },
+      "within_background": {
+        "concordance": 0.8525641025641025,
+        "pair_count": 4992
+      }
+    },
+    "C08": {
+      "AP": 0.3601370566380461,
+      "group_AP": {
+        "downstr_intron": 0.6656469573065699,
+        "exon": 0.17180558552030037,
+        "upstr_intron": 0.38893570715142434
+      },
+      "within_background": {
+        "concordance": 0.8493589743589743,
+        "pair_count": 4992
+      }
+    },
+    "C09": {
+      "AP": 0.36543950208878634,
+      "group_AP": {
+        "downstr_intron": 0.6689621821694286,
+        "exon": 0.17430267903746338,
+        "upstr_intron": 0.38893570715142434
+      },
+      "within_background": {
+        "concordance": 0.8557692307692307,
+        "pair_count": 4992
+      }
+    },
+    "C10": {
+      "AP": 0.36271993596509094,
+      "group_AP": {
+        "downstr_intron": 0.6689621821694286,
+        "exon": 0.1736221127055036,
+        "upstr_intron": 0.38893570715142434
+      },
+      "within_background": {
+        "concordance": 0.8557692307692307,
+        "pair_count": 4992
+      }
+    },
+    "C11": {
+      "AP": 0.3635391448552542,
+      "group_AP": {
+        "downstr_intron": 0.6689621821694286,
+        "exon": 0.17060179964687797,
+        "upstr_intron": 0.38893570715142434
+      },
+      "within_background": {
+        "concordance": 0.8549679487179487,
+        "pair_count": 4992
+      }
+    },
+    "C12": {
+      "AP": 0.37068867018018115,
+      "group_AP": {
+        "downstr_intron": 0.6689621821694286,
+        "exon": 0.17430267903746338,
+        "upstr_intron": 0.4034990690110775
+      },
+      "within_background": {
+        "concordance": 0.8579727564102564,
+        "pair_count": 4992
+      }
+    },
+    "C13": {
+      "AP": 0.37027443769341706,
+      "group_AP": {
+        "downstr_intron": 0.6689621821694286,
+        "exon": 0.17430267903746338,
+        "upstr_intron": 0.4021561734124277
+      },
+      "within_background": {
+        "concordance": 0.8579727564102564,
+        "pair_count": 4992
+      }
+    },
+    "C14": {
+      "AP": 0.3658603744909744,
+      "group_AP": {
+        "downstr_intron": 0.6689621821694286,
+        "exon": 0.17430267903746338,
+        "upstr_intron": 0.3903511252088575
+      },
+      "within_background": {
+        "concordance": 0.8557692307692307,
+        "pair_count": 4992
+      }
+    },
+    "C15": {
+      "AP": 0.36768523526242763,
+      "group_AP": {
+        "downstr_intron": 0.6689621821694286,
+        "exon": 0.17430267903746338,
+        "upstr_intron": 0.40020300279729165
+      },
+      "within_background": {
+        "concordance": 0.8559695512820513,
+        "pair_count": 4992
+      }
+    },
+    "C16": {
+      "AP": 0.36983772506252105,
+      "group_AP": {
+        "downstr_intron": 0.6689621821694286,
+        "exon": 0.17430267903746338,
+        "upstr_intron": 0.4030469059197393
+      },
+      "within_background": {
+        "concordance": 0.8579727564102564,
+        "pair_count": 4992
+      }
+    },
+    "C17": {
+      "AP": 0.3698179486015249,
+      "group_AP": {
+        "downstr_intron": 0.6689621821694286,
+        "exon": 0.17430267903746338,
+        "upstr_intron": 0.4009446159673093
+      },
+      "within_background": {
+        "concordance": 0.8543669871794872,
+        "pair_count": 4992
+      }
+    },
+    "C18": {
+      "AP": 0.36525494564743827,
+      "group_AP": {
+        "downstr_intron": 0.6689621821694286,
+        "exon": 0.16570672870360284,
+        "upstr_intron": 0.4034990690110775
+      },
+      "within_background": {
+        "concordance": 0.8569711538461539,
+        "pair_count": 4992
+      }
+    },
+    "C19": {
+      "AP": 0.36802392775461845,
+      "group_AP": {
+        "downstr_intron": 0.6689621821694286,
+        "exon": 0.1640934218497256,
+        "upstr_intron": 0.4034990690110775
+      },
+      "within_background": {
+        "concordance": 0.8477564102564102,
+        "pair_count": 4992
+      }
+    },
+    "C20": {
+      "AP": 0.36163537134545853,
+      "group_AP": {
+        "downstr_intron": 0.6689621821694286,
+        "exon": 0.15859714875486386,
+        "upstr_intron": 0.4034990690110775
+      },
+      "within_background": {
+        "concordance": 0.8453525641025641,
+        "pair_count": 4992
+      }
+    },
+    "C21": {
+      "AP": 0.37762595178000163,
+      "group_AP": {
+        "downstr_intron": 0.7092693560176851,
+        "exon": 0.17322580403473684,
+        "upstr_intron": 0.3940037445607473
+      },
+      "within_background": {
+        "concordance": 0.8583733974358975,
+        "pair_count": 4992
+      }
+    },
+    "C22": {
+      "AP": 0.3776236426103572,
+      "group_AP": {
+        "downstr_intron": 0.7092693560176851,
+        "exon": 0.17430267903746338,
+        "upstr_intron": 0.4034990690110775
+      },
+      "within_background": {
+        "concordance": 0.8579727564102564,
+        "pair_count": 4992
+      }
+    },
+    "C23": {
+      "AP": 0.36843152143300756,
+      "group_AP": {
+        "downstr_intron": 0.6689621821694286,
+        "exon": 0.17322580403473684,
+        "upstr_intron": 0.3940037445607473
+      },
+      "within_background": {
+        "concordance": 0.8583733974358975,
+        "pair_count": 4992
+      }
+    },
+    "C24": {
+      "AP": 0.3776904898785992,
+      "group_AP": {
+        "downstr_intron": 0.710106128995407,
+        "exon": 0.17430267903746338,
+        "upstr_intron": 0.4034990690110775
+      },
+      "within_background": {
+        "concordance": 0.8579727564102564,
+        "pair_count": 4992
+      }
+    }
+  },
+  "previous_checks": {
+    "C22": {
+      "primary": "C12",
+      "overall_up": true,
+      "control_AP_unchanged": true,
+      "conditional_AP_up": true,
+      "conditional_pair_up": false
+    },
+    "C23": {
+      "primary": "C12",
+      "overall_up": false,
+      "control_AP_unchanged": true,
+      "conditional_AP_down": false,
+      "conditional_pair_down": false
+    },
+    "C24": {
+      "primary": "C12",
+      "overall_up": true,
+      "control_AP_unchanged": true,
+      "local_joint_up": false,
+      "all_three_at_least_C22": true
+    }
+  },
+  "comparison": "按原固定程序的同一 DEV 整体 AP 和未截断精度判定性能。C25 按 C12 作消融基点，另列 C22、C24 的比较。C26、C27 直接对照 C24。全部另报是否严格超过历史最高整体 AP C24。性能、定向反证与同背景条件分别报告。",
+  "interpretation": "各项非目标分组 AP 必须与指明的对照相同，否则先核验评分和实现。配对读数仅限同一池 4992 对，反映全体同背景正负对，不能定位到具体组或记录。不可比则对应检验待定。同一 DEV 反复使用，方向仅供探索。整体提升可能来自跨背景排序，点估计不能证明显著性、独立重复或真实生物机制。 两个条件差共享同一 DEV 和候选，不能视为独立重复。AP 和一致率不具有按分区直接相加的性质。只用原评分汇总，不索取新的分组、标签或逐行结果。",
+  "limits": "既有任务说明、C 权限和本组历史范围内的静态消融。无原记录、逐行真值、最终数据、其他组、外部模型、训练、拟合、权重搜索、数值校准或合成验收。",
+  "notation": "p、L、R 对应 pos、left、right。C24 的 H 条件是供体核心因子下降并有正竞争项。FZ 是原有背景加项。",
+  "digest_rule": "Each entry_sha256 hashes that entry without entry_sha256, JSON UTF-8, sort_keys=True, ensure_ascii=False, separators=(',',':'), no newline.",
+  "entries": [
+    {
+      "candidate": "C25",
+      "title": "排除核心共现记录后的下游互补对照",
+      "parents": [
+        "C24"
+      ],
+      "primary": "C12",
+      "targets": [
+        "downstr_intron"
+      ],
+      "negative_controls": {
+        "C12": [
+          "upstr_intron",
+          "exon"
+        ],
+        "C22": [
+          "upstr_intron",
+          "exon"
+        ],
+        "C24": [
+          "upstr_intron",
+          "exon"
+        ]
+      },
+      "controls": [
+        "C12",
+        "C22",
+        "C24"
+      ],
+      "basis": "C24 和 C22 的整体 AP 均高于 C12，但 C24 比 C22 仅高 0.00006685，三者配对率完全相同。缺少只在其余下游记录筛选的对照。",
+      "hypothesis": "下游合并多个不利信号的主要排序问题可能限于供体核心损失与竞争共现。单独在其余下游记录删去次强正项不会带来同样的改善。",
+      "rival": "在非核心共现记录中筛选本身也有价值。先前 C22 与 C24 的差异很小，可能只反映两类记录相互换序。",
+      "change": "用原 C24 条件定义集合 H，即 p 为 R 或 R+1、供体核心因子下降且竞争项为正。只在 p ≥ R 且不属于 H 时启用 C21 原最强正项规则。其余位置使用 C12，所有单项保持不变。",
+      "ablation": "C12 不筛选，C24 仅 H，C25 仅其余下游，C22 筛选全部下游。新比较 C25−C12 检验其余记录，C22−C25 检验在其余已筛选时增加 H。既有 C22−C24 与 C24−C12 仅作参照。",
+      "direction": "预期 C25−C12 的整体和下游 AP 都不为正，C22−C25 的两项均严格为正。两组新比较的同背景一致率预期均持平。上游和外显子 AP 与三个对照相同。",
+      "failure": "前一比较的任一 AP 正增或后一比较的任一 AP 非正则该分区定位预言失败。若任一配对差不为零，配对持平预言失败。另以 AP 严格高于 C12 判程序是否胜过基点，不能把负向预言符合当作性能提升。",
+      "version": "1.0.0",
+      "registered_utc": "2026-12-30T10:49:06Z",
+      "entry_sha256": "4e114056110d41c474fa4d50343a6d066959bed429806536ec1ae29eb787c1ea"
+    },
+    {
+      "candidate": "C26",
+      "title": "检验核心损失与竞争共现规则能否迁移至受体",
+      "parents": [
+        "C24"
+      ],
+      "primary": "C24",
+      "targets": [
+        "upstr_intron"
+      ],
+      "negative_controls": {
+        "C24": [
+          "exon",
+          "downstr_intron"
+        ]
+      },
+      "controls": [
+        "C24"
+      ],
+      "basis": "C24 在供体核心共现时筛选提高了下游 AP，但配对率未变。C23 同时处理上游和外显子，无法定位到受体核心损失这一小类。",
+      "hypothesis": "若核心损失和竞争信号传递的证据重复，这一现象可能同样出现在天然受体核心损失与竞争共现时。",
+      "rival": "受体和供体的竞争关系不同。核心受损后，额外竞争信号可能仍能区分下降程度，删除它会使上游排序退化。",
+      "change": "保留 C24 的供体规则。额外只在 p 为 L−2 或 L−1，受体核心因子从 wt 到 obs 严格降低且原竞争项大于零时启用相同的最强正项规则。其余不变。",
+      "ablation": "删除受体条件即 C24。既有 C23 涉及更多位置，不作为直接对照。",
+      "direction": "相对 C24，整体 AP、上游 AP 和同背景一致率都预期严格提高。外显子和下游 AP 必须不变。",
+      "failure": "整体 AP 不升则程序未胜，任一局部目标不升则迁移联合预言未通过。全部读数相同只能记为未通过，适用记录数量无法从汇总推断。",
+      "version": "1.0.0",
+      "registered_utc": "2026-12-30T10:49:06Z",
+      "entry_sha256": "7e55d769b724db3fb47360a401d0ca0d6db6c95b579704ea4ca682dfad7ac0b2"
+    },
+    {
+      "candidate": "C27",
+      "title": "供体核心损失时的位置背景是否造成无益的细分",
+      "parents": [
+        "C24"
+      ],
+      "primary": "C24",
+      "targets": [
+        "downstr_intron"
+      ],
+      "negative_controls": {
+        "C24": [
+          "upstr_intron",
+          "exon"
+        ]
+      },
+      "controls": [
+        "C24"
+      ],
+      "basis": "C24 相对 C12 下游 AP 提高约 0.041144，配对一致率不变。C24 已去掉核心共现时的次强正项，但位置背景仍会区分核心损失相同的记录。",
+      "hypothesis": "天然供体核心已损失时，紧邻位置的距离及参考易感背景可能只是在近似相同的强信号间制造无益的次序。移除背景后，保留的信号及自然同分可能更合适。",
+      "rival": "参考支持和位置仍有真实区分度，取消背景会合并有价值的排序。AP 的变化也可能来自同分阈值合并。",
+      "change": "仅 p 为 R 或 R+1 且天然供体核心因子严格降低时，删除原分数中的整个 FZ 背景加项，无论竞争项是否为正。保留 C24 的共现判定、原信号列表及原合并公式，不强制设定相同分数，不改输出精度。其他行完全沿用 C24。",
+      "ablation": "恢复 FZ 即 C24。该消融共同移除该范围内的位置和参考背景作用，不将两者的净差解释成其中一方的贡献。",
+      "direction": "预期相对 C24 整体 AP 和下游 AP 严格提高，同背景一致率不降低。上游与外显子 AP 不变。另记录配对率是否严格提高。",
+      "failure": "整体 AP 未提高则主比较失败。下游 AP 未提高或配对率下降则背景简化判据失败。配对率持平仅符合不降低的预期，不能宣称配对排序提高。",
+      "version": "1.0.0",
+      "registered_utc": "2026-12-30T10:49:06Z",
+      "entry_sha256": "b5c23be4703e7084b92982874441f2a59821450fe26dc5669360ff5359e4d8da"
+    }
+  ]
+}

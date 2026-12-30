@@ -1,0 +1,12 @@
+{
+  "agent_seconds": 381.4297344684601,
+  "best": "04b",
+  "best_S": 0.40903990540528173,
+  "finished": "2026-12-29T03:31:16+00:00",
+  "leader": "02a",
+  "leader_S": 0.4100782198210289,
+  "plan": "Do ordinal objectives and robust regression reduce the influence of unusual measurements?",
+  "round": 4,
+  "round_wall": 3.7703312769999684,
+  "stale": 3
+}

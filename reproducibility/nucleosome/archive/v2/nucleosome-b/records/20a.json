@@ -1,0 +1,103 @@
+{
+  "began": "2026-12-29T03:34:52+00:00",
+  "cv": 0.4124299576225585,
+  "dev": 0.48351368709691894,
+  "elapsed_s": 596.41,
+  "evaluations": [
+    {
+      "chromosomes": [
+        3,
+        5
+      ],
+      "complexity": {
+        "features": 79,
+        "kernel_axes": 40,
+        "landmarks": 300,
+        "slopes": 379
+      },
+      "fit_cpu_s": 0.480341,
+      "fit_wall_s": 0.480394,
+      "model_bytes": 836767,
+      "n": 2845,
+      "pearson": 0.4115970735991761,
+      "predict_cpu_s": 0.194374,
+      "predict_wall_s": 0.194339,
+      "rmse": 0.7667398061648999,
+      "spearman": 0.39743651877812924
+    },
+    {
+      "chromosomes": [
+        2,
+        4,
+        11
+      ],
+      "complexity": {
+        "features": 79,
+        "kernel_axes": 40,
+        "landmarks": 300,
+        "slopes": 379
+      },
+      "fit_cpu_s": 0.510348,
+      "fit_wall_s": 0.510391,
+      "model_bytes": 836767,
+      "n": 2647,
+      "pearson": 0.4362819737251078,
+      "predict_cpu_s": 0.177613,
+      "predict_wall_s": 0.177664,
+      "rmse": 0.7578245526224598,
+      "spearman": 0.4262682242442872
+    },
+    {
+      "chromosomes": [
+        9,
+        10,
+        12,
+        15
+      ],
+      "complexity": {
+        "features": 79,
+        "kernel_axes": 40,
+        "landmarks": 300,
+        "slopes": 379
+      },
+      "fit_cpu_s": 0.399449,
+      "fit_wall_s": 0.399461,
+      "model_bytes": 836767,
+      "n": 2855,
+      "pearson": 0.4051662428089197,
+      "predict_cpu_s": 0.21327,
+      "predict_wall_s": 0.21332,
+      "rmse": 0.7915030312567667,
+      "spearman": 0.4135851298452591
+    },
+    {
+      "chromosomes": [
+        1,
+        7,
+        14
+      ],
+      "complexity": {
+        "features": 79,
+        "kernel_axes": 40,
+        "landmarks": 300,
+        "slopes": 379
+      },
+      "fit_cpu_s": 0.712929,
+      "fit_wall_s": 0.712984,
+      "model_bytes": 836767,
+      "n": 1849,
+      "pearson": 0.47557053078359246,
+      "predict_cpu_s": 0.114604,
+      "predict_wall_s": 0.114588,
+      "rmse": 0.7599553186350235,
+      "spearman": 0.48351368709691894
+    }
+  ],
+  "finished": "2026-12-29T03:34:56+00:00",
+  "hypothesis": "Regularized whitening in compact distance",
+  "id": "20a",
+  "program_sha256": "12221f7f1b41c52799ad231f9a91c6d0bc4debd75812a4a4024e274cf9400507",
+  "rss_kib": 274056,
+  "score": 0.43612453411401203,
+  "source_bytes": 28246
+}

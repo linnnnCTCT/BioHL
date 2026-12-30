@@ -1,0 +1,13 @@
+method,input,source,reported_scope,alignment,pooled_RMSE,pooled_Pearson,pooled_Spearman,mean_protein_Spearman,median_protein_Spearman,detail
+ESM,sequence,SPURS Fig 2c,28 WT,verified WT aggregates,,,,0.41259286,0.45595,Zero-shot likelihood difference. Source column says ESM
+FT-ESM,sequence,SPURS Fig 2c,28 WT,verified WT aggregates,,,,0.70009643,0.69940,Fine-tuned. Source column says FT-ESM
+ProteinMPNN,WT structure,SPURS Fig 2c,28 WT,verified WT aggregates,,,,0.56509286,0.61490,Zero-shot likelihood difference
+FT-ProteinMPNN,WT structure,SPURS Fig 2c,28 WT,verified WT aggregates,,,,0.76177500,0.76895,Fine-tuned
+ThermoMPNN,WT structure,SPURS Fig 2b,28 WT,verified WT aggregates,,,,0.76299643,0.76525,Source table rounded per protein
+SPURS,WT structure + sequence,SPURS Fig 2b,28 WT,verified WT aggregates,,,,0.79686786,0.82655,ESM2 + ProteinMPNN. Extra train and validation filtering
+HERMES py_050_ft_mega_thermompnn_ddg_st,WT structure,HERMES GitHub test_results,28 WT,verified WT aggregates,,0.6793,0.6149,0.67565,0.68180,Mean across 10 single checkpoints. Overall columns from logs. No ensemble
+GraphESMStable,WT structure + sequence,GraphESMStable v1 Table 1,28312 reported and 28 WT,historical only,,,,,0.84,ESM2 + graph. No per-row match established
+ThermoMPNN,WT structure,ThermoMPNN Table 2,28312 reported and 28 WT,historical only,0.71,0.75,0.73,,,Pooled. Separate from SPURS re-evaluation
+ProteinMPNN,WT structure,ThermoMPNN Table 2,28312 reported and 28 WT,historical only,1.30,0.43,0.49,,,Score proxy. Do not assume kcal/mol calibration
+PROSTATA,sequence,ThermoMPNN Table 2,Megascale test,historical only,0.83,0.64,0.59,,,Retrained on Megascale
+RaSP,WT structure,ThermoMPNN Table 2,Megascale test,historical only,1.08,0.71,0.67,,,Retrained on Megascale

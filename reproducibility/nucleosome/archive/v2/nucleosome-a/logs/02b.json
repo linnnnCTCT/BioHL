@@ -1,0 +1,74 @@
+{
+  "S": 0.4098138594929714,
+  "code": {
+    "PROTOCOL.md": "dd4f6fce2992658f4b1064de656fe971ce94f6dd0868a69d4bbe94852128871f",
+    "data-lock.json": "bcf5e94dbbb75b189b9ceb9e6292b1409635096e8d39cfc963f906405fe816e3",
+    "features.py": "426737615ed2f7009964c2e8a3eb5ee8679253f8ec472841adc3093be2452e09",
+    "learn.py": "467fcaf734acf926418f3b7338c17facebcd13dc0452c8b2c6aeac87849ff05a",
+    "metrics.py": "ce5a9ba6cdfc6a66be0a65918307de5a8ded41dbd04c686fc36281d2e41af3d8",
+    "rounds/r02.py": "8a2f3121c0df300f31efb898ed8f324bd7fc667b466bcdd62d420f46aa8dedc0",
+    "search.py": "0c74c1f64dbbc3cec176db29cc802abb5134af6cf70730cfbd3dfbc0d354f687"
+  },
+  "cv": {
+    "pearson": 0.38964728817068667,
+    "rho": 0.3803839979449235,
+    "rmse": 0.7823946471876275
+  },
+  "dev": {
+    "pearson": 0.4349781205024029,
+    "rho": 0.4392437210410193,
+    "rmse": 0.7777024778087293
+  },
+  "finished": "2026-12-29T03:30:22+00:00",
+  "folds": [
+    {
+      "pearson": 0.37857740752634833,
+      "rho": 0.36569768394856267,
+      "rmse": 0.7784376448603577
+    },
+    {
+      "pearson": 0.4109613829803842,
+      "rho": 0.3927349041432893,
+      "rmse": 0.7680322914422796
+    },
+    {
+      "pearson": 0.37940307400532747,
+      "rho": 0.3827194057429185,
+      "rmse": 0.8007140052602454
+    }
+  ],
+  "id": "02b",
+  "nbytes": 702,
+  "ncols": 65,
+  "peak_kib": 156900,
+  "resources": {
+    "cv_fit_predict": {
+      "cpu": 0.02468071800000038,
+      "wall": 0.024679954000021098
+    },
+    "dev_features": {
+      "cpu": 0.051196448999999866,
+      "wall": 0.05119139600003564
+    },
+    "fit": {
+      "cpu": 0.011924869000000005,
+      "wall": 0.012530850000018745
+    },
+    "predict": {
+      "cpu": 0.00013564599999993376,
+      "wall": 0.00013495399997509594
+    },
+    "train_features": {
+      "cpu": 0.3510263469999999,
+      "wall": 0.3524857560000214
+    }
+  },
+  "scalars": 66,
+  "spec": {
+    "alpha": 100,
+    "blocks": "word2 word3 patch5 gc_spline gc_caps:300",
+    "fit": "ridge",
+    "idea": "Piecewise unwrapping from either end"
+  },
+  "started": "2026-12-29T03:30:22+00:00"
+}

@@ -1,0 +1,95 @@
+{
+  "began": "2026-12-29T03:30:22+00:00",
+  "cv": 0.40595578545559047,
+  "dev": 0.4715392818809909,
+  "elapsed_s": 325.03,
+  "evaluations": [
+    {
+      "chromosomes": [
+        3,
+        5
+      ],
+      "complexity": {
+        "features": 40,
+        "slopes": 40
+      },
+      "fit_cpu_s": 0.145595,
+      "fit_wall_s": 0.145845,
+      "model_bytes": 1052,
+      "n": 2845,
+      "pearson": 0.4001241606923013,
+      "predict_cpu_s": 0.068929,
+      "predict_wall_s": 0.069051,
+      "rmse": 0.770954136446178,
+      "spearman": 0.3881537835420257
+    },
+    {
+      "chromosomes": [
+        2,
+        4,
+        11
+      ],
+      "complexity": {
+        "features": 40,
+        "slopes": 40
+      },
+      "fit_cpu_s": 0.141963,
+      "fit_wall_s": 0.14195,
+      "model_bytes": 1052,
+      "n": 2647,
+      "pearson": 0.4248653678631246,
+      "predict_cpu_s": 0.06074,
+      "predict_wall_s": 0.060721,
+      "rmse": 0.7624108201385916,
+      "spearman": 0.4214210830674686
+    },
+    {
+      "chromosomes": [
+        9,
+        10,
+        12,
+        15
+      ],
+      "complexity": {
+        "features": 40,
+        "slopes": 40
+      },
+      "fit_cpu_s": 0.134929,
+      "fit_wall_s": 0.134984,
+      "model_bytes": 1052,
+      "n": 2855,
+      "pearson": 0.39552022887118227,
+      "predict_cpu_s": 0.065819,
+      "predict_wall_s": 0.065802,
+      "rmse": 0.795161230377034,
+      "spearman": 0.40829248975727717
+    },
+    {
+      "chromosomes": [
+        1,
+        7,
+        14
+      ],
+      "complexity": {
+        "features": 40,
+        "slopes": 40
+      },
+      "fit_cpu_s": 0.251331,
+      "fit_wall_s": 0.251316,
+      "model_bytes": 1052,
+      "n": 1849,
+      "pearson": 0.46200250752111494,
+      "predict_cpu_s": 0.041673,
+      "predict_wall_s": 0.041721,
+      "rmse": 0.7661837523863734,
+      "spearman": 0.4715392818809909
+    }
+  ],
+  "finished": "2026-12-29T03:30:25+00:00",
+  "hypothesis": "Selected skew squares and composition-gated gradients",
+  "id": "06c",
+  "program_sha256": "d7c5428c103d638a02bdf7e8b7ae68c57fc6c4f749229c4deccde471f4493fb4",
+  "rss_kib": 207632,
+  "score": 0.4278169509307239,
+  "source_bytes": 7630
+}

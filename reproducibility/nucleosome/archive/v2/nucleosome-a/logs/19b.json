@@ -1,0 +1,74 @@
+{
+  "S": 0.4530221210784589,
+  "code": {
+    "PROTOCOL.md": "dd4f6fce2992658f4b1064de656fe971ce94f6dd0868a69d4bbe94852128871f",
+    "data-lock.json": "bcf5e94dbbb75b189b9ceb9e6292b1409635096e8d39cfc963f906405fe816e3",
+    "features.py": "9e3c332c31a224952bb800c78da02f6172f1f064bc0055b5613ec4efa5deeef5",
+    "learn.py": "c60a5cb3cec3dee97a10d77cd45bc76b9355872f8ba9ee07453b25ae8c0e8a7a",
+    "metrics.py": "ce5a9ba6cdfc6a66be0a65918307de5a8ded41dbd04c686fc36281d2e41af3d8",
+    "rounds/r19.py": "067ab578f31785b4a6c3e9541f0bd407251fd724f8b52917bf2961af134b9187",
+    "search.py": "1a73dbd8ed79f1aee3027c862e6afd655065342b10065b03b358cd62c406264d"
+  },
+  "cv": {
+    "pearson": 0.4137633825055851,
+    "rho": 0.4129998149667456,
+    "rmse": 0.7743371104794529
+  },
+  "dev": {
+    "pearson": 0.4881146682010874,
+    "rho": 0.4930444271901722,
+    "rmse": 0.7539715473370948
+  },
+  "finished": "2026-12-29T03:35:53+00:00",
+  "folds": [
+    {
+      "pearson": 0.3955801297793332,
+      "rho": 0.39974117816189086,
+      "rmse": 0.7756149716788774
+    },
+    {
+      "pearson": 0.4374311500153657,
+      "rho": 0.4300427305040968,
+      "rmse": 0.7572932302992615
+    },
+    {
+      "pearson": 0.40827886772205635,
+      "rho": 0.409215536234249,
+      "rmse": 0.7901031294602199
+    }
+  ],
+  "id": "19b",
+  "nbytes": 100125,
+  "ncols": 221,
+  "peak_kib": 205472,
+  "resources": {
+    "cv_fit_predict": {
+      "cpu": 0.20066533099999995,
+      "wall": 0.2006607039999153
+    },
+    "dev_features": {
+      "cpu": 0.07932846700000007,
+      "wall": 0.07932358499999737
+    },
+    "fit": {
+      "cpu": 0.089373661,
+      "wall": 0.08936883599994871
+    },
+    "predict": {
+      "cpu": 0.005044149000000164,
+      "wall": 0.005040983999947457
+    },
+    "train_features": {
+      "cpu": 0.4720894630000001,
+      "wall": 0.47209306299998843
+    }
+  },
+  "scalars": 12479,
+  "spec": {
+    "alpha": 100,
+    "blocks": "g ramp skew_polynomial:800 word2 word3 patch5 gc_spline gc_tri:2200 gc_runs:500 entropy:700 simplex:1400 end_contrast:950 ramp_tensor:1200 sat_ramp:1250",
+    "fit": "nystrom",
+    "idea": "Empirical low-rank kernel with composition skew"
+  },
+  "started": "2026-12-29T03:35:52+00:00"
+}

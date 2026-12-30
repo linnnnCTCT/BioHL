@@ -1,0 +1,106 @@
+{
+  "A00": {
+    "complete_unique_finite": true,
+    "csv_sha256": "84ad6a387044b0b457b91e47b1f30896c2e9a77171003c64bd8172dd07c7db9d",
+    "dev_exact_replay": false,
+    "elapsed_seconds": 0.359,
+    "n": 28172,
+    "non_runtime_reads": [
+      "input.csv",
+      "predict.py"
+    ],
+    "nonconstant_proteins": 28,
+    "opened": [
+      "input.csv",
+      "predict.py",
+      "prediction.csv"
+    ]
+  },
+  "A28": {
+    "complete_unique_finite": true,
+    "csv_sha256": "35fb2401035e9129b17e07f671a3e97c7ba7c78fc0ac9e37721fe713ff20cc22",
+    "dev_exact_replay": false,
+    "elapsed_seconds": 1.556,
+    "n": 28172,
+    "non_runtime_reads": [
+      "input.csv",
+      "model.json",
+      "predict.py"
+    ],
+    "nonconstant_proteins": 28,
+    "opened": [
+      "input.csv",
+      "model.json",
+      "predict.py",
+      "prediction.csv"
+    ]
+  },
+  "B00": {
+    "complete_unique_finite": true,
+    "csv_sha256": "d0378daf8a760d54915ecf2f9312ec448bca9c86b14aa748983d4331f117713f",
+    "dev_exact_replay": false,
+    "elapsed_seconds": 0.356,
+    "n": 28172,
+    "non_runtime_reads": [
+      "input.csv",
+      "predict.py"
+    ],
+    "nonconstant_proteins": 28,
+    "opened": [
+      "input.csv",
+      "predict.py",
+      "prediction.csv"
+    ]
+  },
+  "B28": {
+    "complete_unique_finite": true,
+    "csv_sha256": "283bdbb3e56f9991ab91db01e446d05a8be565810dec801910c177e53ea15889",
+    "dev_exact_replay": false,
+    "elapsed_seconds": 0.461,
+    "n": 28172,
+    "non_runtime_reads": [
+      "input.csv",
+      "predict.py"
+    ],
+    "nonconstant_proteins": 28,
+    "opened": [
+      "input.csv",
+      "predict.py",
+      "prediction.csv"
+    ]
+  },
+  "C00": {
+    "complete_unique_finite": true,
+    "csv_sha256": "189a96bf56861d657cc52a2aa37ccc0c8bb066e93395c76343e89b8df6569109",
+    "dev_exact_replay": false,
+    "elapsed_seconds": 0.339,
+    "n": 28172,
+    "non_runtime_reads": [
+      "input.csv",
+      "predict.py"
+    ],
+    "nonconstant_proteins": 28,
+    "opened": [
+      "input.csv",
+      "predict.py",
+      "prediction.csv"
+    ]
+  },
+  "C26": {
+    "complete_unique_finite": true,
+    "csv_sha256": "da1d4a41a045e78dfd45d3dd84c9c673be2984a07954c48e9951c1f25431a465",
+    "dev_exact_replay": false,
+    "elapsed_seconds": 0.389,
+    "n": 28172,
+    "non_runtime_reads": [
+      "input.csv",
+      "predict.py"
+    ],
+    "nonconstant_proteins": 28,
+    "opened": [
+      "input.csv",
+      "predict.py",
+      "prediction.csv"
+    ]
+  }
+}

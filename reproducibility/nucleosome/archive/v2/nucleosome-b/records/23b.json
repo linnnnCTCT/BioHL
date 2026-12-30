@@ -1,0 +1,95 @@
+{
+  "began": "2026-12-29T03:35:54+00:00",
+  "cv": 0.42022510624539905,
+  "dev": 0.4846961125326406,
+  "elapsed_s": 658.61,
+  "evaluations": [
+    {
+      "chromosomes": [
+        3,
+        5
+      ],
+      "complexity": {
+        "features": 746,
+        "slopes": 746
+      },
+      "fit_cpu_s": 0.544497,
+      "fit_wall_s": 0.54449,
+      "model_bytes": 1773048,
+      "n": 2845,
+      "pearson": 0.4152528204866521,
+      "predict_cpu_s": 0.182364,
+      "predict_wall_s": 0.18235,
+      "rmse": 0.7656516832154685,
+      "spearman": 0.40620655344084755
+    },
+    {
+      "chromosomes": [
+        2,
+        4,
+        11
+      ],
+      "complexity": {
+        "features": 746,
+        "slopes": 746
+      },
+      "fit_cpu_s": 0.475678,
+      "fit_wall_s": 0.475737,
+      "model_bytes": 1836408,
+      "n": 2647,
+      "pearson": 0.43929498234409087,
+      "predict_cpu_s": 0.173537,
+      "predict_wall_s": 0.173519,
+      "rmse": 0.7565068119246687,
+      "spearman": 0.4306239685033348
+    },
+    {
+      "chromosomes": [
+        9,
+        10,
+        12,
+        15
+      ],
+      "complexity": {
+        "features": 746,
+        "slopes": 746
+      },
+      "fit_cpu_s": 0.542184,
+      "fit_wall_s": 0.542164,
+      "model_bytes": 1769848,
+      "n": 2855,
+      "pearson": 0.4172474779135751,
+      "predict_cpu_s": 0.241747,
+      "predict_wall_s": 0.241736,
+      "rmse": 0.7872443006958342,
+      "spearman": 0.42384479679201487
+    },
+    {
+      "chromosomes": [
+        1,
+        7,
+        14
+      ],
+      "complexity": {
+        "features": 746,
+        "slopes": 746
+      },
+      "fit_cpu_s": 0.882978,
+      "fit_wall_s": 0.883732,
+      "model_bytes": 2683448,
+      "n": 1849,
+      "pearson": 0.47771193000194395,
+      "predict_cpu_s": 0.118867,
+      "predict_wall_s": 0.118955,
+      "rmse": 0.7586769467695879,
+      "spearman": 0.4846961125326406
+    }
+  ],
+  "finished": "2026-12-29T03:35:58+00:00",
+  "hypothesis": "Cross-family interactions only on the rank sphere",
+  "id": "23b",
+  "program_sha256": "88ef96aaabb5f7d5922074089fcd033173b94b9b9cc5d7733f33006a3f32fc60",
+  "rss_kib": 362672,
+  "score": 0.44171544167447957,
+  "source_bytes": 32171
+}

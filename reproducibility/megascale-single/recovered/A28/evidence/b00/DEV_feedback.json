@@ -1,0 +1,38 @@
+{
+  "candidate": "A00",
+  "prediction_sha256": "3fa22038bf009b43f0762c46a21802f97daaec3f69baf3b0899cb0d4c499adf2",
+  "primary_metric": "median of per-protein Spearman",
+  "scores": {
+    "clusters": 18,
+    "defined_proteins": {
+      "mae": 31,
+      "pearson": 31,
+      "rmse": 31,
+      "spearman": 31
+    },
+    "n": 27328,
+    "pooled": {
+      "mae": 0.7217796768853707,
+      "pearson": 0.5335788196889474,
+      "rmse": 0.9387412105907411,
+      "spearman": 0.4637932078017847
+    },
+    "primary": 0.482786703762628,
+    "protein_mean": {
+      "mae": 0.7175834966932961,
+      "pearson": 0.5463524783470324,
+      "rmse": 0.928596604808378,
+      "spearman": 0.4739095414718627
+    },
+    "protein_median": {
+      "mae": 0.6950577394798881,
+      "pearson": 0.5870533572911081,
+      "rmse": 0.9129334174400657,
+      "spearman": 0.482786703762628
+    },
+    "proteins": 31
+  },
+  "split": "DEV",
+  "track": "MS1-v1 sequence",
+  "units": "kcal/mol"
+}

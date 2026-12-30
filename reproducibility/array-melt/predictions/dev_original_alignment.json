@@ -1,0 +1,58 @@
+{
+  "A_prior": {
+    "n": 1315,
+    "identical_prediction_strings": 1315,
+    "max_abs_difference": 0.0,
+    "source_archive": "track-A-reference-00.zip",
+    "source_member": "reference-00/predictions.csv",
+    "source_archive_sha256": "21061db0b7aaf4c1118cbf849407ea67b45e4c40bf2600138f669c9a11b3c558"
+  },
+  "B_prior": {
+    "n": 1315,
+    "identical_prediction_strings": 1315,
+    "max_abs_difference": 0.0,
+    "source_archive": "track-B-reference-00.zip",
+    "source_member": "predictions.csv",
+    "source_archive_sha256": "8e9eaadabc09dac5e290b939c0a6701be8f9877bd98e953e730fd9dd2f8204f2"
+  },
+  "A_final": {
+    "n": 1315,
+    "identical_prediction_strings": 1315,
+    "max_abs_difference": 0.0,
+    "source_archive": "track-A-stage1.zip",
+    "source_member": "track-A-stage1/finalist/dev.csv",
+    "source_archive_sha256": "3e071735dbc0a32ad7a01f04f5b26f361373835bb30869a5b6ab2bab162d2435"
+  },
+  "B_final": {
+    "n": 1315,
+    "identical_prediction_strings": 1315,
+    "max_abs_difference": 0.0,
+    "source_archive": "track-B-stage1-frozen.zip",
+    "source_member": "finalist/dev.csv",
+    "source_archive_sha256": "9c3f19113d4961dd1d5ded4967d72e867a29bae7c8959effa9754b7479900e35"
+  },
+  "AM41": {
+    "n": 1315,
+    "identical_prediction_strings": 1315,
+    "max_abs_difference": 0.0,
+    "source_archive": "AM-retro-1.0.0.zip",
+    "source_member": "AM-retro-1.0.0/dev/41.csv",
+    "source_archive_sha256": "b79ac156bfcff3a8d97490aeaed2bbbe453099336f0e7d10bf0b2901158bd862"
+  },
+  "AM46": {
+    "n": 1315,
+    "identical_prediction_strings": 1315,
+    "max_abs_difference": 0.0,
+    "source_archive": "AM-retro-1.0.0.zip",
+    "source_member": "AM-retro-1.0.0/dev/46.csv",
+    "source_archive_sha256": "b79ac156bfcff3a8d97490aeaed2bbbe453099336f0e7d10bf0b2901158bd862"
+  },
+  "Rich88": {
+    "n": 1315,
+    "identical_prediction_strings": 1315,
+    "max_abs_difference": 0.0,
+    "source_archive": "AM-retro-1.0.0.zip",
+    "source_member": "AM-retro-1.0.0/dev/Rich88.csv",
+    "source_archive_sha256": "b79ac156bfcff3a8d97490aeaed2bbbe453099336f0e7d10bf0b2901158bd862"
+  }
+}

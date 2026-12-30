@@ -1,0 +1,17 @@
+{
+  "excerpts": {
+    "cell": {
+      "first": 23,
+      "last": 38,
+      "sha256": "23ae0326474a80f8fbcb047a85b67393cf5036f3c4199c5f98001ebb8d802ed0"
+    },
+    "verify_results": {
+      "first": 39,
+      "last": 80,
+      "sha256": "400831d3c7c0719d577b7f85f89ecd3eadeb741a3f4229687d419f9b7f16fba1"
+    }
+  },
+  "line_numbers": "one-based inclusive",
+  "sha256": "0b46be1af72357c82c130bb596eaf34eaf49b7264c47e054cc0dd15a0ac8abe6",
+  "source": "verify_final.py"
+}

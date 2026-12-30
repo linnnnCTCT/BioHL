@@ -1,0 +1,103 @@
+{
+  "began": "2026-12-29T03:34:15+00:00",
+  "cv": 0.4176438771594683,
+  "dev": 0.4828388681902185,
+  "elapsed_s": 559.88,
+  "evaluations": [
+    {
+      "chromosomes": [
+        3,
+        5
+      ],
+      "complexity": {
+        "features": 79,
+        "kernel_axes": 40,
+        "landmarks": 300,
+        "slopes": 379
+      },
+      "fit_cpu_s": 0.490517,
+      "fit_wall_s": 0.490897,
+      "model_bytes": 823933,
+      "n": 2845,
+      "pearson": 0.4156592242655533,
+      "predict_cpu_s": 0.20321,
+      "predict_wall_s": 0.203322,
+      "rmse": 0.765080680359419,
+      "spearman": 0.4028028726761262
+    },
+    {
+      "chromosomes": [
+        2,
+        4,
+        11
+      ],
+      "complexity": {
+        "features": 79,
+        "kernel_axes": 40,
+        "landmarks": 300,
+        "slopes": 379
+      },
+      "fit_cpu_s": 0.459804,
+      "fit_wall_s": 0.460109,
+      "model_bytes": 823933,
+      "n": 2647,
+      "pearson": 0.44008149913074196,
+      "predict_cpu_s": 0.200602,
+      "predict_wall_s": 0.200744,
+      "rmse": 0.7562895090397547,
+      "spearman": 0.4310892346041797
+    },
+    {
+      "chromosomes": [
+        9,
+        10,
+        12,
+        15
+      ],
+      "complexity": {
+        "features": 79,
+        "kernel_axes": 40,
+        "landmarks": 300,
+        "slopes": 379
+      },
+      "fit_cpu_s": 0.445137,
+      "fit_wall_s": 0.445449,
+      "model_bytes": 823933,
+      "n": 2855,
+      "pearson": 0.4109381471863443,
+      "predict_cpu_s": 0.209365,
+      "predict_wall_s": 0.209419,
+      "rmse": 0.7890087640265547,
+      "spearman": 0.41903952419809903
+    },
+    {
+      "chromosomes": [
+        1,
+        7,
+        14
+      ],
+      "complexity": {
+        "features": 79,
+        "kernel_axes": 40,
+        "landmarks": 300,
+        "slopes": 379
+      },
+      "fit_cpu_s": 0.747538,
+      "fit_wall_s": 0.74809,
+      "model_bytes": 823933,
+      "n": 1849,
+      "pearson": 0.476964199433742,
+      "predict_cpu_s": 0.133809,
+      "predict_wall_s": 0.133999,
+      "rmse": 0.759298010211844,
+      "spearman": 0.4828388681902185
+    }
+  ],
+  "finished": "2026-12-29T03:34:19+00:00",
+  "hypothesis": "Multiplicative interaction of angle and rank similarity",
+  "id": "18b",
+  "program_sha256": "bbab3d774e8e90512dbaa91ba8e259691e3d0f5ba5571c18802e9a26ea97b60c",
+  "rss_kib": 273948,
+  "score": 0.4393755408363851,
+  "source_bytes": 26074
+}

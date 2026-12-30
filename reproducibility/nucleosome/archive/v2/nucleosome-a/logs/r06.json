@@ -1,0 +1,12 @@
+{
+  "agent_seconds": 415.12765979766846,
+  "best": "06b",
+  "best_S": 0.4147674366487265,
+  "finished": "2026-12-29T03:31:50+00:00",
+  "leader": "06b",
+  "leader_S": 0.4147674366487265,
+  "plan": "Does a mixture of locally estimated response surfaces outperform a single GC gate?",
+  "round": 6,
+  "round_wall": 4.584640089000004,
+  "stale": 0
+}

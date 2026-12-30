@@ -1,0 +1,32 @@
+work,source,endpoint,method,scope,reference_n,record_n,spearman,precision,aggregation,comparison_to_v6
+GraphESMStable v1,Table 1,D1,GraphESMStable,MegaScale,28,28312,0.84,reported,median,unmatched
+GraphESMStable v1,Table 1,D1,SPURS,MegaScale,28,28312,0.83,reported,median,unmatched
+GraphESMStable v1,Table 1,D1,ThermoMPNN,MegaScale,28,28312,0.77,reported,median,unmatched
+GraphESMStable v1,Table 4 and Figure 3,D2,GraphESMStable,double panel,,,0.60,approximate,unspecified mean,unmatched
+GraphESMStable v1,Table 4 and Figure 3,D2,SPURS,double panel,,,0.58,approximate,unspecified mean,unmatched
+GraphESMStable v1,Table 4,D2,ThermoMPNN additive,double panel,,,0.44,approximate,unspecified mean,unmatched
+GraphESMStable v1,Figure 3,epistatic term,GraphESMStable,double panel,,,0.35,approximate indexed figure only,unknown,unmatched
+GraphESMStable v1,Figure 3,epistatic term,SPURS,double panel,,,0.30,approximate indexed figure only,unknown,unmatched
+GraphESMStable v1,Figure 3,D2,additive model,double panel,,,0.52,approximate indexed figure only,unknown,unmatched
+Li and Luo,Figure 2b,D1,SPURS,MegaScale nominal,28,28312,0.83,reported,median,unmatched
+Li and Luo,Figure 2b,D1,ThermoMPNN,MegaScale nominal,28,28312,0.77,reported,median,unmatched
+Li and Luo,Supplementary Table 1,D1,SPURS,MegaScale nominal,28,28312,0.74,reported,dataset level,unmatched
+Li and Luo,Supplementary Table 1,D1,ThermoMPNN,MegaScale nominal,28,28312,0.72,reported,dataset level,unmatched
+Li and Luo,Supplementary Tables 4 and 7,D2,SPURS,MegaScale nominal,20,22081,0.59,reported,dataset level,unmatched
+Li and Luo,Supplementary Tables 4 and 7,D2,SPURS additive,MegaScale nominal,20,22081,0.52,reported,dataset level,unmatched
+Li and Luo,Supplementary Tables 4 and 7,D2,ThermoMPNN additive,MegaScale nominal,20,22081,0.45,reported,dataset level,unmatched
+Dieckhaus et al. PNAS,Table 1,D1,ThermoMPNN,MegaScale test,28,,0.725,reported SD 0.003,pooled then mean across runs,unmatched
+Dieckhaus et al. PNAS,Table 2,D1,ThermoMPNN,MegaScale test,28,,0.73,reported,pooled,unmatched
+Dieckhaus and Kuhlman,Table 1,D2,ThermoMPNN-D ensemble,MegaScale-D fixed,20,18574,0.55,reported,dataset level,unmatched
+Dieckhaus and Kuhlman,Table 1,D2,ThermoMPNN-D ensemble,PTMUL-D,83,536,0.59,reported,dataset level,unmatched
+Dieckhaus and Kuhlman,Figure 3a unstarred,D2,ThermoMPNN-D,MegaScale-D 5-fold,153,127476,0.54,approximate read from figure,fold combination unverified,unmatched
+Dieckhaus and Kuhlman,Figure 3a unstarred,D2,ThermoMPNN additive,MegaScale-D 5-fold,153,127476,0.58,approximate read from figure,fold combination unverified,unmatched
+Dieckhaus and Kuhlman,Figure 3a starred and section 2.4,D2,ThermoMPNN-D,MegaScale cDNA2,18,22913,0.55,approximate read from figure,dataset level,unmatched
+Dieckhaus and Kuhlman,Figure 3a starred and section 2.4,D2,ThermoMPNN additive,MegaScale cDNA2,18,22913,0.59,reported rounded in text,dataset level,unmatched
+Dieckhaus and Kuhlman,Figure 2d and section 2.4,D2,measured single oracle,MegaScale-D,,,0.81,reported,experimental association,unmatched
+Dieckhaus and Kuhlman,section 2.4 referring to Table S2,interaction,FoldX,MegaScale-D,,,0.25,reported in text,unknown,unmatched
+Dieckhaus and Kuhlman,section 2.4 referring to Table S2,interaction,MAESTRO,MegaScale-D,,,0.24,reported in text,unknown,unmatched
+Dieckhaus and Kuhlman,Table S2,interaction,ThermoMPNN-D,MegaScale-D,,,,not verified,unknown,unmatched
+ThermoMPNN-D repository,benchmark.ipynb cell 5,D1,ThermoMPNN,example,,28172,0.7186527252,notebook,pooled example,unmatched
+ThermoMPNN-D repository,benchmark.ipynb cell 9,D2,ThermoMPNN additive,example,,19671,0.5299539335,notebook,pooled example,unmatched
+ThermoMPNN-D repository,benchmark.ipynb cell 13,D2,ThermoMPNN-D,example,,19671,0.5570732355,notebook,pooled example,unmatched

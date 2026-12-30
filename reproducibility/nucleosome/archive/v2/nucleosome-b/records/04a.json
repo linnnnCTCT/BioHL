@@ -1,0 +1,95 @@
+{
+  "began": "2026-12-29T03:29:40+00:00",
+  "cv": 0.40123012358443405,
+  "dev": 0.46200595527095406,
+  "elapsed_s": 282.06,
+  "evaluations": [
+    {
+      "chromosomes": [
+        3,
+        5
+      ],
+      "complexity": {
+        "features": 31,
+        "slopes": 31
+      },
+      "fit_cpu_s": 0.091847,
+      "fit_wall_s": 0.092049,
+      "model_bytes": 879,
+      "n": 2845,
+      "pearson": 0.3933808168932054,
+      "predict_cpu_s": 0.045254,
+      "predict_wall_s": 0.04524,
+      "rmse": 0.773536021261486,
+      "spearman": 0.38419134379618486
+    },
+    {
+      "chromosomes": [
+        2,
+        4,
+        11
+      ],
+      "complexity": {
+        "features": 31,
+        "slopes": 31
+      },
+      "fit_cpu_s": 0.100674,
+      "fit_wall_s": 0.101115,
+      "model_bytes": 879,
+      "n": 2647,
+      "pearson": 0.4169858340659256,
+      "predict_cpu_s": 0.041341,
+      "predict_wall_s": 0.041505,
+      "rmse": 0.7655164091970688,
+      "spearman": 0.4142166731022213
+    },
+    {
+      "chromosomes": [
+        9,
+        10,
+        12,
+        15
+      ],
+      "complexity": {
+        "features": 31,
+        "slopes": 31
+      },
+      "fit_cpu_s": 0.078418,
+      "fit_wall_s": 0.078426,
+      "model_bytes": 879,
+      "n": 2855,
+      "pearson": 0.39627116205085555,
+      "predict_cpu_s": 0.034609,
+      "predict_wall_s": 0.034616,
+      "rmse": 0.7943106032764523,
+      "spearman": 0.40528235385489597
+    },
+    {
+      "chromosomes": [
+        1,
+        7,
+        14
+      ],
+      "complexity": {
+        "features": 31,
+        "slopes": 31
+      },
+      "fit_cpu_s": 0.116801,
+      "fit_wall_s": 0.116986,
+      "model_bytes": 879,
+      "n": 1849,
+      "pearson": 0.4590772105102254,
+      "predict_cpu_s": 0.022032,
+      "predict_wall_s": 0.022023,
+      "rmse": 0.7678838532055725,
+      "spearman": 0.46200595527095406
+    }
+  ],
+  "finished": "2026-12-29T03:29:42+00:00",
+  "hypothesis": "Exact A/T and G/C tract length spectrum",
+  "id": "04a",
+  "program_sha256": "eed9f0cf9653e89971388e55391a8bf2e51030de78c9d0b94a3d7d6e2d2e1a7d",
+  "rss_kib": 157320,
+  "score": 0.42148873414660737,
+  "source_bytes": 4426
+}

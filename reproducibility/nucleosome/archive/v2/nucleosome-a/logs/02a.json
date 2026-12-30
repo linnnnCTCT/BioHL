@@ -1,0 +1,74 @@
+{
+  "S": 0.4100782198210289,
+  "code": {
+    "PROTOCOL.md": "dd4f6fce2992658f4b1064de656fe971ce94f6dd0868a69d4bbe94852128871f",
+    "data-lock.json": "bcf5e94dbbb75b189b9ceb9e6292b1409635096e8d39cfc963f906405fe816e3",
+    "features.py": "426737615ed2f7009964c2e8a3eb5ee8679253f8ec472841adc3093be2452e09",
+    "learn.py": "467fcaf734acf926418f3b7338c17facebcd13dc0452c8b2c6aeac87849ff05a",
+    "metrics.py": "ce5a9ba6cdfc6a66be0a65918307de5a8ded41dbd04c686fc36281d2e41af3d8",
+    "rounds/r02.py": "8a2f3121c0df300f31efb898ed8f324bd7fc667b466bcdd62d420f46aa8dedc0",
+    "search.py": "0c74c1f64dbbc3cec176db29cc802abb5134af6cf70730cfbd3dfbc0d354f687"
+  },
+  "cv": {
+    "pearson": 0.388972237368558,
+    "rho": 0.38022163263942543,
+    "rmse": 0.7826112297926162
+  },
+  "dev": {
+    "pearson": 0.4342940602870511,
+    "rho": 0.4399348070026323,
+    "rmse": 0.7779705952264989
+  },
+  "finished": "2026-12-29T03:30:22+00:00",
+  "folds": [
+    {
+      "pearson": 0.37907737729911917,
+      "rho": 0.3664178030431076,
+      "rmse": 0.7782683458984279
+    },
+    {
+      "pearson": 0.4081049004663936,
+      "rho": 0.3908788254652275,
+      "rmse": 0.7690315567272047
+    },
+    {
+      "pearson": 0.37973443434016135,
+      "rho": 0.3833682694099412,
+      "rmse": 0.8005337867522159
+    }
+  ],
+  "id": "02a",
+  "nbytes": 734,
+  "ncols": 69,
+  "peak_kib": 157884,
+  "resources": {
+    "cv_fit_predict": {
+      "cpu": 0.02040954500000014,
+      "wall": 0.020407893000026434
+    },
+    "dev_features": {
+      "cpu": 0.039054303999999984,
+      "wall": 0.039049607999970704
+    },
+    "fit": {
+      "cpu": 0.015335749999999981,
+      "wall": 0.015332277999959842
+    },
+    "predict": {
+      "cpu": 6.233199999994277e-05,
+      "wall": 6.21419999902173e-05
+    },
+    "train_features": {
+      "cpu": 0.3338655559999999,
+      "wall": 0.33489135799999303
+    }
+  },
+  "scalars": 70,
+  "spec": {
+    "alpha": 100,
+    "blocks": "word2 word3 patch5 gc_spline gc_modes:900",
+    "fit": "ridge",
+    "idea": "Symmetric low-frequency GC field"
+  },
+  "started": "2026-12-29T03:30:21+00:00"
+}

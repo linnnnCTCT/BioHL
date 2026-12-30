@@ -1,0 +1,44 @@
+{
+  "absolute_error": {
+    "AP": 5.551115123125783e-17,
+    "paired_AP_difference": 0.0,
+    "reference_AP": 5.551115123125783e-17
+  },
+  "aggregate_sha256": "5121d35b8e11ce087831f8373030981cb6a7c1f92ce5a8729fd5061fbd72cf06",
+  "aggregated_only": true,
+  "archive_sha256": "1a21b5278a6e3b5cb4970d9c7d5035aecf3aa0c00950e53fa230720ae9b2d5d9",
+  "at_utc": "2026-12-30T13:02:27.462509+00:00",
+  "author_disclosure": false,
+  "bootstrap_check": "Fixed scorer output, PCG64 seed 20261230, 10,000 paired draws across 526 groups. No second invocation or alternative interval.",
+  "candidate": "A29",
+  "cohort_lock": "14d4a481f8b07112e9307086dc4f89929e4972edb76b7f9801621cc1f9d21521",
+  "consumed_sha256": "1678bef3f9ba708cf3784b3d517a7ae78c29d3a5991d3c8cbd84cad2aa1fc115",
+  "exact_rational_AP_independent": {
+    "AP": 0.3740507919664328,
+    "paired_AP_difference": -0.09767835509939399,
+    "reference_AP": 0.4717291470658268
+  },
+  "final_score_receipt_sha256": "927ddb431b06a3d72dcfbb5d803642c735aecc5405f6dd5b7268ddc9aa6d434e",
+  "formal_candidates": [
+    "A29"
+  ],
+  "formal_scoring_invocations": 1,
+  "identical_unlabeled_runs": true,
+  "input_sha256": "7ad7c08bb425a4af712a43808e37b963ae71fbfdba04d2465b554f3c21fca808",
+  "maximum_absolute_error": 5.551115123125783e-17,
+  "n": 9275,
+  "n_groups": 526,
+  "n_positive": 381,
+  "no_other_candidate_TEST": true,
+  "prevalence": 0.04107816711590297,
+  "read_only_audit_code_sha256": "244b327897d3e1bfd3f46138a68ff1e969d9d15f29865cf4df7d62ecc122d9e3",
+  "reference_scores_available": 9275,
+  "same_member_alignment": true,
+  "scorer_sha256": "133bdf95fa6e0d22d966978b69b89a49d6a04279603272c5cafc49955d30847d",
+  "scores_sha256": "da8ea34c591297307782937d577b724eb8c40f94d89c9802c8a29d0c9aade0e5",
+  "selection_sha256": "b9b5abf5e9da441ebbef2e6b97c76d2b9468bb0721ad8d40d90f64ee58dc8085",
+  "truth_sha256": "29f69e627ab8bc958a7a9890e56e8ef3328e1f49182df2ef1ea695502e1c8ab9",
+  "unique_finite_scores": 9275,
+  "unlabeled_runs_sha256": "461c710386c63524057e6999055f6bc87bffd28236bac36d09aecfdf4e3fe0d7",
+  "verified": true
+}

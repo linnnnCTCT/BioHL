@@ -1,0 +1,1 @@
+{"AP": 0.37405079196643287, "N": 9275, "cluster_bootstrap": {"groups": 526, "invalid": 0, "percentiles_2_5_97_5": [-0.14353638488773784, -0.05278888764887734], "resamples": 10000}, "paired_AP_difference": -0.09767835509939399, "reference_AP": 0.47172914706582686, "role": "A", "split": "TEST"}

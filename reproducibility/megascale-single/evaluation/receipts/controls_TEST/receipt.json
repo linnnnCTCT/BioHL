@@ -1,0 +1,31 @@
+{
+  "csv_sha256": {
+    "aux_hist_gbdt": "523892a33ff69f5233686c27b042fc6be5e2ff33ee756ddb50168a4d8f8cb553",
+    "cnn": "a72088bd270ba19fbe1fbf59abdbca57291c8a1e9048b94efb73c95f4d153b4d",
+    "fit_median": "cd86ae949c13da7ccbdb251014d6f0533666652973a5aece163ebcbb1c33f3f9",
+    "hist_gbdt": "18d8aa5656ac7004d391db67d62d85847bd146497af6e2feec66bd970f053190",
+    "mlp": "2a0a78e231a4c8f7c0373e3771734ef3765ab8a08e888b68d502926cd1c24ef1",
+    "pair_mean": "06e93d346620e98e67c34e6bcc8b719b85538ce5edf1f8905fc15d684eab8067",
+    "zero": "5d668f12038718ddb88bab20dafa8357dce5ca3f8fa98b39f1aa6ff4107d5ca9"
+  },
+  "data_access": [
+    "FIT.csv",
+    "FIT_backbone.csv",
+    "FIT_labels.csv",
+    "TEST.csv",
+    "TEST_backbone.csv"
+  ],
+  "dev_exact_replay": false,
+  "elapsed_seconds": 112.88,
+  "scoring": "deferred",
+  "seed": 31017,
+  "split": "TEST",
+  "threads": 1,
+  "training_split": "FIT",
+  "warnings": [
+    [
+      "ConvergenceWarning",
+      "Stochastic Optimizer: Maximum iterations (15) reached and the optimization hasn't converged yet."
+    ]
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "checks": {
+    "actual_observations_all": true,
+    "feedback_all": true,
+    "no_cross_set_leakage": true,
+    "no_hidden_variants_or_ids": true,
+    "numeric_sentinel": true,
+    "payload_hash_all": true
+  },
+  "dev": {
+    "backgrounds": 27,
+    "blocks": 49,
+    "double": 11110,
+    "positions": 72,
+    "single": 1189,
+    "variants": 12299
+  },
+  "fit": {
+    "backgrounds": 48,
+    "blocks": 52,
+    "double": 10173,
+    "positions": 2294,
+    "single": 7541,
+    "variants": 17714
+  }
+}

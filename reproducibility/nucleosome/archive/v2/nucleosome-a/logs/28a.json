@@ -1,0 +1,74 @@
+{
+  "S": 0.4558692183459092,
+  "code": {
+    "PROTOCOL.md": "dd4f6fce2992658f4b1064de656fe971ce94f6dd0868a69d4bbe94852128871f",
+    "data-lock.json": "bcf5e94dbbb75b189b9ceb9e6292b1409635096e8d39cfc963f906405fe816e3",
+    "features.py": "2e6d57daf6ec38476638ac99f6e2a233aaf5a104ab1883637c37a53c8043a819",
+    "learn.py": "a3d5ffd4de33a2917c71c7c1e412f56ecb4ce162b0f6c6db4aa09583baf483b3",
+    "metrics.py": "ce5a9ba6cdfc6a66be0a65918307de5a8ded41dbd04c686fc36281d2e41af3d8",
+    "rounds/r28.py": "1930bf745e1010c9f8758e8a10ef69969d0fb812f785ebbe78222b720dd7d269",
+    "search.py": "1a73dbd8ed79f1aee3027c862e6afd655065342b10065b03b358cd62c406264d"
+  },
+  "cv": {
+    "pearson": 0.4248471295603882,
+    "rho": 0.42207989665332096,
+    "rmse": 0.7695004154299561
+  },
+  "dev": {
+    "pearson": 0.48022826969222004,
+    "rho": 0.4896585400384975,
+    "rmse": 0.7579384341218431
+  },
+  "finished": "2026-12-29T03:39:37+00:00",
+  "folds": [
+    {
+      "pearson": 0.411896860010177,
+      "rho": 0.40434007467245703,
+      "rmse": 0.7678124833146125
+    },
+    {
+      "pearson": 0.4432565981983554,
+      "rho": 0.4388616516810961,
+      "rmse": 0.7551206201870865
+    },
+    {
+      "pearson": 0.41938793047263234,
+      "rho": 0.4230379636064096,
+      "rmse": 0.7855681427881694
+    }
+  ],
+  "id": "28a",
+  "nbytes": 2407,
+  "ncols": 219,
+  "peak_kib": 199336,
+  "resources": {
+    "cv_fit_predict": {
+      "cpu": 1.0445302219999997,
+      "wall": 1.0446297969999705
+    },
+    "dev_features": {
+      "cpu": 0.16535418800000024,
+      "wall": 0.16535694699996384
+    },
+    "fit": {
+      "cpu": 0.5346514819999997,
+      "wall": 0.534701995999967
+    },
+    "predict": {
+      "cpu": 0.002095384000000422,
+      "wall": 0.0020928889999822786
+    },
+    "train_features": {
+      "cpu": 0.8628036090000002,
+      "wall": 0.8629050209999605
+    }
+  },
+  "scalars": 272,
+  "spec": {
+    "alpha": 100,
+    "blocks": "g ramp patch5 word2 word3 gc_spline gc_tri:2200 gc_runs:500 entropy:700 simplex:1400 end_contrast:950 ramp_tensor:1200 sat_ramp:1250 inverse_centered:1800",
+    "fit": "qrobust",
+    "idea": "Expected-count correction for opposite strands"
+  },
+  "started": "2026-12-29T03:39:35+00:00"
+}

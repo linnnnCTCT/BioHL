@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+*.npy
+*.npz
+*.2bit
+*.zip
+.cache/
+.venv/
+*.pkl
+*.joblib
+snv_data_clean.txt
+sdv_simple_list.txt
+initial-snv*

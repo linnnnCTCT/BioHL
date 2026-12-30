@@ -1,0 +1,20 @@
+{
+  "winner": 26,
+  "fit_n": 13848,
+  "dev_n": 6540,
+  "dev_ap": 0.32355945931432056,
+  "pooled_digest_match": true,
+  "vector_width": 381,
+  "row_order_size_check_fit_n": 149,
+  "vector_exact": true,
+  "max_abs_order_or_subset_diff": 2.7755575615628914e-17,
+  "fit_cpu_s": 11.589280148999999,
+  "python": "3.12.14",
+  "versions": {
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "scikit-learn": "1.8.0",
+    "joblib": "1.5.3",
+    "threadpoolctl": "3.6.0"
+  }
+}

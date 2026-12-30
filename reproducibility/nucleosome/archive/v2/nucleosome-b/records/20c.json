@@ -1,0 +1,103 @@
+{
+  "began": "2026-12-29T03:34:52+00:00",
+  "cv": 0.41644509012326053,
+  "dev": 0.4849197831139176,
+  "elapsed_s": 596.35,
+  "evaluations": [
+    {
+      "chromosomes": [
+        3,
+        5
+      ],
+      "complexity": {
+        "features": 79,
+        "kernel_axes": 40,
+        "landmarks": 300,
+        "slopes": 379
+      },
+      "fit_cpu_s": 0.491364,
+      "fit_wall_s": 0.491385,
+      "model_bytes": 824631,
+      "n": 2845,
+      "pearson": 0.414744026526213,
+      "predict_cpu_s": 0.212548,
+      "predict_wall_s": 0.212518,
+      "rmse": 0.7654048510032451,
+      "spearman": 0.4015381968439599
+    },
+    {
+      "chromosomes": [
+        2,
+        4,
+        11
+      ],
+      "complexity": {
+        "features": 79,
+        "kernel_axes": 40,
+        "landmarks": 300,
+        "slopes": 379
+      },
+      "fit_cpu_s": 0.50914,
+      "fit_wall_s": 0.509022,
+      "model_bytes": 824631,
+      "n": 2647,
+      "pearson": 0.438702989344411,
+      "predict_cpu_s": 0.153128,
+      "predict_wall_s": 0.15311,
+      "rmse": 0.7568201108292697,
+      "spearman": 0.429639365558976
+    },
+    {
+      "chromosomes": [
+        9,
+        10,
+        12,
+        15
+      ],
+      "complexity": {
+        "features": 79,
+        "kernel_axes": 40,
+        "landmarks": 300,
+        "slopes": 379
+      },
+      "fit_cpu_s": 0.41154,
+      "fit_wall_s": 0.412904,
+      "model_bytes": 824631,
+      "n": 2855,
+      "pearson": 0.41161930877982733,
+      "predict_cpu_s": 0.208994,
+      "predict_wall_s": 0.208985,
+      "rmse": 0.7887648650036115,
+      "spearman": 0.41815770796684565
+    },
+    {
+      "chromosomes": [
+        1,
+        7,
+        14
+      ],
+      "complexity": {
+        "features": 79,
+        "kernel_axes": 40,
+        "landmarks": 300,
+        "slopes": 379
+      },
+      "fit_cpu_s": 0.612425,
+      "fit_wall_s": 0.612568,
+      "model_bytes": 824631,
+      "n": 1849,
+      "pearson": 0.47821305782044016,
+      "predict_cpu_s": 0.164591,
+      "predict_wall_s": 0.165531,
+      "rmse": 0.7587130172966967,
+      "spearman": 0.4849197831139176
+    }
+  ],
+  "finished": "2026-12-29T03:34:56+00:00",
+  "hypothesis": "Soft-clipped median absolute deviation and angle",
+  "id": "20c",
+  "program_sha256": "12221f7f1b41c52799ad231f9a91c6d0bc4debd75812a4a4024e274cf9400507",
+  "rss_kib": 272920,
+  "score": 0.43926998778681287,
+  "source_bytes": 28246
+}

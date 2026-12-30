@@ -1,0 +1,74 @@
+{
+  "S": 0.45254630718256555,
+  "code": {
+    "PROTOCOL.md": "dd4f6fce2992658f4b1064de656fe971ce94f6dd0868a69d4bbe94852128871f",
+    "data-lock.json": "bcf5e94dbbb75b189b9ceb9e6292b1409635096e8d39cfc963f906405fe816e3",
+    "features.py": "b870a1d5b8411326f942f666f21bcee0f3b8fb46210482716c54e44ce436fc7c",
+    "learn.py": "fb03fdbace52db5fd69486c604d80dc8ace5525fd69ed6140bc61d347f47181d",
+    "metrics.py": "ce5a9ba6cdfc6a66be0a65918307de5a8ded41dbd04c686fc36281d2e41af3d8",
+    "rounds/r17.py": "7e03959bac4a35faddbea1bae77f364879fb182758e85c094a5610ddafb37b98",
+    "search.py": "1a73dbd8ed79f1aee3027c862e6afd655065342b10065b03b358cd62c406264d"
+  },
+  "cv": {
+    "pearson": 0.42190598623324393,
+    "rho": 0.4168305162290615,
+    "rmse": 0.7700927805248369
+  },
+  "dev": {
+    "pearson": 0.4829619219353689,
+    "rho": 0.48826209813606963,
+    "rmse": 0.7564820238697197
+  },
+  "finished": "2026-12-29T03:35:08+00:00",
+  "folds": [
+    {
+      "pearson": 0.41072100421406726,
+      "rho": 0.40103860232579275,
+      "rmse": 0.7668488487477033
+    },
+    {
+      "pearson": 0.4411744996161373,
+      "rho": 0.43361782133892013,
+      "rmse": 0.7558481760753465
+    },
+    {
+      "pearson": 0.41382245486952735,
+      "rho": 0.4158351250224714,
+      "rmse": 0.7875813167514609
+    }
+  ],
+  "id": "17c",
+  "nbytes": 1734,
+  "ncols": 194,
+  "peak_kib": 207844,
+  "resources": {
+    "cv_fit_predict": {
+      "cpu": 0.09406819500000019,
+      "wall": 0.09406638899997688
+    },
+    "dev_features": {
+      "cpu": 0.0914401800000002,
+      "wall": 0.0914349580000362
+    },
+    "fit": {
+      "cpu": 0.03868781099999996,
+      "wall": 0.038683452999976
+    },
+    "predict": {
+      "cpu": 0.00024724000000020396,
+      "wall": 0.00024523800004772056
+    },
+    "train_features": {
+      "cpu": 0.6708709820000003,
+      "wall": 0.6710320099999763
+    }
+  },
+  "scalars": 195,
+  "spec": {
+    "alpha": 100,
+    "blocks": "word2 word3 patch5 gc_spline gc_tri:2200 gc_runs:500 entropy:700 simplex:1400 end_contrast:950 ramp_tensor:1200",
+    "fit": "ridge",
+    "idea": "Tensor spline over GC and terminal ramp"
+  },
+  "started": "2026-12-29T03:35:07+00:00"
+}

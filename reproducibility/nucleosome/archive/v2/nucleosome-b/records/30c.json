@@ -1,0 +1,95 @@
+{
+  "began": "2026-12-29T03:38:00+00:00",
+  "cv": 0.41168745252793904,
+  "dev": 0.47811595213851965,
+  "elapsed_s": 785.12,
+  "evaluations": [
+    {
+      "chromosomes": [
+        3,
+        5
+      ],
+      "complexity": {
+        "features": 155,
+        "slopes": 155
+      },
+      "fit_cpu_s": 0.548241,
+      "fit_wall_s": 0.548324,
+      "model_bytes": 2997,
+      "n": 2845,
+      "pearson": 0.4075903049059041,
+      "predict_cpu_s": 0.275713,
+      "predict_wall_s": 0.275674,
+      "rmse": 0.7682462426812016,
+      "spearman": 0.39685318506407585
+    },
+    {
+      "chromosomes": [
+        2,
+        4,
+        11
+      ],
+      "complexity": {
+        "features": 155,
+        "slopes": 155
+      },
+      "fit_cpu_s": 0.487526,
+      "fit_wall_s": 0.487523,
+      "model_bytes": 2997,
+      "n": 2647,
+      "pearson": 0.4296722900266113,
+      "predict_cpu_s": 0.217092,
+      "predict_wall_s": 0.217168,
+      "rmse": 0.7604345855621087,
+      "spearman": 0.423716111977546
+    },
+    {
+      "chromosomes": [
+        9,
+        10,
+        12,
+        15
+      ],
+      "complexity": {
+        "features": 155,
+        "slopes": 155
+      },
+      "fit_cpu_s": 0.453216,
+      "fit_wall_s": 0.453203,
+      "model_bytes": 2997,
+      "n": 2855,
+      "pearson": 0.40291854302145136,
+      "predict_cpu_s": 0.170188,
+      "predict_wall_s": 0.170171,
+      "rmse": 0.7925724363422332,
+      "spearman": 0.4144930605421953
+    },
+    {
+      "chromosomes": [
+        1,
+        7,
+        14
+      ],
+      "complexity": {
+        "features": 155,
+        "slopes": 155
+      },
+      "fit_cpu_s": 0.761686,
+      "fit_wall_s": 0.768247,
+      "model_bytes": 2997,
+      "n": 1849,
+      "pearson": 0.470025019619401,
+      "predict_cpu_s": 0.099962,
+      "predict_wall_s": 0.100089,
+      "rmse": 0.7624669429967418,
+      "spearman": 0.47811595213851965
+    }
+  ],
+  "finished": "2026-12-29T03:38:05+00:00",
+  "hypothesis": "Robust linear joint fit with no spherical map",
+  "id": "30c",
+  "program_sha256": "1350b412e370e14a37e4a7d2040aab0bbe91a5e3c8315c0fae2a6618da89b6a9",
+  "rss_kib": 265708,
+  "score": 0.4338302857314659,
+  "source_bytes": 39804
+}

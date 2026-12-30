@@ -1,0 +1,70 @@
+{
+  "analysis_sha256": "ac8860ccf459416fab24db82fa8e133f5cd3e18f2d47dfd45bb3e50e91ada4da",
+  "author_kit_sha256": "a46e702d01534dc20218dc097c89fbdc68981133f9ac8923df6a87362ba64885",
+  "code_digests": {
+    "aggregate.py": "69d8f32ed6b349af4995fb73389bd9fe7adacc633dddc8bc4467bc89fa18b3e4",
+    "audit_dev.py": "9ba552ae054f9fa2bb763e4d02eeed5a2f372b8acfd451e26d967a3697e926e7",
+    "base.py": "940c9172b3ae2335ee3ef0e963338756786c82bcade80c077291074425089e17",
+    "final_scores.py": "ff6ee6494b14d4b054cdf90e50b05dc7e555ce91c2e4ef29603e976b8ba5c930",
+    "gate.py": "3a11f29e35a9bc177f8d0590b5f2cac1aa016720dafc21fff90ae92eeaaabe1e",
+    "hist_infer.py": "986164e5eb6a803cbfee34ef4327e986de8fdbe06d2a40a3bf5b664e8523155f",
+    "launch.py": "c73f235759f09ad24ceed054a11b854026dbd1b0b230570d7727458f9ed9a910",
+    "preflight.py": "6b148bc743d9aec3a99530b1151ca4ad7c3c9c9db7e9372a534883f59edebcc5",
+    "runner.py": "7524aaf62d7c1093d574229ee4c376f2c25cc0cebf9bd5ee99f61110ec0d7eaf",
+    "selection.py": "5acda6e79feae16ee7030b28c3b8f6d44996144788f5858a64680b1097e7b76c"
+  },
+  "commits": {
+    "run": "264f5237d9c00bcd32ce4ae6a174d872af2a3ac5",
+    "submission": "3c1a7d86988c4fd040e210496f940f56aae883cc"
+  },
+  "confirmed_input_archive_bytes": 5321007,
+  "data_version_doi": "10.5281/zenodo.15299579",
+  "disclosure": "Reported groups with fewer than 10 clusters have no cluster intervals. Single pairs suppressed. Two original Series groups suppressed for complement protection. No sequences, individual predictions or labels.",
+  "doi": "10.1038/s41467-025-60455-4",
+  "frozen_inference_sha256": {
+    "inference.py": "e8b76cce2de5e518db42cfbad4b088dd1dc6b575ad16a56d619b38b78debb88c",
+    "models.py": "27ede712114be51f0eaa9a86e869de924cc7a0dbdf1308c49ec6c9964daa1f8b",
+    "solve.py": "e8d3aaa694fa5041680f9097f00c76134f8f57b0eb85f3d695a41e41df035a68",
+    "states.py": "b0e1d6b06ea2b99b92be9bfce54a56a9da843b7e78cb8584a88347fa98101241"
+  },
+  "frozen_parameters_sha256": {
+    "41.json": "29a3ac19d80b2db74e462a66d0bcd00dfb178deec00226d33aa580f53a708b61",
+    "46.json": "1d94ea331a22a81ebad486da513cadce01c87938543fd5bd8fb659176f9b7c47",
+    "fixed.json": "5669f0a7a2bf1cadac2d9d9c9ab6d6e00de619fb7b6eec428b7bcdaae45d9925"
+  },
+  "header_length_discrepancy_explained": "Reported size differs by 2 bytes. Content authenticated by SHA256; cause of length transcription unknown.",
+  "offset_C": 9.348410006623254,
+  "plan_sha256": "ecc35b2033197f6be6ecb81c3ed71d6c82cbc3cf552104229e02e1624b587e59",
+  "prediction_commitment": "aaa0f9469e83644481e10e5c7ec1dc8ee4d54094f3daddc888266cc5e9c4c8e4",
+  "published_unpaired_points": {
+    "dna24": 0.6738216068568971,
+    "gnn": 0.1831150759565767,
+    "independently_reproduced": false,
+    "rich_rounded": 0.35
+  },
+  "runtime": {
+    "ViennaRNA": "2.8.0 DNA Mathews 2004",
+    "machine": "x86_64",
+    "numpy": "2.3.5",
+    "python": "3.12.14",
+    "scipy": "1.17.0",
+    "thread_limits": "OMP, OpenBLAS, MKL = 1"
+  },
+  "score_program_sha256": "198e924303dbc1293fbbbf0b23f0fb8367f4b356afaeb7b1f626c37efe99ebce",
+  "source_zip_sha256": "b79ac156bfcff3a8d97490aeaed2bbbe453099336f0e7d10bf0b2901158bd862",
+  "split": {
+    "dev": 1315,
+    "fit": 24979,
+    "test": 1438
+  },
+  "steps": [
+    "Verify zip, release SHA256SUMS and checkpoints. Check prior fixed calibrations and individual locks.",
+    "Evaluate immutable energy coefficients on FIT, recompute objectives and gradients and DEV scores. No fitting. Check cross-fold metadata and selection arithmetic.",
+    "Seal analysis choices before historical input. Once only, in a private clean directory invoke the frozen inference.py using its --model all mode with only existing inputs.",
+    "Lock hashes and complete coverage before reading truth. Join by stable ID. Use raw signed endpoint, all 1438 variants. Apply paired bootstrap and contrast rules in gate.json.",
+    "This distribution only verifies aggregate tables and integrity. Actual replay requires custodian access and is not performed by verify.py."
+  ],
+  "study": "Ke et al. 2025, Nature Communications",
+  "target": "signed corrected dg37, kcal/mol",
+  "version": "AM-MECH-v1 evaluation 1.0"
+}

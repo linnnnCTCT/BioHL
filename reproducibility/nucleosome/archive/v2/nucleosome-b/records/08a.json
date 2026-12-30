@@ -1,0 +1,95 @@
+{
+  "began": "2026-12-29T03:30:55+00:00",
+  "cv": 0.4067990565519552,
+  "dev": 0.47197737327985484,
+  "elapsed_s": 358.51,
+  "evaluations": [
+    {
+      "chromosomes": [
+        3,
+        5
+      ],
+      "complexity": {
+        "features": 46,
+        "slopes": 46
+      },
+      "fit_cpu_s": 0.224968,
+      "fit_wall_s": 0.225173,
+      "model_bytes": 1182,
+      "n": 2845,
+      "pearson": 0.3997189562516399,
+      "predict_cpu_s": 0.086024,
+      "predict_wall_s": 0.086008,
+      "rmse": 0.771058158153695,
+      "spearman": 0.38851978926582464
+    },
+    {
+      "chromosomes": [
+        2,
+        4,
+        11
+      ],
+      "complexity": {
+        "features": 46,
+        "slopes": 46
+      },
+      "fit_cpu_s": 0.184364,
+      "fit_wall_s": 0.184505,
+      "model_bytes": 1182,
+      "n": 2647,
+      "pearson": 0.42487091147399053,
+      "predict_cpu_s": 0.076992,
+      "predict_wall_s": 0.077087,
+      "rmse": 0.76239341249587,
+      "spearman": 0.4231382204413986
+    },
+    {
+      "chromosomes": [
+        9,
+        10,
+        12,
+        15
+      ],
+      "complexity": {
+        "features": 46,
+        "slopes": 46
+      },
+      "fit_cpu_s": 0.216097,
+      "fit_wall_s": 0.216227,
+      "model_bytes": 1182,
+      "n": 2855,
+      "pearson": 0.3946916757891032,
+      "predict_cpu_s": 0.096742,
+      "predict_wall_s": 0.096771,
+      "rmse": 0.7955207898132146,
+      "spearman": 0.4087391599486422
+    },
+    {
+      "chromosomes": [
+        1,
+        7,
+        14
+      ],
+      "complexity": {
+        "features": 46,
+        "slopes": 46
+      },
+      "fit_cpu_s": 0.277401,
+      "fit_wall_s": 0.27764,
+      "model_bytes": 1182,
+      "n": 1849,
+      "pearson": 0.4643222829729526,
+      "predict_cpu_s": 0.052328,
+      "predict_wall_s": 0.052339,
+      "rmse": 0.7652782756608199,
+      "spearman": 0.47197737327985484
+    }
+  ],
+  "finished": "2026-12-29T03:30:58+00:00",
+  "hypothesis": "Signed areas of cumulative composition paths",
+  "id": "08a",
+  "program_sha256": "e2342ca339c5cff209d0a152c2dc7d4f0c867ecc3cba06a4bd97de24d0e17e95",
+  "rss_kib": 209104,
+  "score": 0.42852516212792174,
+  "source_bytes": 10552
+}

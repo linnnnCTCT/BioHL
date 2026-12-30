@@ -1,0 +1,32 @@
+benchmark,model,readout,metric,value,n,unit,comparison,source,locator,url
+Array Melt,dna04,paper,dG37_MAE,1.07,1438,hairpins,historical_point,Ke et al. 2025,Table 1 / Array / dG37 / MAE,https://www.nature.com/articles/s41467-025-60455-4.pdf#page=11
+Array Melt,dna24,paper,dG37_MAE,0.67,1438,hairpins,historical_point,Ke et al. 2025,Table 1 / Array / dG37 / MAE,https://www.nature.com/articles/s41467-025-60455-4.pdf#page=11
+Array Melt,Rich,paper,dG37_MAE,0.35,1438,hairpins,historical_point,Ke et al. 2025,Table 1 / Array / dG37 / MAE,https://www.nature.com/articles/s41467-025-60455-4.pdf#page=11
+Array Melt,Closest lookup,paper,dG37_MAE,0.34,1438,hairpins,historical_point,Ke et al. 2025,Table 1 / Array / dG37 / MAE,https://www.nature.com/articles/s41467-025-60455-4.pdf#page=11
+Array Melt,GNN,paper,dG37_MAE,0.18,1438,hairpins,historical_point,Ke et al. 2025,Table 1 / Array / dG37 / MAE,https://www.nature.com/articles/s41467-025-60455-4.pdf#page=11
+Array Melt,GNN,archive,dG37_MAE,0.1831150759565767,1438,hairpins,historical_point,Ke et al. 2025,Figure 5 / stored GNN dG37 mae / tag nnn,https://github.com/GreenleafLab/nnn_paper/blob/nnn/01.5_Figure5.ipynb
+MFASS,AlphaGenome 1,archived outputs,AP,0.4717291470658268,9275,variants,matched_rescore,BioHL on AlphaGenome outputs,v33/final_metrics.csv / index 1 / matched TEST only,https://github.com/google-deepmind/alphagenome_research/blob/9c85e520a8482fcf66a43170c72cd40b8de00c68/colabs/variant_eval_examples.ipynb
+MFASS,DNABERT-2,CLS,AUPRC,0.05,28972,variants,different_cohort,IsoAlign v1,Table 6 / MFASS / CLS / LOCO logistic regression,https://arxiv.org/html/2611.00241v1#A2.T6
+MFASS,DNABERT-2,Mul,AUPRC,0.04,28972,variants,different_cohort,IsoAlign v1,Table 6 / MFASS / Mul / LOCO logistic regression,https://arxiv.org/html/2611.00241v1#A2.T6
+MFASS,Caduceus-PS,CLS,AUPRC,0.13,28972,variants,different_cohort,IsoAlign v1,Table 6 / MFASS / CLS / LOCO logistic regression,https://arxiv.org/html/2611.00241v1#A2.T6
+MFASS,Caduceus-PS,Mul,AUPRC,0.10,28972,variants,different_cohort,IsoAlign v1,Table 6 / MFASS / Mul / LOCO logistic regression,https://arxiv.org/html/2611.00241v1#A2.T6
+MFASS,NTv3-650M,CLS,AUPRC,0.08,28972,variants,different_cohort,IsoAlign v1,Table 6 / MFASS / CLS / LOCO logistic regression,https://arxiv.org/html/2611.00241v1#A2.T6
+MFASS,NTv3-650M,Mul,AUPRC,0.07,28972,variants,different_cohort,IsoAlign v1,Table 6 / MFASS / Mul / LOCO logistic regression,https://arxiv.org/html/2611.00241v1#A2.T6
+MFASS,Evo2-1B-base,CLS,AUPRC,0.16,28972,variants,different_cohort,IsoAlign v1,Table 6 / MFASS / CLS / LOCO logistic regression,https://arxiv.org/html/2611.00241v1#A2.T6
+MFASS,Evo2-1B-base,Mul,AUPRC,0.10,28972,variants,different_cohort,IsoAlign v1,Table 6 / MFASS / Mul / LOCO logistic regression,https://arxiv.org/html/2611.00241v1#A2.T6
+MFASS,Evo2-7B-base,CLS,AUPRC,0.13,28972,variants,different_cohort,IsoAlign v1,Table 6 / MFASS / CLS / LOCO logistic regression,https://arxiv.org/html/2611.00241v1#A2.T6
+MFASS,Evo2-7B-base,Mul,AUPRC,0.13,28972,variants,different_cohort,IsoAlign v1,Table 6 / MFASS / Mul / LOCO logistic regression,https://arxiv.org/html/2611.00241v1#A2.T6
+MFASS,NTv2-500M,CLS,AUPRC,0.05,28972,variants,different_cohort,IsoAlign v1,Table 6 / MFASS / CLS / LOCO logistic regression,https://arxiv.org/html/2611.00241v1#A2.T6
+MFASS,NTv2-500M,Mul,AUPRC,0.04,28972,variants,different_cohort,IsoAlign v1,Table 6 / MFASS / Mul / LOCO logistic regression,https://arxiv.org/html/2611.00241v1#A2.T6
+MFASS,NTv2-500M + DP-JEPA (CLIP),CLS,AUPRC,0.18,28972,variants,different_cohort,IsoAlign v1,Table 6 / MFASS / CLS / LOCO logistic regression,https://arxiv.org/html/2611.00241v1#A2.T6
+MFASS,NTv2-500M + DP-JEPA (CLIP),Mul,AUPRC,0.08,28972,variants,different_cohort,IsoAlign v1,Table 6 / MFASS / Mul / LOCO logistic regression,https://arxiv.org/html/2611.00241v1#A2.T6
+MFASS,AlphaGenome,CLS,AUPRC,0.32,28972,variants,different_cohort,IsoAlign v1,Table 6 / MFASS / CLS / LOCO logistic regression,https://arxiv.org/html/2611.00241v1#A2.T6
+MFASS,AlphaGenome,Mul,AUPRC,0.23,28972,variants,different_cohort,IsoAlign v1,Table 6 / MFASS / Mul / LOCO logistic regression,https://arxiv.org/html/2611.00241v1#A2.T6
+MFASS,AlphaGenome + DP-JEPA (CLIP),CLS,AUPRC,0.36,28972,variants,different_cohort,IsoAlign v1,Table 6 / MFASS / CLS / LOCO logistic regression,https://arxiv.org/html/2611.00241v1#A2.T6
+MFASS,AlphaGenome + DP-JEPA (CLIP),Mul,AUPRC,0.21,28972,variants,different_cohort,IsoAlign v1,Table 6 / MFASS / Mul / LOCO logistic regression,https://arxiv.org/html/2611.00241v1#A2.T6
+MegaScale,ESM,per-protein median,median_protein_spearman,0.45595,28,proteins,protein_names_only,SPURS source data,"fig2b,c!F2:F29 / median of 28 published correlations",https://pmc-oa-opendata.s3.amazonaws.com/PMC12830971.1/41467_2025_67609_MOESM4_ESM.xlsx
+MegaScale,FT-ESM,per-protein median,median_protein_spearman,0.69940,28,proteins,protein_names_only,SPURS source data,"fig2b,c!G2:G29 / median of 28 published correlations",https://pmc-oa-opendata.s3.amazonaws.com/PMC12830971.1/41467_2025_67609_MOESM4_ESM.xlsx
+MegaScale,ProteinMPNN,per-protein median,median_protein_spearman,0.61490,28,proteins,protein_names_only,SPURS source data,"fig2b,c!E2:E29 / median of 28 published correlations",https://pmc-oa-opendata.s3.amazonaws.com/PMC12830971.1/41467_2025_67609_MOESM4_ESM.xlsx
+MegaScale,FT-ProteinMPNN,per-protein median,median_protein_spearman,0.76895,28,proteins,protein_names_only,SPURS source data,"fig2b,c!D2:D29 / median of 28 published correlations",https://pmc-oa-opendata.s3.amazonaws.com/PMC12830971.1/41467_2025_67609_MOESM4_ESM.xlsx
+MegaScale,ThermoMPNN,per-protein median,median_protein_spearman,0.76525,28,proteins,protein_names_only,SPURS source data,"fig2b,c!C2:C29 / median of 28 published correlations",https://pmc-oa-opendata.s3.amazonaws.com/PMC12830971.1/41467_2025_67609_MOESM4_ESM.xlsx
+MegaScale,SPURS,per-protein median,median_protein_spearman,0.82655,28,proteins,protein_names_only,SPURS source data,"fig2b,c!B2:B29 / median of 28 published correlations",https://pmc-oa-opendata.s3.amazonaws.com/PMC12830971.1/41467_2025_67609_MOESM4_ESM.xlsx

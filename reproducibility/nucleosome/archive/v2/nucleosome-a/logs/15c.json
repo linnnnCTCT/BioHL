@@ -1,0 +1,74 @@
+{
+  "S": 0.4441955890265803,
+  "code": {
+    "PROTOCOL.md": "dd4f6fce2992658f4b1064de656fe971ce94f6dd0868a69d4bbe94852128871f",
+    "data-lock.json": "bcf5e94dbbb75b189b9ceb9e6292b1409635096e8d39cfc963f906405fe816e3",
+    "features.py": "fe6aaa31e271707dba6037e68e166689d7a9ddedb874a400315e1afddbeebf33",
+    "learn.py": "fb03fdbace52db5fd69486c604d80dc8ace5525fd69ed6140bc61d347f47181d",
+    "metrics.py": "ce5a9ba6cdfc6a66be0a65918307de5a8ded41dbd04c686fc36281d2e41af3d8",
+    "rounds/r15.py": "b1b413ef16b9c8582d5994b88faeb199bf08326887bb0a19f4c4bab99a02f464",
+    "search.py": "1a73dbd8ed79f1aee3027c862e6afd655065342b10065b03b358cd62c406264d"
+  },
+  "cv": {
+    "pearson": 0.41768529446397507,
+    "rho": 0.4118102149445229,
+    "rmse": 0.7717353577054209
+  },
+  "dev": {
+    "pearson": 0.4780537212231822,
+    "rho": 0.4765809631086377,
+    "rmse": 0.7589690848897218
+  },
+  "finished": "2026-12-29T03:34:35+00:00",
+  "folds": [
+    {
+      "pearson": 0.4094544818216223,
+      "rho": 0.3975284724811986,
+      "rmse": 0.7673478883957416
+    },
+    {
+      "pearson": 0.4331512233823443,
+      "rho": 0.4249752970065366,
+      "rmse": 0.7590960454479141
+    },
+    {
+      "pearson": 0.4104501781879585,
+      "rho": 0.4129268753458335,
+      "rmse": 0.788762139272607
+    }
+  ],
+  "id": "15c",
+  "nbytes": 1478,
+  "ncols": 162,
+  "peak_kib": 207764,
+  "resources": {
+    "cv_fit_predict": {
+      "cpu": 0.058277148999999806,
+      "wall": 0.05859137100003409
+    },
+    "dev_features": {
+      "cpu": 0.0877852920000004,
+      "wall": 0.08790151599998808
+    },
+    "fit": {
+      "cpu": 0.02554057200000015,
+      "wall": 0.025536269999975048
+    },
+    "predict": {
+      "cpu": 0.00018888099999969654,
+      "wall": 0.00018790400008583674
+    },
+    "train_features": {
+      "cpu": 0.5930396689999999,
+      "wall": 0.5950442859999612
+    }
+  },
+  "scalars": 163,
+  "spec": {
+    "alpha": 100,
+    "blocks": "word2 word3 patch5 gc_spline gc_tri:2200 gc_runs:500 entropy:700 simplex:1400 end_log:950",
+    "fit": "ridge",
+    "idea": "Pseudocount log-odds at opposing ends"
+  },
+  "started": "2026-12-29T03:34:35+00:00"
+}

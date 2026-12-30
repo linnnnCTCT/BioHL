@@ -1,0 +1,23 @@
+test_cooperative_water (test_score.MechanicalPredictions.test_cooperative_water) ... ok
+test_flanges (test_score.MechanicalPredictions.test_flanges) ... ok
+test_hinge_projection (test_score.MechanicalPredictions.test_hinge_projection) ... ok
+test_intact_hinge (test_score.MechanicalPredictions.test_intact_hinge) ... ok
+test_major_groove_methyl (test_score.MechanicalPredictions.test_major_groove_methyl) ... ok
+test_minor_groove_amine (test_score.MechanicalPredictions.test_minor_groove_amine) ... ok
+test_n2_stagger (test_score.MechanicalPredictions.test_n2_stagger) ... ok
+test_opposite_walls (test_score.MechanicalPredictions.test_opposite_walls) ... ok
+test_phase_average (test_score.MechanicalPredictions.test_phase_average) ... ok
+test_preformed_groove (test_score.MechanicalPredictions.test_preformed_groove) ... ok
+test_water_needs_both_flanks_and_no_ta (test_score.MechanicalPredictions.test_water_needs_both_flanks_and_no_ta) ... ok
+test_work_from_independent_moment_balance (test_score.MechanicalPredictions.test_work_from_independent_moment_balance) ... ok
+test_command_line (test_score.ScoreContract.test_command_line) ... ok
+test_finite_and_within_elastic_bounds (test_score.ScoreContract.test_finite_and_within_elastic_bounds) ... ok
+test_four_registers_in_weight_space (test_score.ScoreContract.test_four_registers_in_weight_space) ... ok
+test_invalid_input (test_score.ScoreContract.test_invalid_input) ... ok
+test_reference_and_single_window (test_score.ScoreContract.test_reference_and_single_window) ... ok
+test_reverse_complement_before_and_after_canonicalization (test_score.ScoreContract.test_reverse_complement_before_and_after_canonicalization) ... ok
+
+----------------------------------------------------------------------
+Ran 18 tests in 0.309s
+
+OK

@@ -1,0 +1,35 @@
+{
+  "commitment_sha256": "a2be8c37b7141ae343bc1943ff7f86b9776e878bff36c0128aa53227787b222b",
+  "failed": {},
+  "lock_commit": "ceed2cf6bed8f03137f1c2fddf4358ce15e4d52e",
+  "measurements": {
+    "Chen": {
+      "n": 7,
+      "orientation": "negative mean ddG vs 5S",
+      "outcome_sha256": "ac88dbe37f84de05bafc7f2d4673d16daf636b8ab2c46229259240a56881d9c3",
+      "units": "kcal/mol"
+    },
+    "Kaplan": {
+      "collapsed_discordant": 0,
+      "collapsed_groups": 5,
+      "measured": 2412,
+      "n": 2407,
+      "outcome_sha256": "92b8f699a13b2f6a3a0a42cf01d052f26eafdecb112c62a353267a78c72349f8",
+      "prior_npy_sha256": "643985701b7a6c0f424453a26b4c38d72f504927cb68aaa3956c95507850714d",
+      "soft_abs_max": 0.0
+    },
+    "Schnepf": {
+      "n": 37,
+      "native_length": 147,
+      "orientation": "negative ddG",
+      "outcome_sha256": "0439acd9068cb8539b76b19ecc5a8fae6d2aa254b9f32a8def814ccb7ad7e82a",
+      "units": "as deposited"
+    },
+    "Takasuka": {
+      "n": 13,
+      "orientation": "mean fold out-competition vs bulk DNA",
+      "outcome_sha256": "6f101578d7c47898ec180d4545a978d3b3f2bc9bf3b782f6cedc020a55ae6aa0",
+      "units": "ratio"
+    }
+  }
+}

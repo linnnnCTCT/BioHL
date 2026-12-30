@@ -1,0 +1,95 @@
+{
+  "began": "2026-12-29T03:31:36+00:00",
+  "cv": 0.4071346708647407,
+  "dev": 0.47373194761826665,
+  "elapsed_s": 398.99,
+  "evaluations": [
+    {
+      "chromosomes": [
+        3,
+        5
+      ],
+      "complexity": {
+        "features": 52,
+        "slopes": 52
+      },
+      "fit_cpu_s": 0.204068,
+      "fit_wall_s": 0.204053,
+      "model_bytes": 1278,
+      "n": 2845,
+      "pearson": 0.4009929899862376,
+      "predict_cpu_s": 0.084139,
+      "predict_wall_s": 0.084144,
+      "rmse": 0.770537394648753,
+      "spearman": 0.39077881730450725
+    },
+    {
+      "chromosomes": [
+        2,
+        4,
+        11
+      ],
+      "complexity": {
+        "features": 52,
+        "slopes": 52
+      },
+      "fit_cpu_s": 0.194475,
+      "fit_wall_s": 0.194658,
+      "model_bytes": 1278,
+      "n": 2647,
+      "pearson": 0.42441375126634284,
+      "predict_cpu_s": 0.080221,
+      "predict_wall_s": 0.080203,
+      "rmse": 0.7625718235643475,
+      "spearman": 0.422473973075802
+    },
+    {
+      "chromosomes": [
+        9,
+        10,
+        12,
+        15
+      ],
+      "complexity": {
+        "features": 52,
+        "slopes": 52
+      },
+      "fit_cpu_s": 0.208928,
+      "fit_wall_s": 0.208972,
+      "model_bytes": 1278,
+      "n": 2855,
+      "pearson": 0.3968960398231976,
+      "predict_cpu_s": 0.105605,
+      "predict_wall_s": 0.1056,
+      "rmse": 0.7946185820334245,
+      "spearman": 0.40815122221391276
+    },
+    {
+      "chromosomes": [
+        1,
+        7,
+        14
+      ],
+      "complexity": {
+        "features": 52,
+        "slopes": 52
+      },
+      "fit_cpu_s": 0.3346,
+      "fit_wall_s": 0.334712,
+      "model_bytes": 1278,
+      "n": 1849,
+      "pearson": 0.4657780232987947,
+      "predict_cpu_s": 0.050181,
+      "predict_wall_s": 0.050167,
+      "rmse": 0.7646181349155383,
+      "spearman": 0.47373194761826665
+    }
+  ],
+  "finished": "2026-12-29T03:31:38+00:00",
+  "hypothesis": "Order statistics of overlapping channel excess",
+  "id": "10a",
+  "program_sha256": "6184ead7a9ae59a64a6d30576969933a13e15d5d6102e3390f074630b306ac53",
+  "rss_kib": 209160,
+  "score": 0.429333763115916,
+  "source_bytes": 13623
+}

@@ -1,0 +1,27 @@
+{
+  "aggregate_record": true,
+  "bundle_sha256": "1a21b5278a6e3b5cb4970d9c7d5035aecf3aa0c00950e53fa230720ae9b2d5d9",
+  "candidate": "A29",
+  "consumption_marker": true,
+  "control_code_sha256": "d3a6f0e33e02e2315eefe9d99241eac81eb8bd9d9fa412a7f287ddc0ef25e4a4",
+  "end_utc": "2026-12-30T13:01:56.781058+00:00",
+  "exit_code": 0,
+  "invocation": "python -B score.py --custody [fixed] --role A --predictions [A29 first identical output] --final-bundle [original A29 zip]",
+  "invocations_authorized": 1,
+  "predictions_sha256": "da8ea34c591297307782937d577b724eb8c40f94d89c9802c8a29d0c9aade0e5",
+  "python": "3.12.14",
+  "role": "A",
+  "score_software": {
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "scikit-learn": "1.8.0"
+  },
+  "scorer_sha256": "133bdf95fa6e0d22d966978b69b89a49d6a04279603272c5cafc49955d30847d",
+  "selection_sha256": "b9b5abf5e9da441ebbef2e6b97c76d2b9468bb0721ad8d40d90f64ee58dc8085",
+  "split": "TEST",
+  "start_utc": "2026-12-30T13:01:50.952797+00:00",
+  "stderr_bytes": 0,
+  "stdout_bytes": 294,
+  "stdout_sha256": "771583a7785b6c70bcdaaaf57325b125929b579f12dbbe7e797df3c9c2bd888f",
+  "unlabeled_runs_sha256": "461c710386c63524057e6999055f6bc87bffd28236bac36d09aecfdf4e3fe0d7"
+}

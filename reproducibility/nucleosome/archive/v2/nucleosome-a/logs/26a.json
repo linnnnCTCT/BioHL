@@ -1,0 +1,74 @@
+{
+  "S": 0.4541662229455793,
+  "code": {
+    "PROTOCOL.md": "dd4f6fce2992658f4b1064de656fe971ce94f6dd0868a69d4bbe94852128871f",
+    "data-lock.json": "bcf5e94dbbb75b189b9ceb9e6292b1409635096e8d39cfc963f906405fe816e3",
+    "features.py": "5e9b8ed586532bcdb57200de156729f17c098aaffbf29a459613b4500f650cd9",
+    "learn.py": "a3d5ffd4de33a2917c71c7c1e412f56ecb4ce162b0f6c6db4aa09583baf483b3",
+    "metrics.py": "ce5a9ba6cdfc6a66be0a65918307de5a8ded41dbd04c686fc36281d2e41af3d8",
+    "rounds/r26.py": "61a9c1d614fbd8620421c72e635c526b24f72ade29a7c263589d9475306f912a",
+    "search.py": "1a73dbd8ed79f1aee3027c862e6afd655065342b10065b03b358cd62c406264d"
+  },
+  "cv": {
+    "pearson": 0.4241244306872199,
+    "rho": 0.4205318706230607,
+    "rmse": 0.7694889027491212
+  },
+  "dev": {
+    "pearson": 0.4774206857702767,
+    "rho": 0.48780057526809784,
+    "rmse": 0.758797791858866
+  },
+  "finished": "2026-12-29T03:38:52+00:00",
+  "folds": [
+    {
+      "pearson": 0.41207265592904624,
+      "rho": 0.4044242625577225,
+      "rmse": 0.7670568587000336
+    },
+    {
+      "pearson": 0.4421388000989853,
+      "rho": 0.43597255375161126,
+      "rmse": 0.7553391841336727
+    },
+    {
+      "pearson": 0.41816183603362816,
+      "rho": 0.4211987955598482,
+      "rmse": 0.7860706654136572
+    }
+  ],
+  "id": "26a",
+  "nbytes": 4979,
+  "ncols": 203,
+  "peak_kib": 225136,
+  "resources": {
+    "cv_fit_predict": {
+      "cpu": 1.1653651749999998,
+      "wall": 1.167303971000024
+    },
+    "dev_features": {
+      "cpu": 0.0853251450000001,
+      "wall": 0.08547787999998491
+    },
+    "fit": {
+      "cpu": 1.0754469660000001,
+      "wall": 1.0767165130000649
+    },
+    "predict": {
+      "cpu": 0.0023496010000001455,
+      "wall": 0.0023466220000045723
+    },
+    "train_features": {
+      "cpu": 0.5263573109999999,
+      "wall": 0.5269336220000014
+    }
+  },
+  "scalars": 350,
+  "spec": {
+    "alpha": 100,
+    "blocks": "g ramp patch5 word2 word3 gc_spline gc_tri:2200 gc_runs:500 entropy:700 simplex:1400 end_contrast:950 ramp_tensor:1200 sat_ramp:1250",
+    "fit": "mtree",
+    "idea": "Model tree partitioned by observed response"
+  },
+  "started": "2026-12-29T03:38:49+00:00"
+}

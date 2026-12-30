@@ -1,0 +1,12 @@
+{
+  "agent_seconds": 759.5769634246826,
+  "best": "23c",
+  "best_S": 0.455580304779282,
+  "finished": "2026-12-29T03:37:34+00:00",
+  "leader": "22a",
+  "leader_S": 0.45614780236152236,
+  "plan": "Does within-fragment context change the effect of base or dimer direction?",
+  "round": 23,
+  "round_wall": 7.447190339000031,
+  "stale": 4
+}

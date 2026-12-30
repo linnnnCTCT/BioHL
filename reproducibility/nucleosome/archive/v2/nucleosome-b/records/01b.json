@@ -1,0 +1,95 @@
+{
+  "began": "2026-12-29T03:29:03+00:00",
+  "cv": 0.39251420704583756,
+  "dev": 0.43743757867679667,
+  "elapsed_s": 243.83,
+  "evaluations": [
+    {
+      "chromosomes": [
+        3,
+        5
+      ],
+      "complexity": {
+        "features": 14,
+        "slopes": 14
+      },
+      "fit_cpu_s": 0.008282,
+      "fit_wall_s": 0.008286,
+      "model_bytes": 568,
+      "n": 2845,
+      "pearson": 0.3726602302135205,
+      "predict_cpu_s": 0.002862,
+      "predict_wall_s": 0.002851,
+      "rmse": 0.7806423720141348,
+      "spearman": 0.37170951704228333
+    },
+    {
+      "chromosomes": [
+        2,
+        4,
+        11
+      ],
+      "complexity": {
+        "features": 14,
+        "slopes": 14
+      },
+      "fit_cpu_s": 0.00582,
+      "fit_wall_s": 0.00581,
+      "model_bytes": 568,
+      "n": 2647,
+      "pearson": 0.4109611895985891,
+      "predict_cpu_s": 0.002461,
+      "predict_wall_s": 0.002454,
+      "rmse": 0.7682675912606735,
+      "spearman": 0.4121644969927401
+    },
+    {
+      "chromosomes": [
+        9,
+        10,
+        12,
+        15
+      ],
+      "complexity": {
+        "features": 14,
+        "slopes": 14
+      },
+      "fit_cpu_s": 0.005724,
+      "fit_wall_s": 0.005713,
+      "model_bytes": 568,
+      "n": 2855,
+      "pearson": 0.38045201911793897,
+      "predict_cpu_s": 0.004595,
+      "predict_wall_s": 0.004587,
+      "rmse": 0.8000602906953522,
+      "spearman": 0.39366860710248913
+    },
+    {
+      "chromosomes": [
+        1,
+        7,
+        14
+      ],
+      "complexity": {
+        "features": 14,
+        "slopes": 14
+      },
+      "fit_cpu_s": 0.010085,
+      "fit_wall_s": 0.00998,
+      "model_bytes": 568,
+      "n": 1849,
+      "pearson": 0.4326978541449501,
+      "predict_cpu_s": 0.00157,
+      "predict_wall_s": 0.001566,
+      "rmse": 0.7788108647437195,
+      "spearman": 0.43743757867679667
+    }
+  ],
+  "finished": "2026-12-29T03:29:03+00:00",
+  "hypothesis": "Complementary strand imbalance plus dinucleotide counts",
+  "id": "01b",
+  "program_sha256": "a26473c7b3d06794b05a6804077dd6548e43a08ce8a59408d147e5e21164b64d",
+  "rss_kib": 105056,
+  "score": 0.40748866425615726,
+  "source_bytes": 1312
+}

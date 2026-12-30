@@ -1,0 +1,9 @@
+{
+  "core.py": "e1efdaa79944fa3bed4a2065cd35d73a9f871e7b91f48a1f9c7935a3d742d1b8",
+  "metrics.py": "198f128bc1122b129be1e6bac1929427f99868397a540c9a36e2833e9ba8a087",
+  "partitions.json": "070c69fdcadc4af697deaf47eba33ddf58d9ff5c3317feda5433752b69cf3568",
+  "prepare.py": "3dfdb3ac54d3ae41f9bd69ec3fe4f5f24772f2aee40bcfa74a95cca69d783766",
+  "protocol.md": "96ffc369fd205886b8521a521dea640302ca0d75a240e4db4f19f18ef388b116",
+  "requirements.txt": "369cf83a4d1051abe420a43921b950dc6e881b88da9f18dc5db3c4e444cfad5f",
+  "run.py": "bc35105f9e1affdece22de38de0b3b42e2e741c37ba1c275bdca1953249b2273"
+}

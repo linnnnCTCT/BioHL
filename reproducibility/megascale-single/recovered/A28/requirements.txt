@@ -1,0 +1,4 @@
+# Inference: CPython 3.12.14 standard library only.
+# Offline refitting on Linux x86_64, CPython 3.12.14
+numpy==2.3.5
+scipy==1.17.0

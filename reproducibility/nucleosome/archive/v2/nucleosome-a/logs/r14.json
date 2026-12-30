@@ -1,0 +1,12 @@
+{
+  "agent_seconds": 565.7720804214478,
+  "best": "14b",
+  "best_S": 0.44592201303208423,
+  "finished": "2026-12-29T03:34:20+00:00",
+  "leader": "14b",
+  "leader_S": 0.44592201303208423,
+  "plan": "Is the directional gain driven by a broad ramp, penetration from the ends or directional motifs?",
+  "round": 14,
+  "round_wall": 3.3771125059998894,
+  "stale": 1
+}

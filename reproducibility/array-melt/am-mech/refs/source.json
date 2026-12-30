@@ -1,0 +1,35 @@
+{
+  "filename": "viennarna-2.8.0-cp312-cp312-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl",
+  "url": "https://files.pythonhosted.org/packages/ba/de/6b7e27d2deade7253778651412fc0325f22fd608205ccc57f829bf88c39e/viennarna-2.8.0-cp312-cp312-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl",
+  "size": 13915803,
+  "digests": {
+    "blake2b_256": "bade6b7e27d2deade7253778651412fc0325f22fd608205ccc57f829bf88c39e",
+    "md5": "9fb59079248ae032093206c27b20f4f2",
+    "sha256": "e474079a8d3bbd15fc0d3a05c81717ba590af58d11a8ab905835510f79e4f901"
+  },
+  "version": "2.8.0",
+  "python": "3.12.14",
+  "source": "https://pypi.org/project/ViennaRNA/2.8.0/",
+  "api": "RNA.params_load_DNA_Mathews2004",
+  "export": "parameters/Mathews2004.par",
+  "export_sha256": "68e912df500b78bffc6c9fe2c6c81f5c10b0335c848512c9acb6ce14f9728beb",
+  "temperature_C": [
+    0,
+    37,
+    50
+  ],
+  "native_sodium_M": [
+    0.088,
+    0.075,
+    1.0
+  ],
+  "dangles": 2,
+  "special_hp": 1,
+  "noGU": 0,
+  "noGUclosure": 0,
+  "helical_rise": 3.4,
+  "backbone_length": 6.76,
+  "credit_note": "Energy parameters and COPYING are identical to the ViennaRNA 2.8.0 export and wheel license. The additional historical contributor list is attributed to the 2.7.2 wheel only, not used for energies. Authors named in 2.8.0 metadata: Ronny Lorenz and Ivo L. Hofacker, University of Vienna.",
+  "additional_contributor_list_source": "https://pypi.org/project/ViennaRNA/2.7.2/",
+  "additional_contributor_list_wheel_sha256": "1e4132cbb35dc258cc97f2e1b7b83bd11712d539c4757dfb78445c38041e439c"
+}

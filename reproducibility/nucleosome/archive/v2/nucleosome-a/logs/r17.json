@@ -1,0 +1,12 @@
+{
+  "agent_seconds": 617.9872674942017,
+  "best": "17b",
+  "best_S": 0.4526697386741487,
+  "finished": "2026-12-29T03:35:12+00:00",
+  "leader": "17b",
+  "leader_S": 0.4526697386741487,
+  "plan": "Can locally varying coefficients capture more GC dependence than one saturating gate?",
+  "round": 17,
+  "round_wall": 7.454651105000039,
+  "stale": 0
+}

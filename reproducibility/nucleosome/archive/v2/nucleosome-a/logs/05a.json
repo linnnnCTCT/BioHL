@@ -1,0 +1,74 @@
+{
+  "S": 0.410682826255536,
+  "code": {
+    "PROTOCOL.md": "dd4f6fce2992658f4b1064de656fe971ce94f6dd0868a69d4bbe94852128871f",
+    "data-lock.json": "bcf5e94dbbb75b189b9ceb9e6292b1409635096e8d39cfc963f906405fe816e3",
+    "features.py": "8336979ab994bf0bf6d9e36b719319f55493b586b914e03a85dd9c3e0b73e274",
+    "learn.py": "e2be4353eed2467492b9fbe18c73329ac1e4c63880228d8723d2b27d9cc94d22",
+    "metrics.py": "ce5a9ba6cdfc6a66be0a65918307de5a8ded41dbd04c686fc36281d2e41af3d8",
+    "rounds/r05.py": "1d0f678942a0833b6a0b8ec8ad93f98dc29444acea4f4de9bae41d943b466cdc",
+    "search.py": "1a73dbd8ed79f1aee3027c862e6afd655065342b10065b03b358cd62c406264d"
+  },
+  "cv": {
+    "pearson": 0.39006106628403026,
+    "rho": 0.38158662026144324,
+    "rmse": 0.7821930345265785
+  },
+  "dev": {
+    "pearson": 0.4336935863052923,
+    "rho": 0.4397790322496288,
+    "rmse": 0.7782460598338827
+  },
+  "finished": "2026-12-29T03:31:31+00:00",
+  "folds": [
+    {
+      "pearson": 0.3808152043495228,
+      "rho": 0.36965889253452155,
+      "rmse": 0.7775857442831149
+    },
+    {
+      "pearson": 0.4100309748501498,
+      "rho": 0.39230513533262995,
+      "rmse": 0.7683889508414213
+    },
+    {
+      "pearson": 0.3793370196524182,
+      "rho": 0.38279583291717817,
+      "rmse": 0.8006044084551993
+    }
+  ],
+  "id": "05a",
+  "nbytes": 718,
+  "ncols": 67,
+  "peak_kib": 157932,
+  "resources": {
+    "cv_fit_predict": {
+      "cpu": 0.02278576599999993,
+      "wall": 0.022785075000001598
+    },
+    "dev_features": {
+      "cpu": 0.04262414899999989,
+      "wall": 0.04261999800002059
+    },
+    "fit": {
+      "cpu": 0.009909559000000012,
+      "wall": 0.009906540000031328
+    },
+    "predict": {
+      "cpu": 0.00017694100000009705,
+      "wall": 0.00017620700003817547
+    },
+    "train_features": {
+      "cpu": 0.3579728929999999,
+      "wall": 0.3589785429999779
+    }
+  },
+  "scalars": 68,
+  "spec": {
+    "alpha": 100,
+    "blocks": "word2 word3 patch5 gc_spline gc_pairs:1000",
+    "fit": "ridge",
+    "idea": "GC-varying dinucleotide coefficients"
+  },
+  "started": "2026-12-29T03:31:30+00:00"
+}

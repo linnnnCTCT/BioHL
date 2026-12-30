@@ -1,0 +1,95 @@
+{
+  "began": "2026-12-29T03:31:36+00:00",
+  "cv": 0.40882686505680527,
+  "dev": 0.46900171338513624,
+  "elapsed_s": 399.04,
+  "evaluations": [
+    {
+      "chromosomes": [
+        3,
+        5
+      ],
+      "complexity": {
+        "features": 52,
+        "slopes": 52
+      },
+      "fit_cpu_s": 0.223276,
+      "fit_wall_s": 0.223386,
+      "model_bytes": 1281,
+      "n": 2845,
+      "pearson": 0.40336994466675774,
+      "predict_cpu_s": 0.105631,
+      "predict_wall_s": 0.105682,
+      "rmse": 0.7697267932088019,
+      "spearman": 0.393674370896531
+    },
+    {
+      "chromosomes": [
+        2,
+        4,
+        11
+      ],
+      "complexity": {
+        "features": 52,
+        "slopes": 52
+      },
+      "fit_cpu_s": 0.232931,
+      "fit_wall_s": 0.232915,
+      "model_bytes": 1281,
+      "n": 2647,
+      "pearson": 0.42870435849025457,
+      "predict_cpu_s": 0.099284,
+      "predict_wall_s": 0.099267,
+      "rmse": 0.7608204776104467,
+      "spearman": 0.42388884013582717
+    },
+    {
+      "chromosomes": [
+        9,
+        10,
+        12,
+        15
+      ],
+      "complexity": {
+        "features": 52,
+        "slopes": 52
+      },
+      "fit_cpu_s": 0.229946,
+      "fit_wall_s": 0.229994,
+      "model_bytes": 1281,
+      "n": 2855,
+      "pearson": 0.39899915892551074,
+      "predict_cpu_s": 0.127476,
+      "predict_wall_s": 0.127485,
+      "rmse": 0.7938866561294379,
+      "spearman": 0.4089173841380577
+    },
+    {
+      "chromosomes": [
+        1,
+        7,
+        14
+      ],
+      "complexity": {
+        "features": 52,
+        "slopes": 52
+      },
+      "fit_cpu_s": 0.374195,
+      "fit_wall_s": 0.37446,
+      "model_bytes": 1281,
+      "n": 1849,
+      "pearson": 0.4617662220952226,
+      "predict_cpu_s": 0.056258,
+      "predict_wall_s": 0.056243,
+      "rmse": 0.7661924099032509,
+      "spearman": 0.46900171338513624
+    }
+  ],
+  "finished": "2026-12-29T03:31:39+00:00",
+  "hypothesis": "Ordered extrema on disjoint intervals and split-half agreement",
+  "id": "10c",
+  "program_sha256": "6184ead7a9ae59a64a6d30576969933a13e15d5d6102e3390f074630b306ac53",
+  "rss_kib": 227120,
+  "score": 0.4288851478329156,
+  "source_bytes": 13623
+}

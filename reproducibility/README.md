@@ -1,0 +1,25 @@
+# Reproducibility / 复现材料
+
+This directory contains curated historical recovery artifacts for the seven BioHL benchmarks. Actual archived artifacts are distinguished from new *replays of frozen programs*. No new candidate search or test selection was performed. Raw assay records are fetched or reconstructed from their original source where permitted, not rehosted here. This is a curated release candidate. The release manifest documents link and privacy edits separately from the original study evidence.
+
+| Benchmark | Original program and parameters | Data construction and membership | Row predictions / evaluation | Actual task and iteration evidence |
+|---|---|---|---|---|
+| [Array Melt](array-melt/README.md) | Verified frozen A30, B29, 41, 46 and controls | Exact original 24,979/1,315/1,438 split reconstructed | Original FIT/DEV/TEST matrices with 8/134/14 model columns. Seven frozen models reproduce 19,271 DEV/TEST prediction strings exactly; 14 TEST columns rescored | Original V7 task/Skill and feedback, 30/30/46 candidate history, AM plans and code checkpoints |
+| [MFASS](mfass/README.md) | Verified original V33 programs and fitted state, R1 frozen programs and state-fitting code | Exact V33 27,504 public IDs and R1 27,733 source rows; original FIT/DEV hashes match | Original V33 DEV/TEST scores (18,939); exact DEV replays. R1-REF H and full LOCO replay, all 112 aggregate values exactly match history; original H/LOCO row matrix not retained | 37 actual redacted author instructions, original guides/contract/track, 150 candidate DEV records |
+| [DNA nucleosome](nucleosome/archive/INDEX.md) | Original V3/V4 explicit rules, V2 source/refit recipes; original V2 fitted state not retained | Pinned GEO preparation and split definitions; individual measurement keys not released | Evaluators and commitments preserved; no row vectors; V3/V4 unit tests passed | Original protocols, source versions, records and candidate logs; full initial session prompt missing |
+| [MegaScale single](megascale-single/README.md) | Original A28/B28/C26 frozen programs and parameters | Official split manifests and original acquisition/preparation code verified with source cache | Original 13 TEST prediction vectors (28,172 rows each); 13 test metrics and 18 paired differences rescored from source cache; no new test inference | Actual author/task, 90 candidate programs and development feedback; full session and separate Skill not archived |
+| [MegaScale double](megascale-double/README.md) | Original freeze commitments verified; model source/parameter files remain restricted under original archive conditions | Download/quality control/grouping code, split commitments; individual membership not released | Original numeric scoring and aggregate; no row-level predictions released | Common task, API, original Skill, 62 development records; full session missing |
+| [Protein secondary structure](secondary-structure/README.md) | Original baseline weights recovered, E0/E15 HL code remains under original private transport rules | Original construction, filtering and split commitments; rows not released | Scoring/audit functions and signed aggregate chain verified; row predictions withheld | D/E task texts and E0–E15 recorded development/approval/stop evidence |
+| [RNA EternaBench](eternabench/README.md) | Original E0/C10 rules and embedded parameters, candidate source trajectory | Original download, verification, splitting and 28 source commitments; raw rows withheld | Original scoring/run/baseline scripts and signed records; terminal row vectors not recovered | Actual task template, E0–C11 candidate source and C12 rejection; no standalone Skill file recovered |
+
+## Independent checks and scientific boundaries
+
+Run `python3 verify.py` from the repository root for the aggregate tables, both landing pages and figures. Each benchmark's linked instructions provide separate artifact-level tests, original source citations, conditions and checksum manifests. **The aggregate verifier alone does not prove numerical inference.** A verified historical result does not constitute a new external evaluation.
+
+Original verified means the actual bytes or preserved digest were checked, with the extent of replay stated in each linked study. Reconstruction verified means a fresh reconstruction or frozen-model replay matched the reported historical evidence. New replay predictions are not presented as the original blind prediction bytes. Unavailable, restricted or non-redistributable material remains marked as such. The historical R1 strict cross-machine HOLD and the supplementary fixed-environment R1-REF interpretation remain unchanged. Repeated use of historical test splits and comparisons across distinct cohorts remain limitations.
+
+## 中文复现入口
+
+逐任务查看上表的原始程序、数据构建、预测与评测、Prompt/Skill/迭代轨迹。Array Melt 可以从原始公共数据重建划分并精确重放冻结模型；MFASS V33 可以交叉核对原始逐样本 TEST 预测，R1-REF 重放全部 112 项指标；MegaScale 单突变可依据原真实 TEST 分数独立复算。核小体、双突变、蛋白二级结构、RNA 各自的审核边界和受限/缺失原件在任务页面注明，不能当作完整端到端复现。
+
+不重新托管原始测量表、隐私映射、凭据或平台内部指令。当前为私有仓库的可复现材料整理，公开之前须完成相应源数据和历史产物的许可核查。

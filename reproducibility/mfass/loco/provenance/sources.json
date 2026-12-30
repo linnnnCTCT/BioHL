@@ -1,0 +1,65 @@
+{
+  "snv_data_clean.txt": {
+    "blob_sha1": "2ed0db9635f64d8d3c3c3a5d4e84f98e2eaefefc",
+    "path": "processed_data/snv/snv_data_clean.txt",
+    "revision": "9a8e4f27106be52aeb11acad27f95f5cded663a8",
+    "sha256": "a637ca0e307e66ff48811ec7efa22b9ce453bc7883b04f0cacb867f7283132d8",
+    "size": 41445250,
+    "source": "https://github.com/KosuriLab/MFASS/blob/9a8e4f27106be52aeb11acad27f95f5cded663a8/processed_data/snv/snv_data_clean.txt",
+    "url": "https://raw.githubusercontent.com/KosuriLab/MFASS/9a8e4f27106be52aeb11acad27f95f5cded663a8/processed_data/snv/snv_data_clean.txt"
+  },
+  "initial-snv_data_clean.R": {
+    "blob_sha1": "486202a3eba44217fdf62e175ce328ea7d3905dd",
+    "path": "scripts/snv/snv_data_clean.R",
+    "revision": "3b1b2bdaea828283508ba22cdd8d0c431ea70dea",
+    "sha256": "f9dacace33a2655ebf7704ee9b72c2a3ef172b69c1a804da20669c4071f1f6f3",
+    "size": 12762,
+    "source": "https://github.com/KosuriLab/MFASS/blob/3b1b2bdaea828283508ba22cdd8d0c431ea70dea/scripts/snv/snv_data_clean.R",
+    "url": "https://raw.githubusercontent.com/KosuriLab/MFASS/3b1b2bdaea828283508ba22cdd8d0c431ea70dea/scripts/snv/snv_data_clean.R"
+  },
+  "initial-snv_v2_all_alignments.csv": {
+    "blob_sha1": "ebee1b941690c397bdb47a1a2d48502044b5865c",
+    "path": "processed_data/snv/snv_v2_all_alignments.csv",
+    "revision": "3b1b2bdaea828283508ba22cdd8d0c431ea70dea",
+    "sha256": "13906118b79d95f075e2056a161f209351942eb3fb08ba62b1bc6b9e6a5a17a7",
+    "size": 6573389,
+    "source": "https://github.com/KosuriLab/MFASS/blob/3b1b2bdaea828283508ba22cdd8d0c431ea70dea/processed_data/snv/snv_v2_all_alignments.csv",
+    "url": "https://raw.githubusercontent.com/KosuriLab/MFASS/3b1b2bdaea828283508ba22cdd8d0c431ea70dea/processed_data/snv/snv_v2_all_alignments.csv"
+  },
+  "sdv_simple_list.txt": {
+    "blob_sha1": "e4492431813119a395cef85c6a39809928e9fd71",
+    "path": "processed_data/snv/sdv_simple_list.txt",
+    "revision": "9a8e4f27106be52aeb11acad27f95f5cded663a8",
+    "sha256": "0d615ec87603dfb362afcadaa22767e7a4d263e9615b87f673e21a27b8a720ea",
+    "size": 39546,
+    "source": "https://github.com/KosuriLab/MFASS/blob/9a8e4f27106be52aeb11acad27f95f5cded663a8/processed_data/snv/sdv_simple_list.txt",
+    "url": "https://raw.githubusercontent.com/KosuriLab/MFASS/9a8e4f27106be52aeb11acad27f95f5cded663a8/processed_data/snv/sdv_simple_list.txt"
+  },
+  "hg19": {
+    "build": "hg19",
+    "counts": {
+      "all_mutants": {
+        "N_in_window": 0,
+        "REF_mismatch": 0,
+        "any_context_failure": 0,
+        "length_changed": 0,
+        "rows": 28972,
+        "short_context_mismatch": 0
+      },
+      "v2_valid": {
+        "N_in_window": 0,
+        "REF_mismatch": 0,
+        "any_context_failure": 0,
+        "length_changed": 0,
+        "rows": 27733,
+        "short_context_mismatch": 0
+      }
+    },
+    "md5": "bcdbfbe9da62f19bee88b74dabef8cd3",
+    "sha256": "797bdb4391cbe23bd30268d41d0d86676fd7b36b7f8e76797b1882d585766fa3",
+    "source": "https://hgdownload.soe.ucsc.edu/goldenPath/hg19/bigZips/hg19.2bit",
+    "v2_cross_chr_exons": 0,
+    "v2_cross_chr_windows": 0,
+    "url": "https://hgdownload.soe.ucsc.edu/goldenPath/hg19/bigZips/hg19.2bit"
+  }
+}

@@ -1,0 +1,195 @@
+panel,metric,better,n,unit,method,value,source
+array_melt_test,dG37_MAE,lower,1438,hairpins,Initial open-ended rule,1.4318556185523024,array_test
+array_melt_test,dG37_MAE,lower,1438,hairpins,Ridge regression,0.16909335169819603,array_test
+array_melt_test,dG37_MAE,lower,1438,hairpins,Initial energy rule,0.9676406557632534,array_test
+array_melt_test,dG37_MAE,lower,1438,hairpins,Revised energy rule,0.6900743333170375,array_test
+array_melt_test,dG37_MAE,lower,1438,hairpins,Archived GNN,0.1831150759565767,array_paper
+array_melt_dev,dG37_MAE,lower,1315,hairpins,Coarse counts / Direct,0.5306193357873537,array_dev
+array_melt_dev,dG37_MAE,lower,1315,hairpins,Coarse counts / Thermodynamic targets,0.5122541737549161,array_dev
+array_melt_dev,dG37_MAE,lower,1315,hairpins,Coarse counts / Structure-dependent targets,0.5118896780125018,array_dev
+array_melt_dev,dG37_MAE,lower,1315,hairpins,Local context / Direct,0.2586727897465069,array_dev
+array_melt_dev,dG37_MAE,lower,1315,hairpins,Local context / Thermodynamic targets,0.24099713876446385,array_dev
+array_melt_dev,dG37_MAE,lower,1315,hairpins,Local context / Structure-dependent targets,0.24049411125095688,array_dev
+array_melt_dev,dG37_MAE,lower,1315,hairpins,Full context / Direct,0.19164285838423184,array_dev
+array_melt_dev,dG37_MAE,lower,1315,hairpins,Full context / Thermodynamic targets,0.1799095957759658,array_dev
+array_melt_dev,dG37_MAE,lower,1315,hairpins,Full context / Structure-dependent targets,0.17946732291946368,array_dev
+array_melt_pairs,direction,higher,182,matched_groups,Initial open-ended rule,0.5507490643124552,array_pairs
+array_melt_pairs,direction,higher,182,matched_groups,Ridge regression,0.8379881753669729,array_pairs
+array_melt_pairs,direction,higher,182,matched_groups,Initial energy rule,0.5638491447134236,array_pairs
+array_melt_pairs,direction,higher,182,matched_groups,Revised energy rule,0.5642588302839043,array_pairs
+array_melt_energy,dG37_MAE,lower,1438,hairpins,Stem context model,0.2170722389194467,energy_test
+array_melt_energy,dG37_MAE,lower,1438,hairpins,Stem asymmetry model,0.2536752488781444,energy_test
+array_melt_energy,dG37_MAE,lower,1438,hairpins,Compact refit,0.3844597900986039,energy_test
+array_melt_energy,dG37_MAE,lower,1438,hairpins,Salt-corrected Mathews,0.8872947723816949,energy_test
+array_melt_energy,dG37_MAE,lower,1438,hairpins,Salt-corrected Mathews with offset,0.83221146578138,energy_test
+array_melt_energy,dG37_MAE,lower,1438,hairpins,Rich refit,0.3267483859653418,energy_test
+array_melt_energy,dG37_MAE,lower,1438,hairpins,ViennaRNA 75 mM,1.0231725640528353,energy_test
+array_melt_energy,dG37_MAE,lower,1438,hairpins,ViennaRNA 75 mM with offset,1.0142215659295999,energy_test
+array_melt_energy,dG37_MAE,lower,1438,hairpins,ViennaRNA 88 mM,1.0114168053162624,energy_test
+array_melt_energy,dG37_MAE,lower,1438,hairpins,ViennaRNA 88 mM with offset,1.010384556344914,energy_test
+mfass_dev,AP,higher,9664,variants,Shared initial rule,0.3556181866852012,splice_test
+mfass_dev,AP,higher,9664,variants,Fitted splice classifier,0.4145057394999198,splice_test
+mfass_dev,AP,higher,9664,variants,Splicing rules,0.3814200737916031,splice_test
+mfass_dev,AP,higher,9664,variants,Splicing rules with subgroup feedback,0.3783040367111731,splice_test
+mfass_dev,AP,higher,9664,variants,Subgroup feedback control,0.3776904898785992,splice_test
+mfass_test,AP,higher,9275,variants,Fitted splice classifier,0.3740507919664328,splice_test
+mfass_test,AP,higher,9275,variants,AlphaGenome 1,0.4717291470658268,splice_test
+mfass_test,AP,higher,9275,variants,All tied,0.0410781671159029,splice_test
+megascale_single,median_protein_spearman,higher,28,proteins,Initial sequence predictor,0.4439889725797733,single_test
+megascale_single,median_protein_spearman,higher,28,proteins,Fitted sequence predictor,0.6080153253072098,single_test
+megascale_single,median_protein_spearman,higher,28,proteins,Initial stability rules,0.46219281886735325,single_test
+megascale_single,median_protein_spearman,higher,28,proteins,Stability rules,0.49146566735922903,single_test
+megascale_single,median_protein_spearman,higher,28,proteins,Initial subgroup rules,0.4606575287465766,single_test
+megascale_single,median_protein_spearman,higher,28,proteins,Stability rules with subgroup feedback,0.49779827330349674,single_test
+megascale_single,median_protein_spearman,higher,28,proteins,Mean by substitution,0.5216426496970816,single_test
+megascale_single,median_protein_spearman,higher,28,proteins,Sequence-only trees,0.5503503005727546,single_test
+megascale_single,median_protein_spearman,higher,28,proteins,MLP,0.45036734446961607,single_test
+megascale_single,median_protein_spearman,higher,28,proteins,CNN,0.4347738500252017,single_test
+megascale_single,median_protein_spearman,higher,28,proteins,Structure-assisted trees,0.6501445985312102,single_test
+megascale_single,pooled_MAE,lower,28172,substitutions,Initial sequence predictor,0.8089802008643366,single_test
+megascale_single,pooled_MAE,lower,28172,substitutions,Fitted sequence predictor,0.6687064327459957,single_test
+megascale_single,pooled_MAE,lower,28172,substitutions,Initial stability rules,0.9074656508051716,single_test
+megascale_single,pooled_MAE,lower,28172,substitutions,Stability rules,0.737095069093006,single_test
+megascale_single,pooled_MAE,lower,28172,substitutions,Initial subgroup rules,0.8208774098239446,single_test
+megascale_single,pooled_MAE,lower,28172,substitutions,Stability rules with subgroup feedback,0.6928492789219972,single_test
+megascale_single,pooled_MAE,lower,28172,substitutions,Zero effect,0.8392434298492392,single_test
+megascale_single,pooled_MAE,lower,28172,substitutions,Training median,0.7748259421781534,single_test
+megascale_single,pooled_MAE,lower,28172,substitutions,Mean by substitution,0.7053229258419236,single_test
+megascale_single,pooled_MAE,lower,28172,substitutions,Sequence-only trees,0.6706116921714287,single_test
+megascale_single,pooled_MAE,lower,28172,substitutions,MLP,0.7449323044341217,single_test
+megascale_single,pooled_MAE,lower,28172,substitutions,CNN,0.7616175291371028,single_test
+megascale_single,pooled_MAE,lower,28172,substitutions,Structure-assisted trees,0.6052396106929945,single_test
+megascale_double,interaction_MAE,lower,11454,cycles,Initial interaction predictor,0.945358882006,double_test
+megascale_double,interaction_MAE,lower,11454,cycles,Fitted interaction model,0.843280441404,double_test
+megascale_double,interaction_MAE,lower,11454,cycles,Initial interaction rules,1.02525567096,double_test
+megascale_double,interaction_MAE,lower,11454,cycles,Competition rules,0.846022202431,double_test
+megascale_double,interaction_MAE,lower,11454,cycles,Direct MLP,1.19895883361,double_test
+megascale_double,interaction_MAE,lower,11454,cycles,Direct linear regression,1.07778976363,double_test
+megascale_double,interaction_MAE,lower,11454,cycles,Direct trees,1.47913732917,double_test
+megascale_double,interaction_MAE,lower,11454,cycles,Separate MLPs,0.821950425902,double_test
+megascale_double,interaction_MAE,lower,11454,cycles,Separate linear regressions,1.176543113,double_test
+megascale_double,interaction_MAE,lower,11454,cycles,Separate trees,0.685377825007,double_test
+megascale_double,interaction_MAE,lower,11454,cycles,Zero interaction,1.08557604843,double_test
+megascale_double,interaction_MAE,lower,11454,cycles,Training median,0.750790232868,double_test
+megascale_double,interaction_MAE,lower,11454,cycles,Within-protein median,0.770871176953,double_test
+megascale_double,interaction_MAE,lower,11454,cycles,Calibrated initial predictor sum,0.726817303968,double_test
+megascale_double,interaction_MAE,lower,11454,cycles,Calibrated fitted predictor sum,0.724103793554,double_test
+megascale_double,interaction_MAE,lower,11454,cycles,Calibrated initial rule sum,0.727947567318,double_test
+megascale_double,interaction_MAE,lower,11454,cycles,Calibrated competition rule sum,0.726332083126,double_test
+megascale_negative,correct_sign_count,higher,195,concordant_negative_cycles,Fitted interaction model,46,double_sign
+megascale_negative,correct_sign_count,higher,195,concordant_negative_cycles,Competition rules,0,double_sign
+nucleosome_array,spearman,higher,2407,oligos,Initial rule,0.40947505495584985,nucleosome_test
+nucleosome_array,spearman,higher,2407,oligos,GC count,0.4043715878975022,nucleosome_test
+nucleosome_array,spearman,higher,2407,oligos,Earlier HL predictor,0.4631688201343496,nucleosome_test
+nucleosome_array,spearman,higher,2407,oligos,SVR,0.4698435515736219,nucleosome_test
+nucleosome_array,spearman,higher,2407,oligos,MLP,0.4794776038040375,nucleosome_test
+nucleosome_array,spearman,higher,2407,oligos,Regression ensemble,0.49658496989406936,nucleosome_test
+nucleosome_array,spearman,higher,2407,oligos,Ensemble without directional features,0.49761441443437204,nucleosome_test
+nucleosome_array,spearman,higher,2407,oligos,Same-feature ridge,0.481979021854906,nucleosome_test
+nucleosome_array,spearman,higher,2407,oligos,Same-feature MLP,0.48376431014796145,nucleosome_test
+nucleosome_rules,spearman,higher,2407,oligos,Initial physical rule,0.23865873023363937,nucleosome_rules
+nucleosome_rules,spearman,higher,2407,oligos,Revised physical rule,0.38066494305674814,nucleosome_rules
+nucleosome_sequencing,spearman,higher,2407,oligos,Initial rule,0.3710996032380477,nucleosome_test
+nucleosome_sequencing,spearman,higher,2407,oligos,GC count,0.3867728026771726,nucleosome_test
+nucleosome_sequencing,spearman,higher,2407,oligos,Earlier HL predictor,0.40892323190847607,nucleosome_test
+nucleosome_sequencing,spearman,higher,2407,oligos,SVR,0.41029973949241605,nucleosome_test
+nucleosome_sequencing,spearman,higher,2407,oligos,MLP,0.4134101720725507,nucleosome_test
+nucleosome_sequencing,spearman,higher,2407,oligos,Regression ensemble,0.4538213004822412,nucleosome_test
+nucleosome_sequencing,spearman,higher,2407,oligos,Ensemble without directional features,0.4359216923738425,nucleosome_test
+nucleosome_sequencing,spearman,higher,2407,oligos,Same-feature ridge,0.44898275528825177,nucleosome_test
+nucleosome_sequencing,spearman,higher,2407,oligos,Same-feature MLP,0.44025720812429925,nucleosome_test
+secondary_structure,protein_equal_Q3,higher,28,chains,Initial structure rules,0.6276,structure_report
+secondary_structure,protein_equal_Q3,higher,28,chains,Revised structure rules,0.62,structure_report
+secondary_structure,protein_equal_Q3,higher,28,chains,All coil,0.3869,structure_report
+secondary_structure,protein_equal_Q3,higher,28,chains,Residue identity,0.5044,structure_report
+secondary_structure,protein_equal_Q3,higher,28,chains,Information statistic,0.6212,structure_report
+secondary_structure,protein_equal_Q3,higher,28,chains,Logistic regression,0.6301,structure_report
+secondary_structure,protein_equal_Q3,higher,28,chains,CNN,0.648,structure_report
+secondary_structure_subset,protein_equal_Q3,higher,9,chains,Direct answer,0.6729,structure_report
+secondary_structure_subset,protein_equal_Q3,higher,9,chains,Initial structure rules,0.6096,structure_report
+secondary_structure_subset,protein_equal_Q3,higher,9,chains,Revised structure rules,0.6089,structure_report
+secondary_structure_subset,protein_equal_Q3,higher,9,chains,CNN,0.633,structure_report
+mfass_loco_holdout_logistic,pooled_AP,higher,7345,variants,Sequence ensemble,0.238569727,splice_loco
+mfass_loco_holdout_logistic,pooled_AP,higher,7345,variants,Splice competition model,0.23235751,splice_loco
+mfass_loco_holdout_native,pooled_AP,higher,7345,variants,Sequence ensemble,0.398875764,splice_loco
+mfass_loco_holdout_native,pooled_AP,higher,7345,variants,Splice competition model,0.350372651,splice_loco
+mfass_holdout_logistic,pooled_AP,higher,7345,variants,Sequence ensemble,0.234097086,splice_loco
+mfass_holdout_logistic,pooled_AP,higher,7345,variants,Splice competition model,0.223834676,splice_loco
+mfass_holdout_native,pooled_AP,higher,7345,variants,Sequence ensemble,0.394124415,splice_loco
+mfass_holdout_native,pooled_AP,higher,7345,variants,Splice competition model,0.352614069,splice_loco
+mfass_loco_logistic,pooled_AP,higher,27733,variants,Sequence ensemble,0.223027922,splice_loco
+mfass_loco_logistic,pooled_AP,higher,27733,variants,Splice competition model,0.197036848,splice_loco
+mfass_loco_native,pooled_AP,higher,27733,variants,Sequence ensemble,0.38017927,splice_loco
+mfass_loco_native,pooled_AP,higher,27733,variants,Splice competition model,0.320787218,splice_loco
+reactivity,curve_MAE,lower,377,constructs,Initial reactivity rules,0.37295,reactivity_report
+reactivity,curve_MAE,lower,377,constructs,Revised reactivity rules,0.37816,reactivity_report
+reactivity,curve_MAE,lower,377,constructs,Gradient boosting,0.38599,reactivity_report
+reactivity,curve_MAE,lower,377,constructs,EternaFold B,0.35711,reactivity_report
+reactivity,curve_MAE,lower,377,constructs,Calibrated EternaFold B,0.34741,reactivity_report
+reactivity,curve_MAE,lower,377,constructs,Vienna 2,0.40022,reactivity_report
+reactivity,curve_MAE,lower,377,constructs,Calibrated Vienna 2,0.36060,reactivity_report
+reactivity,curve_pearson,higher,377,constructs,Initial reactivity rules,0.51401,reactivity_report
+reactivity,curve_pearson,higher,377,constructs,Revised reactivity rules,0.52952,reactivity_report
+reactivity,curve_pearson,higher,377,constructs,Gradient boosting,0.51021,reactivity_report
+reactivity,curve_pearson,higher,377,constructs,EternaFold B,0.55637,reactivity_report
+reactivity,curve_pearson,higher,377,constructs,Calibrated EternaFold B,0.55713,reactivity_report
+reactivity,curve_pearson,higher,377,constructs,Vienna 2,0.49663,reactivity_report
+reactivity,curve_pearson,higher,377,constructs,Calibrated Vienna 2,0.51215,reactivity_report
+reactivity,difference_MAE,lower,377,constructs,Initial reactivity rules,0.44624,reactivity_report
+reactivity,difference_MAE,lower,377,constructs,Revised reactivity rules,0.45925,reactivity_report
+reactivity,difference_MAE,lower,377,constructs,Gradient boosting,0.44743,reactivity_report
+reactivity,difference_MAE,lower,377,constructs,EternaFold B,0.44587,reactivity_report
+reactivity,difference_MAE,lower,377,constructs,Calibrated EternaFold B,0.43628,reactivity_report
+reactivity,difference_MAE,lower,377,constructs,Vienna 2,0.47711,reactivity_report
+reactivity,difference_MAE,lower,377,constructs,Calibrated Vienna 2,0.44526,reactivity_report
+reactivity,direction,higher,377,constructs,Initial reactivity rules,0.5991,reactivity_report
+reactivity,direction,higher,377,constructs,Revised reactivity rules,0.5915,reactivity_report
+reactivity,direction,higher,377,constructs,Gradient boosting,0.5651,reactivity_report
+reactivity,direction,higher,377,constructs,EternaFold B,0.5848,reactivity_report
+reactivity,direction,higher,377,constructs,Calibrated EternaFold B,0.5883,reactivity_report
+reactivity,direction,higher,377,constructs,Vienna 2,0.5636,reactivity_report
+reactivity,direction,higher,377,constructs,Calibrated Vienna 2,0.5673,reactivity_report
+reactivity_subset,curve_MAE,lower,16,constructs,Direct answer,0.30924,reactivity_report
+reactivity_subset,curve_MAE,lower,16,constructs,Initial reactivity rules,0.28700,reactivity_report
+reactivity_subset,curve_MAE,lower,16,constructs,Revised reactivity rules,0.28450,reactivity_report
+reactivity_subset,curve_MAE,lower,16,constructs,Gradient boosting,0.32344,reactivity_report
+reactivity_subset,curve_MAE,lower,16,constructs,EternaFold B,0.31581,reactivity_report
+reactivity_subset,curve_MAE,lower,16,constructs,Calibrated EternaFold B,0.30990,reactivity_report
+reactivity_subset,curve_MAE,lower,16,constructs,Vienna 2,0.32482,reactivity_report
+reactivity_subset,curve_MAE,lower,16,constructs,Calibrated Vienna 2,0.29528,reactivity_report
+reactivity_subset,curve_pearson,higher,16,constructs,Direct answer,0.76940,reactivity_report
+reactivity_subset,curve_pearson,higher,16,constructs,Initial reactivity rules,0.78417,reactivity_report
+reactivity_subset,curve_pearson,higher,16,constructs,Revised reactivity rules,0.78320,reactivity_report
+reactivity_subset,curve_pearson,higher,16,constructs,Gradient boosting,0.82572,reactivity_report
+reactivity_subset,curve_pearson,higher,16,constructs,EternaFold B,0.69453,reactivity_report
+reactivity_subset,curve_pearson,higher,16,constructs,Calibrated EternaFold B,0.72069,reactivity_report
+reactivity_subset,curve_pearson,higher,16,constructs,Vienna 2,0.68744,reactivity_report
+reactivity_subset,curve_pearson,higher,16,constructs,Calibrated Vienna 2,0.67732,reactivity_report
+reactivity_subset,difference_MAE,lower,16,constructs,Direct answer,0.35271,reactivity_report
+reactivity_subset,difference_MAE,lower,16,constructs,Initial reactivity rules,0.34377,reactivity_report
+reactivity_subset,difference_MAE,lower,16,constructs,Revised reactivity rules,0.34408,reactivity_report
+reactivity_subset,difference_MAE,lower,16,constructs,Gradient boosting,0.38320,reactivity_report
+reactivity_subset,difference_MAE,lower,16,constructs,EternaFold B,0.35794,reactivity_report
+reactivity_subset,difference_MAE,lower,16,constructs,Calibrated EternaFold B,0.35764,reactivity_report
+reactivity_subset,difference_MAE,lower,16,constructs,Vienna 2,0.35732,reactivity_report
+reactivity_subset,difference_MAE,lower,16,constructs,Calibrated Vienna 2,0.35220,reactivity_report
+reactivity_subset,direction,higher,16,constructs,Direct answer,0.5185,reactivity_report
+reactivity_subset,direction,higher,16,constructs,Initial reactivity rules,0.6759,reactivity_report
+reactivity_subset,direction,higher,16,constructs,Revised reactivity rules,0.6019,reactivity_report
+reactivity_subset,direction,higher,16,constructs,Gradient boosting,0.5093,reactivity_report
+reactivity_subset,direction,higher,16,constructs,EternaFold B,0.5972,reactivity_report
+reactivity_subset,direction,higher,16,constructs,Calibrated EternaFold B,0.588,reactivity_report
+reactivity_subset,direction,higher,16,constructs,Vienna 2,0.5185,reactivity_report
+reactivity_subset,direction,higher,16,constructs,Calibrated Vienna 2,0.5231,reactivity_report
+mfass_holdout_native,pooled_trapezoid_AUPRC,higher,7345,variants,Sequence ensemble,0.39283339,splice_loco
+mfass_holdout_native,pooled_trapezoid_AUPRC,higher,7345,variants,Splice competition model,0.351744923,splice_loco
+mfass_holdout_logistic,pooled_trapezoid_AUPRC,higher,7345,variants,Sequence ensemble,0.232363819,splice_loco
+mfass_holdout_logistic,pooled_trapezoid_AUPRC,higher,7345,variants,Splice competition model,0.220500305,splice_loco
+mfass_loco_native,pooled_trapezoid_AUPRC,higher,27733,variants,Sequence ensemble,0.379608638,splice_loco
+mfass_loco_native,pooled_trapezoid_AUPRC,higher,27733,variants,Splice competition model,0.320324278,splice_loco
+mfass_loco_logistic,pooled_trapezoid_AUPRC,higher,27733,variants,Sequence ensemble,0.222446565,splice_loco
+mfass_loco_logistic,pooled_trapezoid_AUPRC,higher,27733,variants,Splice competition model,0.196260307,splice_loco
+mfass_loco_holdout_native,pooled_trapezoid_AUPRC,higher,7345,variants,Sequence ensemble,0.397461692,splice_loco
+mfass_loco_holdout_native,pooled_trapezoid_AUPRC,higher,7345,variants,Splice competition model,0.349462447,splice_loco
+mfass_loco_holdout_logistic,pooled_trapezoid_AUPRC,higher,7345,variants,Sequence ensemble,0.236504322,splice_loco
+mfass_loco_holdout_logistic,pooled_trapezoid_AUPRC,higher,7345,variants,Splice competition model,0.228893767,splice_loco

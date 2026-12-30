@@ -1,0 +1,4 @@
+uid,background,reference_seq,observed_seq,pos1,pos2,single1,single2,ph,temperature_K
+sample1,context1,<reference>,<measured_one>,3,,,,7.4,298
+sample2,context1,<reference>,<measured_two>,9,,,,7.4,298
+sample3,context1,<reference>,<measured_pair>,3,9,sample1,sample2,7.4,298

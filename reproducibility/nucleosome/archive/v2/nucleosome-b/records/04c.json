@@ -1,0 +1,95 @@
+{
+  "began": "2026-12-29T03:29:40+00:00",
+  "cv": 0.39800993370180215,
+  "dev": 0.4578617915704827,
+  "elapsed_s": 282.12,
+  "evaluations": [
+    {
+      "chromosomes": [
+        3,
+        5
+      ],
+      "complexity": {
+        "features": 33,
+        "slopes": 33
+      },
+      "fit_cpu_s": 0.106643,
+      "fit_wall_s": 0.106995,
+      "model_bytes": 912,
+      "n": 2845,
+      "pearson": 0.3875304650192048,
+      "predict_cpu_s": 0.045653,
+      "predict_wall_s": 0.045628,
+      "rmse": 0.7754169511512208,
+      "spearman": 0.37880475822830456
+    },
+    {
+      "chromosomes": [
+        2,
+        4,
+        11
+      ],
+      "complexity": {
+        "features": 33,
+        "slopes": 33
+      },
+      "fit_cpu_s": 0.099359,
+      "fit_wall_s": 0.099342,
+      "model_bytes": 912,
+      "n": 2647,
+      "pearson": 0.4113689203697431,
+      "predict_cpu_s": 0.042127,
+      "predict_wall_s": 0.042096,
+      "rmse": 0.767584821603927,
+      "spearman": 0.4120884238375823
+    },
+    {
+      "chromosomes": [
+        9,
+        10,
+        12,
+        15
+      ],
+      "complexity": {
+        "features": 33,
+        "slopes": 33
+      },
+      "fit_cpu_s": 0.079479,
+      "fit_wall_s": 0.079502,
+      "model_bytes": 912,
+      "n": 2855,
+      "pearson": 0.38941388162499646,
+      "predict_cpu_s": 0.038321,
+      "predict_wall_s": 0.038301,
+      "rmse": 0.7969256125973199,
+      "spearman": 0.40313661903951953
+    },
+    {
+      "chromosomes": [
+        1,
+        7,
+        14
+      ],
+      "complexity": {
+        "features": 33,
+        "slopes": 33
+      },
+      "fit_cpu_s": 0.121463,
+      "fit_wall_s": 0.122324,
+      "model_bytes": 912,
+      "n": 1849,
+      "pearson": 0.4552282446526271,
+      "predict_cpu_s": 0.027452,
+      "predict_wall_s": 0.027434,
+      "rmse": 0.76964089876172,
+      "spearman": 0.4578617915704827
+    }
+  ],
+  "finished": "2026-12-29T03:29:42+00:00",
+  "hypothesis": "GC scan extrema and texture at four scales",
+  "id": "04c",
+  "program_sha256": "eed9f0cf9653e89971388e55391a8bf2e51030de78c9d0b94a3d7d6e2d2e1a7d",
+  "rss_kib": 156380,
+  "score": 0.41796055299136237,
+  "source_bytes": 4426
+}

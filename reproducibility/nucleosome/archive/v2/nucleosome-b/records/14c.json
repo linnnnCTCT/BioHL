@@ -1,0 +1,103 @@
+{
+  "began": "2026-12-29T03:32:57+00:00",
+  "cv": 0.41512419163215936,
+  "dev": 0.47722036714278343,
+  "elapsed_s": 481.99,
+  "evaluations": [
+    {
+      "chromosomes": [
+        3,
+        5
+      ],
+      "complexity": {
+        "features": 75,
+        "kernel_axes": 40,
+        "landmarks": 300,
+        "slopes": 375
+      },
+      "fit_cpu_s": 0.471522,
+      "fit_wall_s": 0.471769,
+      "model_bytes": 823778,
+      "n": 2845,
+      "pearson": 0.413616248797612,
+      "predict_cpu_s": 0.224405,
+      "predict_wall_s": 0.224786,
+      "rmse": 0.7659219531343442,
+      "spearman": 0.40030471274053786
+    },
+    {
+      "chromosomes": [
+        2,
+        4,
+        11
+      ],
+      "complexity": {
+        "features": 75,
+        "kernel_axes": 40,
+        "landmarks": 300,
+        "slopes": 375
+      },
+      "fit_cpu_s": 0.506863,
+      "fit_wall_s": 0.509228,
+      "model_bytes": 823778,
+      "n": 2647,
+      "pearson": 0.43704327477758115,
+      "predict_cpu_s": 0.217926,
+      "predict_wall_s": 0.218021,
+      "rmse": 0.7575356570553524,
+      "spearman": 0.4282729005712532
+    },
+    {
+      "chromosomes": [
+        9,
+        10,
+        12,
+        15
+      ],
+      "complexity": {
+        "features": 75,
+        "kernel_axes": 40,
+        "landmarks": 300,
+        "slopes": 375
+      },
+      "fit_cpu_s": 0.437019,
+      "fit_wall_s": 0.437154,
+      "model_bytes": 823778,
+      "n": 2855,
+      "pearson": 0.40873800754464024,
+      "predict_cpu_s": 0.270663,
+      "predict_wall_s": 0.271094,
+      "rmse": 0.7899514197662371,
+      "spearman": 0.416794961584687
+    },
+    {
+      "chromosomes": [
+        1,
+        7,
+        14
+      ],
+      "complexity": {
+        "features": 75,
+        "kernel_axes": 40,
+        "landmarks": 300,
+        "slopes": 375
+      },
+      "fit_cpu_s": 0.76127,
+      "fit_wall_s": 0.763289,
+      "model_bytes": 823778,
+      "n": 1849,
+      "pearson": 0.47365424938946993,
+      "predict_cpu_s": 0.159245,
+      "predict_wall_s": 0.159322,
+      "rmse": 0.7607316006277483,
+      "spearman": 0.47722036714278343
+    }
+  ],
+  "finished": "2026-12-29T03:33:01+00:00",
+  "hypothesis": "Nested central composition and imbalance contrasts",
+  "id": "14c",
+  "program_sha256": "029e74f7e07a115a5641c5b43d46360c3fde12f028cdc57d56aad76af3b99731",
+  "rss_kib": 270892,
+  "score": 0.43582291680236734,
+  "source_bytes": 20145
+}

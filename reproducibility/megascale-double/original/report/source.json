@@ -1,0 +1,114 @@
+{
+  "D3_vs_D2_mismatches": 0,
+  "dataset1": {
+    "n": 1841285,
+    "unique_name_DNA": 1841285
+  },
+  "dataset2": {
+    "clust": 133,
+    "dG_less_m1": 53235,
+    "dG_more_5": 43059,
+    "masked_dG": 4537,
+    "masked_ddG": 168459,
+    "n": 776298,
+    "nominal_double_refs": 190,
+    "nominal_double_rows": 210118,
+    "num_ddg": 607839,
+    "references": 479,
+    "unique_name_DNA": 776240,
+    "wt_rows": 2348
+  },
+  "dataset3": {
+    "clust": 130,
+    "dG_less_m1": 0,
+    "dG_more_5": 0,
+    "masked_dG": 0,
+    "masked_ddG": 0,
+    "n": 607839,
+    "nominal_double_refs": 153,
+    "nominal_double_rows": 159051,
+    "num_ddg": 607839,
+    "references": 412,
+    "unique_name_DNA": 607833,
+    "wt_rows": 2022
+  },
+  "deltaG": {
+    "max": 4.999647253860563,
+    "max_width_recon_error": 2.7478019859472624e-15,
+    "median_width": 0.1347604928271875,
+    "min": -0.9999931416909592,
+    "n_beyond_CI": 0,
+    "n_nonfinite": 0,
+    "outside_open_range": 0
+  },
+  "deltaG_c": {
+    "fit_error_quantiles_50_95_99": [
+      0.0574612506574623,
+      0.14901456969678348,
+      0.23881128754518788
+    ],
+    "max": 5.634906892263492,
+    "max_width_recon_error": 1.0658141036401503e-14,
+    "median_width": 0.1483835032986455,
+    "min": -15.0,
+    "n_beyond_CI": 0,
+    "n_nonfinite": 0,
+    "outside_open_range": 5587
+  },
+  "deltaG_t": {
+    "fit_error_quantiles_50_95_99": [
+      0.0659543787745637,
+      0.16674281651634965,
+      0.2656861745268264
+    ],
+    "max": 15.0,
+    "max_width_recon_error": 1.0658141036401503e-14,
+    "median_width": 0.126846953605682,
+    "min": -15.0,
+    "n_beyond_CI": 0,
+    "n_nonfinite": 0,
+    "outside_open_range": 28059
+  },
+  "files": {
+    "AlphaFold_model_PDBs/data/train-00000-of-00001.parquet": {
+      "bytes": 22129369,
+      "sha256": "ac9aa702ef30cb3767c8204f82455d4522ca56b9973e6c133e119ceafb05d33c"
+    },
+    "dataset1/data/train-00000-of-00002.parquet": {
+      "bytes": 286070300,
+      "sha256": "9b3ea8204974ee80084990a4bd3a187e59cb0192044cd981cbe33467cbb261c3"
+    },
+    "dataset1/data/train-00001-of-00002.parquet": {
+      "bytes": 276317701,
+      "sha256": "8c2048d6879419d95e38fb954591ead68d43aed4b4ddd12432be7b2b524a9b2d"
+    },
+    "dataset2/data/train-00000-of-00002.parquet": {
+      "bytes": 148383792,
+      "sha256": "407c0d310ec4018de1ec69dfaa68decd06176ce077136c32f6661e728ff0bd9b"
+    },
+    "dataset2/data/train-00001-of-00002.parquet": {
+      "bytes": 143104796,
+      "sha256": "04ada6ee2b4873432731e4c00d62156c335bcb77b77c44daf7d8cea5c88dc7be"
+    },
+    "dataset3/data/train-00000-of-00001.parquet": {
+      "bytes": 233585731,
+      "sha256": "02b805b7cecb2d895dabf249d9699745a6bd1161981c422302b7062267cbe14d"
+    }
+  },
+  "max_dG_ML_difference": 8.881784197001252e-16,
+  "max_variation_G_minus_ddG_within_wt": 1.7763568394002505e-15,
+  "raw_crosscheck": {
+    "ambiguous": 0,
+    "matched_unique_raw": 606447,
+    "name_changed_of_matches": 158434,
+    "nominal_double_unverified": 617,
+    "unverified": 1392
+  },
+  "snapshot": "f27fb1f61a7e835a1c05aa7fd3c2ea9fbbdf8508",
+  "whitelist": {
+    "complete_experimental_CA": 73,
+    "n": 85,
+    "named_de_novo": 13,
+    "pdb_entity_match": 75
+  }
+}

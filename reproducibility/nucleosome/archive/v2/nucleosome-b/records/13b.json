@@ -1,0 +1,103 @@
+{
+  "began": "2026-12-29T03:32:38+00:00",
+  "cv": 0.4144152957048089,
+  "dev": 0.4788112951745454,
+  "elapsed_s": 463.33,
+  "evaluations": [
+    {
+      "chromosomes": [
+        3,
+        5
+      ],
+      "complexity": {
+        "features": 76,
+        "kernel_axes": 40,
+        "landmarks": 300,
+        "slopes": 376
+      },
+      "fit_cpu_s": 0.564258,
+      "fit_wall_s": 0.565043,
+      "model_bytes": 823812,
+      "n": 2845,
+      "pearson": 0.41092096847822074,
+      "predict_cpu_s": 0.236115,
+      "predict_wall_s": 0.236252,
+      "rmse": 0.7669414503019519,
+      "spearman": 0.399911821351108
+    },
+    {
+      "chromosomes": [
+        2,
+        4,
+        11
+      ],
+      "complexity": {
+        "features": 76,
+        "kernel_axes": 40,
+        "landmarks": 300,
+        "slopes": 376
+      },
+      "fit_cpu_s": 0.503312,
+      "fit_wall_s": 0.503991,
+      "model_bytes": 823812,
+      "n": 2647,
+      "pearson": 0.43694665977799213,
+      "predict_cpu_s": 0.185874,
+      "predict_wall_s": 0.186078,
+      "rmse": 0.7575441398761542,
+      "spearman": 0.4278965603213956
+    },
+    {
+      "chromosomes": [
+        9,
+        10,
+        12,
+        15
+      ],
+      "complexity": {
+        "features": 76,
+        "kernel_axes": 40,
+        "landmarks": 300,
+        "slopes": 376
+      },
+      "fit_cpu_s": 0.4458,
+      "fit_wall_s": 0.446163,
+      "model_bytes": 823812,
+      "n": 2855,
+      "pearson": 0.4068806040552544,
+      "predict_cpu_s": 0.206607,
+      "predict_wall_s": 0.206601,
+      "rmse": 0.7906770276695079,
+      "spearman": 0.41543750544192326
+    },
+    {
+      "chromosomes": [
+        1,
+        7,
+        14
+      ],
+      "complexity": {
+        "features": 76,
+        "kernel_axes": 40,
+        "landmarks": 300,
+        "slopes": 376
+      },
+      "fit_cpu_s": 0.702675,
+      "fit_wall_s": 0.70391,
+      "model_bytes": 823812,
+      "n": 1849,
+      "pearson": 0.473178093931199,
+      "predict_cpu_s": 0.120752,
+      "predict_wall_s": 0.120895,
+      "rmse": 0.7609238998904068,
+      "spearman": 0.4788112951745454
+    }
+  ],
+  "finished": "2026-12-29T03:32:43+00:00",
+  "hypothesis": "Longest periodic runs and imperfect tandem duplication burden",
+  "id": "13b",
+  "program_sha256": "69503c7e6622bea3914186056487372a199a55bada1e0f2ad6780575551786ef",
+  "rss_kib": 270748,
+  "score": 0.43588062886138773,
+  "source_bytes": 18993
+}

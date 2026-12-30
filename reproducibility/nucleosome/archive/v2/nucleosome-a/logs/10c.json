@@ -1,0 +1,74 @@
+{
+  "S": 0.42036435570820674,
+  "code": {
+    "PROTOCOL.md": "dd4f6fce2992658f4b1064de656fe971ce94f6dd0868a69d4bbe94852128871f",
+    "data-lock.json": "bcf5e94dbbb75b189b9ceb9e6292b1409635096e8d39cfc963f906405fe816e3",
+    "features.py": "3729a7e46c49a18079d4e1974b6e0daefa8e9bd1bc84e94830f18ac2c3c56c8a",
+    "learn.py": "fb03fdbace52db5fd69486c604d80dc8ace5525fd69ed6140bc61d347f47181d",
+    "metrics.py": "ce5a9ba6cdfc6a66be0a65918307de5a8ded41dbd04c686fc36281d2e41af3d8",
+    "rounds/r10.py": "9507c35072b0205220d48c976d117a2ee2802cd59affc28d0ba30d4833f47b35",
+    "search.py": "1a73dbd8ed79f1aee3027c862e6afd655065342b10065b03b358cd62c406264d"
+  },
+  "cv": {
+    "pearson": 0.39462680686258067,
+    "rho": 0.38792089865576035,
+    "rmse": 0.7806884324978589
+  },
+  "dev": {
+    "pearson": 0.4462250962515672,
+    "rho": 0.4528078127606532,
+    "rmse": 0.7730768096775387
+  },
+  "finished": "2026-12-29T03:33:05+00:00",
+  "folds": [
+    {
+      "pearson": 0.38595454079515057,
+      "rho": 0.3776170805682557,
+      "rmse": 0.7758165057503172
+    },
+    {
+      "pearson": 0.4148993312133159,
+      "rho": 0.4001988629906462,
+      "rmse": 0.7665543611480992
+    },
+    {
+      "pearson": 0.3830265485792755,
+      "rho": 0.38594675240837917,
+      "rmse": 0.7996944305951603
+    }
+  ],
+  "id": "10c",
+  "nbytes": 1094,
+  "ncols": 114,
+  "peak_kib": 358096,
+  "resources": {
+    "cv_fit_predict": {
+      "cpu": 0.04214174200000009,
+      "wall": 0.04213958599996204
+    },
+    "dev_features": {
+      "cpu": 0.09290115099999996,
+      "wall": 0.0929217420000441
+    },
+    "fit": {
+      "cpu": 0.016631309000000094,
+      "wall": 0.01662789299996348
+    },
+    "predict": {
+      "cpu": 0.00011951799999998514,
+      "wall": 0.00011869000002207031
+    },
+    "train_features": {
+      "cpu": 0.696821253,
+      "wall": 0.701505773000008
+    }
+  },
+  "scalars": 115,
+  "spec": {
+    "alpha": 100,
+    "blocks": "word2 word3 patch5 gc_spline gc_tri:2200 gc_runs:500 rarity:700",
+    "fit": "ridge",
+    "idea": "Support sizes and mass in singletons"
+  },
+  "started": "2026-12-29T03:33:04+00:00"
+}

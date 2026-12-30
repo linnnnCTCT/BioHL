@@ -1,0 +1,95 @@
+{
+  "began": "2026-12-29T03:30:38+00:00",
+  "cv": 0.40744329039889243,
+  "dev": 0.4716165091024751,
+  "elapsed_s": 340.97,
+  "evaluations": [
+    {
+      "chromosomes": [
+        3,
+        5
+      ],
+      "complexity": {
+        "features": 40,
+        "slopes": 40
+      },
+      "fit_cpu_s": 0.171294,
+      "fit_wall_s": 0.171432,
+      "model_bytes": 1069,
+      "n": 2845,
+      "pearson": 0.4005242474608257,
+      "predict_cpu_s": 0.070994,
+      "predict_wall_s": 0.070934,
+      "rmse": 0.7707416819493792,
+      "spearman": 0.39105612401689527
+    },
+    {
+      "chromosomes": [
+        2,
+        4,
+        11
+      ],
+      "complexity": {
+        "features": 40,
+        "slopes": 40
+      },
+      "fit_cpu_s": 0.177835,
+      "fit_wall_s": 0.177818,
+      "model_bytes": 1069,
+      "n": 2647,
+      "pearson": 0.4251446904402071,
+      "predict_cpu_s": 0.068128,
+      "predict_wall_s": 0.068117,
+      "rmse": 0.7622873209707409,
+      "spearman": 0.4235385876750928
+    },
+    {
+      "chromosomes": [
+        9,
+        10,
+        12,
+        15
+      ],
+      "complexity": {
+        "features": 40,
+        "slopes": 40
+      },
+      "fit_cpu_s": 0.156579,
+      "fit_wall_s": 0.157231,
+      "model_bytes": 1069,
+      "n": 2855,
+      "pearson": 0.3962679360079942,
+      "predict_cpu_s": 0.080293,
+      "predict_wall_s": 0.080278,
+      "rmse": 0.7947862288822038,
+      "spearman": 0.4077351595046893
+    },
+    {
+      "chromosomes": [
+        1,
+        7,
+        14
+      ],
+      "complexity": {
+        "features": 40,
+        "slopes": 40
+      },
+      "fit_cpu_s": 0.244804,
+      "fit_wall_s": 0.244789,
+      "model_bytes": 1069,
+      "n": 1849,
+      "pearson": 0.46364889542784204,
+      "predict_cpu_s": 0.070372,
+      "predict_wall_s": 0.070349,
+      "rmse": 0.7655578351175433,
+      "spearman": 0.4716165091024751
+    }
+  ],
+  "finished": "2026-12-29T03:30:40+00:00",
+  "hypothesis": "Iteratively reweighted bounded residual influence",
+  "id": "07a",
+  "program_sha256": "f9c0fd99430a83543a4097f1f90da6c6da0839dc3c5c3e52326c768b5a87f6d2",
+  "rss_kib": 206772,
+  "score": 0.4288343633000866,
+  "source_bytes": 9113
+}

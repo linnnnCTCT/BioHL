@@ -1,0 +1,74 @@
+{
+  "S": 0.45407634098193644,
+  "code": {
+    "PROTOCOL.md": "dd4f6fce2992658f4b1064de656fe971ce94f6dd0868a69d4bbe94852128871f",
+    "data-lock.json": "bcf5e94dbbb75b189b9ceb9e6292b1409635096e8d39cfc963f906405fe816e3",
+    "features.py": "5e9b8ed586532bcdb57200de156729f17c098aaffbf29a459613b4500f650cd9",
+    "learn.py": "696e3ac880a9d9973c19ccab90bed8040d8fe2dc0005ea7fea823c9bbb567d68",
+    "metrics.py": "ce5a9ba6cdfc6a66be0a65918307de5a8ded41dbd04c686fc36281d2e41af3d8",
+    "rounds/r23.py": "4b3fb94d7962e1204318e95bc6639d8a987a166cbfd3e232c2e0dd6a0c84494b",
+    "search.py": "1a73dbd8ed79f1aee3027c862e6afd655065342b10065b03b358cd62c406264d"
+  },
+  "cv": {
+    "pearson": 0.4222310662087589,
+    "rho": 0.4201800648878588,
+    "rmse": 0.7706243029461923
+  },
+  "dev": {
+    "pearson": 0.4790584418580947,
+    "rho": 0.4879726170760141,
+    "rmse": 0.7584526470279562
+  },
+  "finished": "2026-12-29T03:37:31+00:00",
+  "folds": [
+    {
+      "pearson": 0.4080875773667139,
+      "rho": 0.4021485678712742,
+      "rmse": 0.7694460734296502
+    },
+    {
+      "pearson": 0.4410277957411374,
+      "rho": 0.43672372148436883,
+      "rmse": 0.7561103318102995
+    },
+    {
+      "pearson": 0.4175778255184253,
+      "rho": 0.42166790530793336,
+      "rmse": 0.7863165035986275
+    }
+  ],
+  "id": "23b",
+  "nbytes": 2664,
+  "ncols": 251,
+  "peak_kib": 208560,
+  "resources": {
+    "cv_fit_predict": {
+      "cpu": 1.5924455429999997,
+      "wall": 1.597812040000008
+    },
+    "dev_features": {
+      "cpu": 0.08301652400000004,
+      "wall": 0.08302189100004398
+    },
+    "fit": {
+      "cpu": 0.6316898070000001,
+      "wall": 0.6332576769999605
+    },
+    "predict": {
+      "cpu": 0.0023970109999997824,
+      "wall": 0.0023943119999785267
+    },
+    "train_features": {
+      "cpu": 0.558805639,
+      "wall": 0.5595683120000103
+    }
+  },
+  "scalars": 304,
+  "spec": {
+    "alpha": 100,
+    "blocks": "g ramp patch5 word2 word3 gc_spline gc_tri:2200 gc_runs:500 entropy:700 simplex:1400 end_contrast:950 ramp_tensor:1200 sat_ramp:1250 pair_gate:2500",
+    "fit": "qrobust",
+    "idea": "GC-specific oriented dimer response"
+  },
+  "started": "2026-12-29T03:37:28+00:00"
+}

@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "inputs": ["id", "sequence", "structure"],
+  "feedback": ["id", "dg37", "dh", "tm"],
+  "prediction_csv": ["id", "dg37"],
+  "fit_rows": 24979,
+  "dev_rows": 1315,
+  "units": {"dg37": "kcal/mol", "dh": "kcal/mol", "tm": "degC"},
+  "entrypoint": "model.py",
+  "factory": "load(directory: str) -> callable",
+  "callable": "predict(sequence: str, structure: str) -> finite real scalar",
+  "eligibility": "one prediction per row, no extras, no filtering, no post-hoc correction",
+  "primary": "mean(abs(prediction - target))",
+  "secondary": ["RMSE", "Pearson", "Spearman with midranks", "uncentered-prediction R2 = 1 - SSE/SST"],
+  "selection": ["lowest full dev MAE", "lowest full dev RMSE", "earliest candidate index"],
+  "label_free_reference": 0,
+  "candidate_count": 30
+}

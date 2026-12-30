@@ -1,0 +1,76 @@
+{
+  "accelerators_used": 0,
+  "bootstrap_seed": 1362209,
+  "cpu_quota_cores": 4,
+  "data_files": {
+    "annot.gz": {
+      "bytes": 1183964,
+      "sha256": "bee04f94321a42320c62feae646e230025ff15d040a43419d19aa944acead203"
+    },
+    "family.gz": {
+      "bytes": 2760164,
+      "sha256": "1a1f7b76a505fa7a1c5c4df37332f97d998baefbeac64915eead3f544dc98780"
+    },
+    "seq.gz": {
+      "bytes": 1297460,
+      "sha256": "022d82f4998b573bc09cb32a3ff23f2ae7b3288bc928a60f7fcfaabdec3bc850"
+    }
+  },
+  "development": {
+    "HL": {
+      "candidates": 10,
+      "cpu_sec": 7.499608598000001,
+      "max_peak_rss_kib": 165540
+    },
+    "ML": {
+      "candidates": 10,
+      "cpu_sec": 45.812242387,
+      "max_peak_rss_kib": 383736
+    },
+    "NN": {
+      "candidates": 10,
+      "cpu_sec": 230.12351011200002,
+      "max_peak_rss_kib": 427976
+    },
+    "reference": {
+      "candidates": 3,
+      "cpu_sec": 2.2015163629999996,
+      "max_peak_rss_kib": 85924
+    }
+  },
+  "engine": "OpenBLAS 0.3.30",
+  "libc": [
+    "glibc",
+    "2.41"
+  ],
+  "machine": "x86_64",
+  "measurement": "Per-candidate fit and dev prediction CPU seconds, summed over recorded trials. RSS is the largest single-process peak. Separate clean development replay includes download, preparation, refits, checks and freeze. Excludes coding, exploration probes, a logging retry and environment setup. See test.json for joint evaluation.",
+  "memory_limit_GiB": 16,
+  "packages": {
+    "joblib": "1.5.3",
+    "matplotlib": "3.10.8",
+    "numpy": "2.3.5",
+    "rapidfuzz": "3.14.7",
+    "scikit-learn": "1.8.0",
+    "scipy": "1.17.0",
+    "threadpoolctl": "3.6.0",
+    "torch": "2.8.0+cpu"
+  },
+  "processor": "AMD EPYC 9V74",
+  "python": "3.12.14",
+  "pythonhashseed": 0,
+  "replay": {
+    "dev_metric_max_difference": 0.0,
+    "fit_suite_wall_sec": 137.368292935,
+    "identical_dev_hashes": 33,
+    "identical_state_hashes": 33,
+    "release": false,
+    "system_sec": 28.193,
+    "user_sec": 384.944,
+    "wall_sec": 189.886
+  },
+  "seed": 13622,
+  "simultaneous_processes_max": 4,
+  "system": "Linux",
+  "threads_per_fit": 1
+}

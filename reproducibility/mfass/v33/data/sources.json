@@ -1,0 +1,17 @@
+{
+  "AlphaGenome": {
+    "bytes": 1169266,
+    "sha256": "d1055307e5e963483e227f9c311ea332baae43d52390b6679856200ba823143f",
+    "url": "https://storage.googleapis.com/alphagenome/evals/mfass_splicing_predictions.feather"
+  },
+  "AuthorAnnotations": {
+    "bytes": 38514140,
+    "sha256": "71a857fe647c4e68acbb41ca61e959c47e1176de89b1442bd6ca1772aa60d5a1",
+    "url": "https://raw.githubusercontent.com/KosuriLab/MFASS/9a8e4f27106be52aeb11acad27f95f5cded663a8/processed_data/snv/snv_func_annot.txt"
+  },
+  "MFASS": {
+    "bytes": 41445250,
+    "sha256": "a637ca0e307e66ff48811ec7efa22b9ce453bc7883b04f0cacb867f7283132d8",
+    "url": "https://raw.githubusercontent.com/KosuriLab/MFASS/9a8e4f27106be52aeb11acad27f95f5cded663a8/processed_data/snv/snv_data_clean.txt"
+  }
+}

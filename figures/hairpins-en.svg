@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="386" viewBox="0 0 1080 386" role="img" aria-labelledby="title desc">
+<title id="title">Array Melt · 1,438 test hairpins</title>
+<desc id="desc">ΔG₃₇ MAE (kcal/mol) · lower is better. Ridge regression 0.1691, GNN 0.1831, Stem context model 0.2171, Stem asymmetry model 0.2537, Rich refit 0.3267, Rich 0.35.</desc>
+<rect width="1080" height="386" rx="14" fill="#F6F9FC"/>
+<g font-family="Arial, Helvetica, PingFang SC, Microsoft YaHei, sans-serif" font-variant-numeric="tabular-nums">
+<text x="30" y="43" fill="#142E41" font-size="26" font-weight="700" text-anchor="start">Array Melt · 1,438 test hairpins</text>
+<text x="1048" y="42" fill="#435E72" font-size="20" font-weight="400" text-anchor="end">ΔG₃₇ MAE (kcal/mol) · lower is better</text>
+<path d="M286 68 V339" stroke="#CFDBE5" stroke-width="1"/>
+<text x="286" y="367" fill="#435E72" font-size="17" font-weight="400" text-anchor="middle">0.0</text>
+<path d="M381 68 V339" stroke="#CFDBE5" stroke-width="1"/>
+<text x="381" y="367" fill="#435E72" font-size="17" font-weight="400" text-anchor="middle">0.1</text>
+<path d="M476 68 V339" stroke="#CFDBE5" stroke-width="1"/>
+<text x="476" y="367" fill="#435E72" font-size="17" font-weight="400" text-anchor="middle">0.2</text>
+<path d="M571 68 V339" stroke="#CFDBE5" stroke-width="1"/>
+<text x="571" y="367" fill="#435E72" font-size="17" font-weight="400" text-anchor="middle">0.3</text>
+<path d="M666 68 V339" stroke="#CFDBE5" stroke-width="1"/>
+<text x="666" y="367" fill="#435E72" font-size="17" font-weight="400" text-anchor="middle">0.4</text>
+<text x="30" y="98" fill="#142E41" font-size="20" font-weight="600" text-anchor="start">Ridge regression</text>
+<rect x="286" y="81" width="160.639" height="20" rx="3" fill="#075CC4"/>
+<text x="755" y="98" fill="#142E41" font-size="22" font-weight="700" text-anchor="end">0.1691</text>
+<text x="794" y="98" fill="#435E72" font-size="20" font-weight="400" text-anchor="start">Open-ended HL</text>
+<text x="30" y="143" fill="#142E41" font-size="20" font-weight="600" text-anchor="start">GNN</text>
+<rect x="286" y="126" width="173.959" height="20" rx="3" fill="#788EA1"/>
+<text x="755" y="143" fill="#142E41" font-size="22" font-weight="700" text-anchor="end">0.1831</text>
+<text x="794" y="143" fill="#435E72" font-size="20" font-weight="400" text-anchor="start">Paper · Fig. 5 archive</text>
+<text x="30" y="188" fill="#142E41" font-size="20" font-weight="600" text-anchor="start">Stem context model</text>
+<rect x="286" y="171" width="206.219" height="20" rx="3" fill="#007D6C"/>
+<text x="755" y="188" fill="#142E41" font-size="22" font-weight="700" text-anchor="end">0.2171</text>
+<text x="794" y="188" fill="#435E72" font-size="20" font-weight="400" text-anchor="start">Mechanism-driven HL</text>
+<text x="30" y="233" fill="#142E41" font-size="20" font-weight="600" text-anchor="start">Stem asymmetry model</text>
+<rect x="286" y="216" width="240.991" height="20" rx="3" fill="#007D6C"/>
+<text x="755" y="233" fill="#142E41" font-size="22" font-weight="700" text-anchor="end">0.2537</text>
+<text x="794" y="233" fill="#435E72" font-size="20" font-weight="400" text-anchor="start">Mechanism-driven HL</text>
+<text x="30" y="278" fill="#142E41" font-size="20" font-weight="600" text-anchor="start">Rich refit</text>
+<rect x="286" y="261" width="310.411" height="20" rx="3" fill="#435E72"/>
+<text x="755" y="278" fill="#142E41" font-size="22" font-weight="700" text-anchor="end">0.3267</text>
+<text x="794" y="278" fill="#435E72" font-size="20" font-weight="400" text-anchor="start">Local energy baseline</text>
+<text x="30" y="323" fill="#142E41" font-size="20" font-weight="600" text-anchor="start">Rich</text>
+<rect x="286" y="306" width="332.500" height="20" rx="3" fill="#788EA1"/>
+<text x="755" y="323" fill="#142E41" font-size="22" font-weight="700" text-anchor="end">0.35</text>
+<text x="794" y="323" fill="#435E72" font-size="20" font-weight="400" text-anchor="start">Paper · Table 1</text>
+</g></svg>

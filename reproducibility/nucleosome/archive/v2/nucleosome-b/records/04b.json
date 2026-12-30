@@ -1,0 +1,95 @@
+{
+  "began": "2026-12-29T03:29:40+00:00",
+  "cv": 0.401070874762147,
+  "dev": 0.45850253869499497,
+  "elapsed_s": 282.36,
+  "evaluations": [
+    {
+      "chromosomes": [
+        3,
+        5
+      ],
+      "complexity": {
+        "features": 33,
+        "slopes": 33
+      },
+      "fit_cpu_s": 0.142549,
+      "fit_wall_s": 0.142535,
+      "model_bytes": 911,
+      "n": 2845,
+      "pearson": 0.39503989650638777,
+      "predict_cpu_s": 0.059937,
+      "predict_wall_s": 0.059881,
+      "rmse": 0.7728796663711465,
+      "spearman": 0.3843128838997374
+    },
+    {
+      "chromosomes": [
+        2,
+        4,
+        11
+      ],
+      "complexity": {
+        "features": 33,
+        "slopes": 33
+      },
+      "fit_cpu_s": 0.131636,
+      "fit_wall_s": 0.131624,
+      "model_bytes": 911,
+      "n": 2647,
+      "pearson": 0.4190531664334198,
+      "predict_cpu_s": 0.046284,
+      "predict_wall_s": 0.046266,
+      "rmse": 0.7648015379750522,
+      "spearman": 0.41469453243801024
+    },
+    {
+      "chromosomes": [
+        9,
+        10,
+        12,
+        15
+      ],
+      "complexity": {
+        "features": 33,
+        "slopes": 33
+      },
+      "fit_cpu_s": 0.104872,
+      "fit_wall_s": 0.104929,
+      "model_bytes": 911,
+      "n": 2855,
+      "pearson": 0.39656739907679917,
+      "predict_cpu_s": 0.053757,
+      "predict_wall_s": 0.053738,
+      "rmse": 0.79450815714089,
+      "spearman": 0.40420520794869325
+    },
+    {
+      "chromosomes": [
+        1,
+        7,
+        14
+      ],
+      "complexity": {
+        "features": 33,
+        "slopes": 33
+      },
+      "fit_cpu_s": 0.191545,
+      "fit_wall_s": 0.192842,
+      "model_bytes": 911,
+      "n": 1849,
+      "pearson": 0.45443830490703796,
+      "predict_cpu_s": 0.042497,
+      "predict_wall_s": 0.04248,
+      "rmse": 0.7695474230017832,
+      "spearman": 0.45850253869499497
+    }
+  ],
+  "finished": "2026-12-29T03:29:42+00:00",
+  "hypothesis": "Interrupted homopolymer excess over a density threshold",
+  "id": "04b",
+  "program_sha256": "eed9f0cf9653e89971388e55391a8bf2e51030de78c9d0b94a3d7d6e2d2e1a7d",
+  "rss_kib": 158072,
+  "score": 0.420214762739763,
+  "source_bytes": 4426
+}

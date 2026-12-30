@@ -1,0 +1,74 @@
+{
+  "S": 0.4526697386741487,
+  "code": {
+    "PROTOCOL.md": "dd4f6fce2992658f4b1064de656fe971ce94f6dd0868a69d4bbe94852128871f",
+    "data-lock.json": "bcf5e94dbbb75b189b9ceb9e6292b1409635096e8d39cfc963f906405fe816e3",
+    "features.py": "b870a1d5b8411326f942f666f21bcee0f3b8fb46210482716c54e44ce436fc7c",
+    "learn.py": "fb03fdbace52db5fd69486c604d80dc8ace5525fd69ed6140bc61d347f47181d",
+    "metrics.py": "ce5a9ba6cdfc6a66be0a65918307de5a8ded41dbd04c686fc36281d2e41af3d8",
+    "rounds/r17.py": "7e03959bac4a35faddbea1bae77f364879fb182758e85c094a5610ddafb37b98",
+    "search.py": "1a73dbd8ed79f1aee3027c862e6afd655065342b10065b03b358cd62c406264d"
+  },
+  "cv": {
+    "pearson": 0.42425952386545546,
+    "rho": 0.41831607681217453,
+    "rmse": 0.7690641907834065
+  },
+  "dev": {
+    "pearson": 0.4821620970593308,
+    "rho": 0.4870234005361229,
+    "rmse": 0.7570149225530473
+  },
+  "finished": "2026-12-29T03:35:11+00:00",
+  "folds": [
+    {
+      "pearson": 0.4127219147324991,
+      "rho": 0.40276122950737625,
+      "rmse": 0.7659161274285675
+    },
+    {
+      "pearson": 0.44318162289977886,
+      "rho": 0.43538385285498626,
+      "rmse": 0.7552273351878327
+    },
+    {
+      "pearson": 0.4168750339640886,
+      "rho": 0.4168031480741611,
+      "rmse": 0.7860491097338194
+    }
+  ],
+  "id": "17b",
+  "nbytes": 29381,
+  "ncols": 163,
+  "peak_kib": 236080,
+  "resources": {
+    "cv_fit_predict": {
+      "cpu": 2.6750439020000005,
+      "wall": 2.6838964160000387
+    },
+    "dev_features": {
+      "cpu": 0.05457520700000007,
+      "wall": 0.05456991700009439
+    },
+    "fit": {
+      "cpu": 1.509859215,
+      "wall": 1.5105026610000323
+    },
+    "predict": {
+      "cpu": 0.02195643700000005,
+      "wall": 0.02195266800003992
+    },
+    "train_features": {
+      "cpu": 0.56905378,
+      "wall": 0.5699444980000408
+    }
+  },
+  "scalars": 3586,
+  "spec": {
+    "alpha": 200,
+    "blocks": "g word2 word3 patch5 gc_spline gc_tri:2200 gc_runs:500 entropy:700 simplex:1400 end_contrast:950",
+    "fit": "vary",
+    "idea": "Local-linear correction of all slopes"
+  },
+  "started": "2026-12-29T03:35:07+00:00"
+}

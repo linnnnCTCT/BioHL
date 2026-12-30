@@ -1,0 +1,74 @@
+{
+  "S": 0.4506468187820737,
+  "code": {
+    "PROTOCOL.md": "dd4f6fce2992658f4b1064de656fe971ce94f6dd0868a69d4bbe94852128871f",
+    "data-lock.json": "bcf5e94dbbb75b189b9ceb9e6292b1409635096e8d39cfc963f906405fe816e3",
+    "features.py": "fedffa068182bc53b1808d031db1507fa87149436249cb95e179c35eb098b64c",
+    "learn.py": "fb03fdbace52db5fd69486c604d80dc8ace5525fd69ed6140bc61d347f47181d",
+    "metrics.py": "ce5a9ba6cdfc6a66be0a65918307de5a8ded41dbd04c686fc36281d2e41af3d8",
+    "rounds/r16.py": "b5a95eeef0d50bfa72c183cd95dc86e98818fa0056e38a8cf1956be27887852b",
+    "search.py": "1a73dbd8ed79f1aee3027c862e6afd655065342b10065b03b358cd62c406264d"
+  },
+  "cv": {
+    "pearson": 0.4211142746964947,
+    "rho": 0.41589377320568827,
+    "rmse": 0.7703686228821152
+  },
+  "dev": {
+    "pearson": 0.4815044844689493,
+    "rho": 0.4853998643584591,
+    "rmse": 0.7572276646963648
+  },
+  "finished": "2026-12-29T03:34:50+00:00",
+  "folds": [
+    {
+      "pearson": 0.40994009800842457,
+      "rho": 0.3996879448930959,
+      "rmse": 0.7671620011147741
+    },
+    {
+      "pearson": 0.4393448240831847,
+      "rho": 0.43191355898351425,
+      "rmse": 0.7565772575681178
+    },
+    {
+      "pearson": 0.414057901997875,
+      "rho": 0.4160798157404547,
+      "rmse": 0.7873666099634534
+    }
+  ],
+  "id": "16c",
+  "nbytes": 1606,
+  "ncols": 178,
+  "peak_kib": 207836,
+  "resources": {
+    "cv_fit_predict": {
+      "cpu": 0.05649584699999988,
+      "wall": 0.058034358999975666
+    },
+    "dev_features": {
+      "cpu": 0.06744559199999989,
+      "wall": 0.06744059499999366
+    },
+    "fit": {
+      "cpu": 0.02442905299999998,
+      "wall": 0.024424906000035662
+    },
+    "predict": {
+      "cpu": 0.00013205200000010464,
+      "wall": 0.0001312829999733367
+    },
+    "train_features": {
+      "cpu": 0.466744343,
+      "wall": 0.4674382320000632
+    }
+  },
+  "scalars": 179,
+  "spec": {
+    "alpha": 100,
+    "blocks": "word2 word3 patch5 gc_spline gc_tri:2200 gc_runs:500 entropy:700 simplex:1400 end_contrast:950 end_gc:1650",
+    "fit": "ridge",
+    "idea": "GC-dependent terminal contrast"
+  },
+  "started": "2026-12-29T03:34:49+00:00"
+}

@@ -1,0 +1,95 @@
+{
+  "began": "2026-12-29T03:31:36+00:00",
+  "cv": 0.4104595987807496,
+  "dev": 0.47363303162301934,
+  "elapsed_s": 398.9,
+  "evaluations": [
+    {
+      "chromosomes": [
+        3,
+        5
+      ],
+      "complexity": {
+        "features": 76,
+        "slopes": 76
+      },
+      "fit_cpu_s": 0.236554,
+      "fit_wall_s": 0.236541,
+      "model_bytes": 1668,
+      "n": 2845,
+      "pearson": 0.40915316938786017,
+      "predict_cpu_s": 0.079894,
+      "predict_wall_s": 0.079855,
+      "rmse": 0.7676133209796362,
+      "spearman": 0.3974772742089495
+    },
+    {
+      "chromosomes": [
+        2,
+        4,
+        11
+      ],
+      "complexity": {
+        "features": 76,
+        "slopes": 76
+      },
+      "fit_cpu_s": 0.192272,
+      "fit_wall_s": 0.192259,
+      "model_bytes": 1668,
+      "n": 2647,
+      "pearson": 0.4307297909001285,
+      "predict_cpu_s": 0.07543,
+      "predict_wall_s": 0.075413,
+      "rmse": 0.7600603129736836,
+      "spearman": 0.42455482931863936
+    },
+    {
+      "chromosomes": [
+        9,
+        10,
+        12,
+        15
+      ],
+      "complexity": {
+        "features": 76,
+        "slopes": 76
+      },
+      "fit_cpu_s": 0.193841,
+      "fit_wall_s": 0.193827,
+      "model_bytes": 1668,
+      "n": 2855,
+      "pearson": 0.40592955383796614,
+      "predict_cpu_s": 0.085947,
+      "predict_wall_s": 0.08593,
+      "rmse": 0.7909633010318561,
+      "spearman": 0.40934669281466013
+    },
+    {
+      "chromosomes": [
+        1,
+        7,
+        14
+      ],
+      "complexity": {
+        "features": 76,
+        "slopes": 76
+      },
+      "fit_cpu_s": 0.321861,
+      "fit_wall_s": 0.321853,
+      "model_bytes": 1668,
+      "n": 1849,
+      "pearson": 0.4695183487363055,
+      "predict_cpu_s": 0.057364,
+      "predict_wall_s": 0.057238,
+      "rmse": 0.7626527431978597,
+      "spearman": 0.47363303162301934
+    }
+  ],
+  "finished": "2026-12-29T03:31:38+00:00",
+  "hypothesis": "Sign persistence and cancellation across multiple partitions",
+  "id": "10b",
+  "program_sha256": "6184ead7a9ae59a64a6d30576969933a13e15d5d6102e3390f074630b306ac53",
+  "rss_kib": 209256,
+  "score": 0.4315174097281729,
+  "source_bytes": 13623
+}

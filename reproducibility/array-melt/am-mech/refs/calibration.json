@@ -1,0 +1,42 @@
+{
+  "count": 24979,
+  "estimated_on": "fit",
+  "local_models": {
+    "Compact88": {
+      "relative_normal_residual": 6.721183661962876e-13,
+      "solver_steps": 83,
+      "term_classes": {
+        "bulge_size": 2,
+        "closing_mismatch": 64,
+        "inner_mismatch": 48,
+        "long_loop": 1,
+        "loop_middle": 20,
+        "mismatch_flanks": 16,
+        "stack": 16,
+        "terminal": 4
+      },
+      "term_count": 171
+    },
+    "Rich88": {
+      "relative_normal_residual": 8.420227186787194e-13,
+      "solver_steps": 106,
+      "term_classes": {
+        "bulge_context": 640,
+        "closing_mismatch": 64,
+        "double_flanks": 16,
+        "double_internal": 143,
+        "long_loop": 1,
+        "loop": 320,
+        "single_internal": 191,
+        "stack": 16,
+        "terminal": 4
+      },
+      "term_count": 1395
+    }
+  },
+  "offset_kcal_mol": {
+    "K88": 0.33168421003273263,
+    "V75": -0.23270335923661611,
+    "V88": -0.13598068087265602
+  }
+}

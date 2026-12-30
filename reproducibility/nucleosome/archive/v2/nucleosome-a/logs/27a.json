@@ -1,0 +1,74 @@
+{
+  "S": 0.45521995892839434,
+  "code": {
+    "PROTOCOL.md": "dd4f6fce2992658f4b1064de656fe971ce94f6dd0868a69d4bbe94852128871f",
+    "data-lock.json": "bcf5e94dbbb75b189b9ceb9e6292b1409635096e8d39cfc963f906405fe816e3",
+    "features.py": "150d1537dd3f30490bddcb7ccdd4e751734d73f0a98d22fbeb221b65c931fd53",
+    "learn.py": "a3d5ffd4de33a2917c71c7c1e412f56ecb4ce162b0f6c6db4aa09583baf483b3",
+    "metrics.py": "ce5a9ba6cdfc6a66be0a65918307de5a8ded41dbd04c686fc36281d2e41af3d8",
+    "rounds/r27.py": "a7fb36ab86789aed68089d49296bf1c530e8253698082e7b098a46fa9739d360",
+    "search.py": "1a73dbd8ed79f1aee3027c862e6afd655065342b10065b03b358cd62c406264d"
+  },
+  "cv": {
+    "pearson": 0.4237772591287923,
+    "rho": 0.4207661311323851,
+    "rmse": 0.7699429757226204
+  },
+  "dev": {
+    "pearson": 0.4787582527311472,
+    "rho": 0.4896737867244036,
+    "rmse": 0.7585894432037212
+  },
+  "finished": "2026-12-29T03:39:13+00:00",
+  "folds": [
+    {
+      "pearson": 0.41040942866483376,
+      "rho": 0.40302350668893794,
+      "rmse": 0.7684986237784807
+    },
+    {
+      "pearson": 0.44209158201866483,
+      "rho": 0.43708416765213326,
+      "rmse": 0.7556247226384155
+    },
+    {
+      "pearson": 0.4188307667028784,
+      "rho": 0.42219071905608396,
+      "rmse": 0.7857055807509651
+    }
+  ],
+  "id": "27a",
+  "nbytes": 2407,
+  "ncols": 219,
+  "peak_kib": 201484,
+  "resources": {
+    "cv_fit_predict": {
+      "cpu": 0.9659870179999999,
+      "wall": 0.9674715370000513
+    },
+    "dev_features": {
+      "cpu": 0.1293800009999999,
+      "wall": 0.12938239000004614
+    },
+    "fit": {
+      "cpu": 0.55017491,
+      "wall": 0.5501801489999707
+    },
+    "predict": {
+      "cpu": 0.001502279999999967,
+      "wall": 0.0014998530000411847
+    },
+    "train_features": {
+      "cpu": 0.732214237,
+      "wall": 0.7322777709999855
+    }
+  },
+  "scalars": 272,
+  "spec": {
+    "alpha": 100,
+    "blocks": "g ramp patch5 word2 word3 gc_spline gc_tri:2200 gc_runs:500 entropy:700 simplex:1400 end_contrast:950 ramp_tensor:1200 sat_ramp:1250 repeat_geometry:1800",
+    "fit": "qrobust",
+    "idea": "Direct word recurrence by distance"
+  },
+  "started": "2026-12-29T03:39:11+00:00"
+}

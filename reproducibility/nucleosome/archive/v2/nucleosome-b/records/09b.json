@@ -1,0 +1,95 @@
+{
+  "began": "2026-12-29T03:31:16+00:00",
+  "cv": 0.40633073023415367,
+  "dev": 0.4724973732582861,
+  "elapsed_s": 378.62,
+  "evaluations": [
+    {
+      "chromosomes": [
+        3,
+        5
+      ],
+      "complexity": {
+        "features": 68,
+        "slopes": 68
+      },
+      "fit_cpu_s": 0.188144,
+      "fit_wall_s": 0.188527,
+      "model_bytes": 1537,
+      "n": 2845,
+      "pearson": 0.3973306086713618,
+      "predict_cpu_s": 0.079277,
+      "predict_wall_s": 0.079387,
+      "rmse": 0.7720942750189468,
+      "spearman": 0.38682933900145394
+    },
+    {
+      "chromosomes": [
+        2,
+        4,
+        11
+      ],
+      "complexity": {
+        "features": 68,
+        "slopes": 68
+      },
+      "fit_cpu_s": 0.170491,
+      "fit_wall_s": 0.170743,
+      "model_bytes": 1537,
+      "n": 2647,
+      "pearson": 0.4272725355831058,
+      "predict_cpu_s": 0.07376,
+      "predict_wall_s": 0.073856,
+      "rmse": 0.7614012991726016,
+      "spearman": 0.4220774078175757
+    },
+    {
+      "chromosomes": [
+        9,
+        10,
+        12,
+        15
+      ],
+      "complexity": {
+        "features": 68,
+        "slopes": 68
+      },
+      "fit_cpu_s": 0.161835,
+      "fit_wall_s": 0.162114,
+      "model_bytes": 1537,
+      "n": 2855,
+      "pearson": 0.3986007686671834,
+      "predict_cpu_s": 0.07952,
+      "predict_wall_s": 0.079628,
+      "rmse": 0.7939163243296358,
+      "spearman": 0.41008544388343127
+    },
+    {
+      "chromosomes": [
+        1,
+        7,
+        14
+      ],
+      "complexity": {
+        "features": 68,
+        "slopes": 68
+      },
+      "fit_cpu_s": 0.267018,
+      "fit_wall_s": 0.26749,
+      "model_bytes": 1537,
+      "n": 1849,
+      "pearson": 0.464275552334519,
+      "predict_cpu_s": 0.049602,
+      "predict_wall_s": 0.049636,
+      "rmse": 0.7651055347341165,
+      "spearman": 0.4724973732582861
+    }
+  ],
+  "finished": "2026-12-29T03:31:18+00:00",
+  "hypothesis": "Integrated power within nonoverlapping frequency bands",
+  "id": "09b",
+  "program_sha256": "9973aba2efe08983dbeabf67d4e65f5cd5dde456ef5d825a7b218cc12d196caa",
+  "rss_kib": 268240,
+  "score": 0.4283862779088645,
+  "source_bytes": 12018
+}

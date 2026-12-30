@@ -1,0 +1,103 @@
+{
+  "began": "2026-12-29T03:35:33+00:00",
+  "cv": 0.42001510749328763,
+  "dev": 0.4857114470857828,
+  "elapsed_s": 638.09,
+  "evaluations": [
+    {
+      "chromosomes": [
+        3,
+        5
+      ],
+      "complexity": {
+        "features": 79,
+        "kernel_axes": 40,
+        "landmarks": 300,
+        "slopes": 379
+      },
+      "fit_cpu_s": 0.503184,
+      "fit_wall_s": 0.503212,
+      "model_bytes": 2584633,
+      "n": 2845,
+      "pearson": 0.4156773184343607,
+      "predict_cpu_s": 0.193725,
+      "predict_wall_s": 0.193691,
+      "rmse": 0.7653613592860246,
+      "spearman": 0.406095900959659
+    },
+    {
+      "chromosomes": [
+        2,
+        4,
+        11
+      ],
+      "complexity": {
+        "features": 79,
+        "kernel_axes": 40,
+        "landmarks": 300,
+        "slopes": 379
+      },
+      "fit_cpu_s": 0.551852,
+      "fit_wall_s": 0.552999,
+      "model_bytes": 2647993,
+      "n": 2647,
+      "pearson": 0.4399043497444295,
+      "predict_cpu_s": 0.191837,
+      "predict_wall_s": 0.191825,
+      "rmse": 0.7562458503627167,
+      "spearman": 0.43098670549719575
+    },
+    {
+      "chromosomes": [
+        9,
+        10,
+        12,
+        15
+      ],
+      "complexity": {
+        "features": 79,
+        "kernel_axes": 40,
+        "landmarks": 300,
+        "slopes": 379
+      },
+      "fit_cpu_s": 0.518902,
+      "fit_wall_s": 0.518967,
+      "model_bytes": 2581433,
+      "n": 2855,
+      "pearson": 0.4157776346759388,
+      "predict_cpu_s": 0.186213,
+      "predict_wall_s": 0.186197,
+      "rmse": 0.7878271289149927,
+      "spearman": 0.4229627160230082
+    },
+    {
+      "chromosomes": [
+        1,
+        7,
+        14
+      ],
+      "complexity": {
+        "features": 79,
+        "kernel_axes": 40,
+        "landmarks": 300,
+        "slopes": 379
+      },
+      "fit_cpu_s": 0.749502,
+      "fit_wall_s": 0.749569,
+      "model_bytes": 3495033,
+      "n": 1849,
+      "pearson": 0.4787601042988136,
+      "predict_cpu_s": 0.126892,
+      "predict_wall_s": 0.126884,
+      "rmse": 0.7581983916774221,
+      "spearman": 0.4857114470857828
+    }
+  ],
+  "finished": "2026-12-29T03:35:38+00:00",
+  "hypothesis": "Smoothly bounded label contrast with linear calibration",
+  "id": "22b",
+  "program_sha256": "d363ca8b9974a1fe6904e359c16b8b9d36fed41151b1162245416798b1242bf3",
+  "rss_kib": 275248,
+  "score": 0.4419138873574527,
+  "source_bytes": 30760
+}

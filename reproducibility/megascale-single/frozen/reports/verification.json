@@ -1,0 +1,13 @@
+{
+  "dev_models": 7,
+  "dev_rows": 27328,
+  "common_summaries_checked": 72,
+  "max_abs_err": 2.220446049250313e-16,
+  "c_bins": 25,
+  "c_contrasts": 7,
+  "ids_reordered": true,
+  "wrong_split_rejected": true,
+  "frozen_digests_verified": true,
+  "phase": "pre-HL",
+  "test_scored": false
+}

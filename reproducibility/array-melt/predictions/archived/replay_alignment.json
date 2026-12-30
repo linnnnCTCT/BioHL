@@ -1,0 +1,93 @@
+{
+  "source": "custodian package SHA256 18285272115288dcf0dfc69e5671b1c9dd87006c591d1861c3d0bd47f052831b",
+  "compare": {
+    "dev": {
+      "A_prior": {
+        "archived_model_column": "V7_A00",
+        "n": 1315,
+        "identical_decimal_strings": 1315,
+        "max_absolute_difference": 0.0
+      },
+      "A_final": {
+        "archived_model_column": "V7_A30",
+        "n": 1315,
+        "identical_decimal_strings": 1315,
+        "max_absolute_difference": 0.0
+      },
+      "B_prior": {
+        "archived_model_column": "V7_B00",
+        "n": 1315,
+        "identical_decimal_strings": 1315,
+        "max_absolute_difference": 0.0
+      },
+      "B_final": {
+        "archived_model_column": "V7_B29",
+        "n": 1315,
+        "identical_decimal_strings": 1315,
+        "max_absolute_difference": 0.0
+      },
+      "AM41": {
+        "archived_model_column": "AM_41",
+        "n": 1315,
+        "identical_decimal_strings": 1315,
+        "max_absolute_difference": 0.0
+      },
+      "AM46": {
+        "archived_model_column": "AM_46",
+        "n": 1315,
+        "identical_decimal_strings": 1315,
+        "max_absolute_difference": 0.0
+      },
+      "Rich88": {
+        "archived_model_column": "AM_Rich88",
+        "n": 1315,
+        "identical_decimal_strings": 1315,
+        "max_absolute_difference": 0.0
+      }
+    },
+    "test": {
+      "A_prior": {
+        "archived_model_column": "V7_A00",
+        "n": 1438,
+        "identical_decimal_strings": 1438,
+        "max_absolute_difference": 0.0
+      },
+      "A_final": {
+        "archived_model_column": "V7_A30",
+        "n": 1438,
+        "identical_decimal_strings": 1438,
+        "max_absolute_difference": 0.0
+      },
+      "B_prior": {
+        "archived_model_column": "V7_B00",
+        "n": 1438,
+        "identical_decimal_strings": 1438,
+        "max_absolute_difference": 0.0
+      },
+      "B_final": {
+        "archived_model_column": "V7_B29",
+        "n": 1438,
+        "identical_decimal_strings": 1438,
+        "max_absolute_difference": 0.0
+      },
+      "AM41": {
+        "archived_model_column": "AM_41",
+        "n": 1438,
+        "identical_decimal_strings": 1438,
+        "max_absolute_difference": 0.0
+      },
+      "AM46": {
+        "archived_model_column": "AM_46",
+        "n": 1438,
+        "identical_decimal_strings": 1438,
+        "max_absolute_difference": 0.0
+      },
+      "Rich88": {
+        "archived_model_column": "AM_Rich88",
+        "n": 1438,
+        "identical_decimal_strings": 1438,
+        "max_absolute_difference": 0.0
+      }
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "array": {
+    "direction": "log2(reconstituted/input)",
+    "excluded_groups": 0,
+    "excluded_uids": 0,
+    "finite_uids": 2412,
+    "ids_equal_uid": 0,
+    "spots": 44290,
+    "uids": 2412
+  },
+  "sequencing": {
+    "collapsed_discordant": 0,
+    "collapsed_groups": 5,
+    "measured": 2412,
+    "soft_abs_max": 0.0
+  },
+  "stage1": {
+    "max_abs_disagreement": 2.55351295663786e-15,
+    "models": 9,
+    "resamples": 2000
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "dev_models": 33,
+  "dev_max_abs_error": 2.220446049250313e-16,
+  "test_max_abs_error": 2.4424906541753444e-15,
+  "test_models": 9,
+  "test_chromosomes": 4
+}

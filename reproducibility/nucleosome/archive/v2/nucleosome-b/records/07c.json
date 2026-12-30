@@ -1,0 +1,95 @@
+{
+  "began": "2026-12-29T03:30:38+00:00",
+  "cv": 0.40667420396103765,
+  "dev": 0.4719187110792036,
+  "elapsed_s": 340.9,
+  "evaluations": [
+    {
+      "chromosomes": [
+        3,
+        5
+      ],
+      "complexity": {
+        "features": 40,
+        "slopes": 40
+      },
+      "fit_cpu_s": 0.192597,
+      "fit_wall_s": 0.19261,
+      "model_bytes": 1069,
+      "n": 2845,
+      "pearson": 0.3999814969157249,
+      "predict_cpu_s": 0.088632,
+      "predict_wall_s": 0.088598,
+      "rmse": 0.7709738408378821,
+      "spearman": 0.38891372160419174
+    },
+    {
+      "chromosomes": [
+        2,
+        4,
+        11
+      ],
+      "complexity": {
+        "features": 40,
+        "slopes": 40
+      },
+      "fit_cpu_s": 0.18007,
+      "fit_wall_s": 0.180052,
+      "model_bytes": 1069,
+      "n": 2647,
+      "pearson": 0.42448566283087347,
+      "predict_cpu_s": 0.077146,
+      "predict_wall_s": 0.077124,
+      "rmse": 0.7625287318667271,
+      "spearman": 0.4221177565733939
+    },
+    {
+      "chromosomes": [
+        9,
+        10,
+        12,
+        15
+      ],
+      "complexity": {
+        "features": 40,
+        "slopes": 40
+      },
+      "fit_cpu_s": 0.149581,
+      "fit_wall_s": 0.15008,
+      "model_bytes": 1069,
+      "n": 2855,
+      "pearson": 0.3963124117709241,
+      "predict_cpu_s": 0.075537,
+      "predict_wall_s": 0.075541,
+      "rmse": 0.7948831064297214,
+      "spearman": 0.4089911337055274
+    },
+    {
+      "chromosomes": [
+        1,
+        7,
+        14
+      ],
+      "complexity": {
+        "features": 40,
+        "slopes": 40
+      },
+      "fit_cpu_s": 0.235407,
+      "fit_wall_s": 0.235373,
+      "model_bytes": 1069,
+      "n": 1849,
+      "pearson": 0.4621912047893651,
+      "predict_cpu_s": 0.040963,
+      "predict_wall_s": 0.040951,
+      "rmse": 0.7660821609870656,
+      "spearman": 0.4719187110792036
+    }
+  ],
+  "finished": "2026-12-29T03:30:40+00:00",
+  "hypothesis": "Normal scores of within-fit label ranks",
+  "id": "07c",
+  "program_sha256": "f9c0fd99430a83543a4097f1f90da6c6da0839dc3c5c3e52326c768b5a87f6d2",
+  "rss_kib": 207992,
+  "score": 0.42842237300042624,
+  "source_bytes": 9113
+}

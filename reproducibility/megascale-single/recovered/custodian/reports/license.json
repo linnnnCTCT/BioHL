@@ -1,0 +1,20 @@
+{
+  "doi": "10.5281/zenodo.7992926",
+  "version": "v2_230420",
+  "rightsList": [
+    {
+      "rights": "Creative Commons Attribution 4.0 International",
+      "rightsUri": "https://creativecommons.org/licenses/by/4.0/legalcode",
+      "schemeUri": "https://spdx.org/licenses/",
+      "rightsIdentifier": "cc-by-4.0",
+      "rightsIdentifierScheme": "SPDX"
+    },
+    {
+      "rights": "Open Access",
+      "rightsUri": "info:eu-repo/semantics/openAccess"
+    }
+  ],
+  "url": "https://zenodo.org/record/7992926",
+  "registry": "https://api.datacite.org/dois/10.5281/zenodo.7992926",
+  "HF": "cc-by-4.0"
+}

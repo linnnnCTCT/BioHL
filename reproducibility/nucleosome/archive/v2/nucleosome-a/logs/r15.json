@@ -1,0 +1,12 @@
+{
+  "agent_seconds": 582.1624474525452,
+  "best": "15c",
+  "best_S": 0.4441955890265803,
+  "finished": "2026-12-29T03:34:37+00:00",
+  "leader": "14b",
+  "leader_S": 0.44592201303208423,
+  "plan": "Which complementary pair carries the end-to-end difference, and does a local log-ratio help?",
+  "round": 15,
+  "round_wall": 3.6111602500000117,
+  "stale": 2
+}

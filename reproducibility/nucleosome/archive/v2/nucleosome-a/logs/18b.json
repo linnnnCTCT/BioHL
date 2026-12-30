@@ -1,0 +1,74 @@
+{
+  "S": 0.45058655774799483,
+  "code": {
+    "PROTOCOL.md": "dd4f6fce2992658f4b1064de656fe971ce94f6dd0868a69d4bbe94852128871f",
+    "data-lock.json": "bcf5e94dbbb75b189b9ceb9e6292b1409635096e8d39cfc963f906405fe816e3",
+    "features.py": "9e3c332c31a224952bb800c78da02f6172f1f064bc0055b5613ec4efa5deeef5",
+    "learn.py": "fb03fdbace52db5fd69486c604d80dc8ace5525fd69ed6140bc61d347f47181d",
+    "metrics.py": "ce5a9ba6cdfc6a66be0a65918307de5a8ded41dbd04c686fc36281d2e41af3d8",
+    "rounds/r18.py": "1d7f0e74572a3eb630008f658765c08c14ac3e7c13a5a7d6993ff13666550abb",
+    "search.py": "1a73dbd8ed79f1aee3027c862e6afd655065342b10065b03b358cd62c406264d"
+  },
+  "cv": {
+    "pearson": 0.42238209540725263,
+    "rho": 0.4170032998050252,
+    "rmse": 0.7699069504715838
+  },
+  "dev": {
+    "pearson": 0.47903027172266777,
+    "rho": 0.48416981569096446,
+    "rmse": 0.7582569044535294
+  },
+  "finished": "2026-12-29T03:35:28+00:00",
+  "folds": [
+    {
+      "pearson": 0.40936196386574,
+      "rho": 0.39960445349256385,
+      "rmse": 0.7674085491221602
+    },
+    {
+      "pearson": 0.44263694616435934,
+      "rho": 0.4339274151142499,
+      "rmse": 0.755240535605926
+    },
+    {
+      "pearson": 0.4151473761916586,
+      "rho": 0.4174780308082617,
+      "rmse": 0.7870717666866649
+    }
+  ],
+  "id": "18b",
+  "nbytes": 1958,
+  "ncols": 222,
+  "peak_kib": 207956,
+  "resources": {
+    "cv_fit_predict": {
+      "cpu": 0.11289347399999983,
+      "wall": 0.11294738200001575
+    },
+    "dev_features": {
+      "cpu": 0.08723100200000022,
+      "wall": 0.08725387399999818
+    },
+    "fit": {
+      "cpu": 0.036344183999999835,
+      "wall": 0.0363537330000554
+    },
+    "predict": {
+      "cpu": 0.00027496700000018137,
+      "wall": 0.0002739189999374503
+    },
+    "train_features": {
+      "cpu": 0.49102243999999984,
+      "wall": 0.49426030600000104
+    }
+  },
+  "scalars": 223,
+  "spec": {
+    "alpha": 100,
+    "blocks": "word2 word3 patch5 gc_spline gc_tri:2200 gc_runs:500 entropy:700 simplex:1400 end_contrast:950 mode_tensor:2200",
+    "fit": "ridge",
+    "idea": "Smooth tensor over signed positional harmonics"
+  },
+  "started": "2026-12-29T03:35:27+00:00"
+}

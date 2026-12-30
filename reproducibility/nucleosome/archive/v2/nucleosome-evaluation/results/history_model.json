@@ -1,0 +1,14 @@
+{
+  "commit": "2345c2f918059ffe5b8061b82d7a87cb7aaca209",
+  "demo_sha256": "b87a39dc54a07bf90060bfb778c1fffdcf3e1e7a15149be29483aa81a6dff614",
+  "external": {
+    "rows": 37,
+    "scores_per_row": 2,
+    "wall_s": 1.7595146740000018
+  },
+  "test": {
+    "rows": 2407,
+    "scores_per_row": 8,
+    "wall_s": 2.75260406000001
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "agent_seconds": 860.9910740852356,
+  "best": "27b",
+  "best_S": 0.456220469096413,
+  "finished": "2026-12-29T03:39:15+00:00",
+  "leader": "27b",
+  "leader_S": 0.456220469096413,
+  "plan": "Post-plateau challenge 2. Does the geometry of within-sequence matches or inverted matches help?",
+  "round": 27,
+  "round_wall": 5.684146665000071,
+  "stale": 0
+}

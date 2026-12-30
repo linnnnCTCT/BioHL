@@ -1,0 +1,37 @@
+{
+  "B_ref": {
+    "dev": {
+      "pearson": 0.404851288447613,
+      "rmse": 0.7901226406781102,
+      "spearman": 0.4079231270579372
+    },
+    "dev_inference": {
+      "cpu_s": 0.016254463999999746,
+      "process_peak_kib": 407836,
+      "wall_s": 0.016248746000030678
+    },
+    "fit": {
+      "cpu_s": 0.1972534509999999,
+      "process_peak_kib": 407836,
+      "wall_s": 0.19725565800001732
+    },
+    "test_inference": {
+      "cpu_s": 0.022358221000000178,
+      "process_peak_kib": 407836,
+      "wall_s": 0.02235274700001355
+    }
+  },
+  "development_only": {
+    "dev": {
+      "pearson": 0.4804564107022013,
+      "rmse": 0.7573783657431645,
+      "spearman": 0.4871957470309703
+    },
+    "fit": {
+      "cpu_s": 1.351216213,
+      "process_peak_kib": 407836,
+      "wall_s": 1.3526591640000447
+    },
+    "rejected_147": "Expected uppercase ACGT sequences of length 150"
+  }
+}

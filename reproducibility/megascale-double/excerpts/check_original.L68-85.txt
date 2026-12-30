@@ -1,0 +1,18 @@
+ cons=[]
+ for i in range(n):
+  # Direct conflict constraints in aggregated neighbor form.
+  k=int(g[i].sum())
+  if k:
+   v=g[i].copy();v[i]=k;cons.append(LinearConstraint(v,-np.inf,k))
+ def solve(extra,obj):
+  res=milp(obj,bounds=Bounds(0,1),integrality=np.ones(n),constraints=cons+extra,options={'mip_rel_gap':0})
+  assert res.success and res.mip_gap==0 and np.sum((res.x>.5).astype(int) @ g @ (res.x>.5).astype(int))==0
+  return int(round(-res.fun))
+ cap=solve([],-np.ones(n))
+ out['max_directly_disjoint']=cap
+ out['max_design_at_capacity']=solve([LinearConstraint(np.ones(n),cap,cap)],-design)
+ out['max_disjoint_with_3_design']=solve([LinearConstraint(design,3,np.inf)],-np.ones(n))
+ assert cap==23 and out['max_disjoint_with_3_design']==20 and out['union_components']==1
+ Path('report2/original_audit.json').write_text(json.dumps(out,indent=2,default=lambda u:u.item())+'\n')
+ print(out)
+if __name__=='__main__':verify()

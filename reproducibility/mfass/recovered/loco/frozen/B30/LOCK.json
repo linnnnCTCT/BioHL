@@ -1,0 +1,18 @@
+{
+  "protocol": "MFASS-LOCO-R1",
+  "track": "B",
+  "selected": 30,
+  "selected_utc": "2026-12-30T14:33:23.730599+00:00",
+  "seed": 261100241,
+  "pooled_dev_ap": 0.25947184591855077,
+  "entry_sha256": "cae532c99562785d9637b2b26912747e140e719f11d1dc6dcff89a89b15dc84e",
+  "dev_mean_float64_le_sha256": "999f565cb4c49b2f3e84f68c5170cd73c9bc3b87670c875a5e66ff304e8e9c3c",
+  "candidates": 30,
+  "n_dev": 6540,
+  "selection": "argmax unrounded pooled DEV average_precision_score, pos_label=1, earliest exact tie",
+  "zip_in_sha256": "99e2dedda1e6c69498be66d402002e4de4d9ca6cb0cc56ba005c38f3ac7f9f6a",
+  "input_sha256": {
+    "FIT": "a17998527b6de7372fde9c7d1bd28cc9fb3df3cc68e2afac896e2839573e44d5",
+    "DEV": "7e805918efae3a5e88fad00bcdcb9d5c0faf7ac6a2e9bca6709669e8b22a9a41"
+  }
+}

@@ -1,0 +1,95 @@
+{
+  "began": "2026-12-29T03:35:54+00:00",
+  "cv": 0.4203308826066956,
+  "dev": 0.485071632056493,
+  "elapsed_s": 658.91,
+  "evaluations": [
+    {
+      "chromosomes": [
+        3,
+        5
+      ],
+      "complexity": {
+        "features": 939,
+        "slopes": 939
+      },
+      "fit_cpu_s": 0.601233,
+      "fit_wall_s": 0.60125,
+      "model_bytes": 1776135,
+      "n": 2845,
+      "pearson": 0.4150511886367851,
+      "predict_cpu_s": 0.205269,
+      "predict_wall_s": 0.205238,
+      "rmse": 0.7659014745518825,
+      "spearman": 0.4066824497598042
+    },
+    {
+      "chromosomes": [
+        2,
+        4,
+        11
+      ],
+      "complexity": {
+        "features": 939,
+        "slopes": 939
+      },
+      "fit_cpu_s": 0.64184,
+      "fit_wall_s": 0.641889,
+      "model_bytes": 1839495,
+      "n": 2647,
+      "pearson": 0.43939642554383007,
+      "predict_cpu_s": 0.222584,
+      "predict_wall_s": 0.222564,
+      "rmse": 0.7564971893076046,
+      "spearman": 0.4307557422813868
+    },
+    {
+      "chromosomes": [
+        9,
+        10,
+        12,
+        15
+      ],
+      "complexity": {
+        "features": 939,
+        "slopes": 939
+      },
+      "fit_cpu_s": 0.578035,
+      "fit_wall_s": 0.578219,
+      "model_bytes": 1772935,
+      "n": 2855,
+      "pearson": 0.4168369518135986,
+      "predict_cpu_s": 0.298692,
+      "predict_wall_s": 0.298586,
+      "rmse": 0.7876567265131448,
+      "spearman": 0.4235544557788956
+    },
+    {
+      "chromosomes": [
+        1,
+        7,
+        14
+      ],
+      "complexity": {
+        "features": 939,
+        "slopes": 939
+      },
+      "fit_cpu_s": 0.924749,
+      "fit_wall_s": 0.930734,
+      "model_bytes": 2686535,
+      "n": 1849,
+      "pearson": 0.47796192436098417,
+      "predict_cpu_s": 0.106301,
+      "predict_wall_s": 0.106284,
+      "rmse": 0.7585562322052527,
+      "spearman": 0.485071632056493
+    }
+  ],
+  "finished": "2026-12-29T03:35:58+00:00",
+  "hypothesis": "Complete finite angular quadratic without landmarks",
+  "id": "23a",
+  "program_sha256": "88ef96aaabb5f7d5922074089fcd033173b94b9b9cc5d7733f33006a3f32fc60",
+  "rss_kib": 414220,
+  "score": 0.4419111324232947,
+  "source_bytes": 32171
+}

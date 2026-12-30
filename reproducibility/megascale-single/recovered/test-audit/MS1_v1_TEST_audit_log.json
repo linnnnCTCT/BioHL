@@ -1,0 +1,390 @@
+{
+  "author_model_refits": 0,
+  "boot_replicates": 10000,
+  "boot_seed": 31017,
+  "control_training_data": "FIT only",
+  "controls": {
+    "csv_sha256": {
+      "aux_hist_gbdt": "523892a33ff69f5233686c27b042fc6be5e2ff33ee756ddb50168a4d8f8cb553",
+      "cnn": "a72088bd270ba19fbe1fbf59abdbca57291c8a1e9048b94efb73c95f4d153b4d",
+      "fit_median": "cd86ae949c13da7ccbdb251014d6f0533666652973a5aece163ebcbb1c33f3f9",
+      "hist_gbdt": "18d8aa5656ac7004d391db67d62d85847bd146497af6e2feec66bd970f053190",
+      "mlp": "2a0a78e231a4c8f7c0373e3771734ef3765ab8a08e888b68d502926cd1c24ef1",
+      "pair_mean": "06e93d346620e98e67c34e6bcc8b719b85538ce5edf1f8905fc15d684eab8067",
+      "zero": "5d668f12038718ddb88bab20dafa8357dce5ca3f8fa98b39f1aa6ff4107d5ca9"
+    },
+    "data_access": [
+      "FIT.csv",
+      "FIT_backbone.csv",
+      "FIT_labels.csv",
+      "TEST.csv",
+      "TEST_backbone.csv"
+    ],
+    "dev_exact_replay": false,
+    "elapsed_seconds": 112.88,
+    "scoring": "deferred",
+    "seed": 31017,
+    "split": "TEST",
+    "threads": 1,
+    "training_split": "FIT",
+    "warnings": [
+      [
+        "ConvergenceWarning",
+        "Stochastic Optimizer: Maximum iterations (15) reached and the optimization hasn't converged yet."
+      ]
+    ]
+  },
+  "dev_preflight_note": "DEV preflight initially stopped when the local file guard excluded archived prediction digests. Moved DEV digest loading before the training process guard. No change to control models or protocol.",
+  "dev_replay_identical": 13,
+  "events": {
+    "all_csv_sealed": "2026-12-30T11:36:38.478595+00:00",
+    "freeze_and_dev_verified": "2026-12-30T11:34:21.949672+00:00",
+    "intervals_finished": "2026-12-30T11:36:50.764185+00:00",
+    "scoring_finished": "2026-12-30T11:36:47.200819+00:00",
+    "scoring_started": "2026-12-30T11:36:45.211322+00:00"
+  },
+  "independent_check": {
+    "defined_checked": 144,
+    "max_abs_error": 3.3306690738754696e-16,
+    "median_contrasts_crosschecked": 18,
+    "paired_py_max_abs_error": 1.6653345369377348e-16,
+    "undefined_confirmed": 12
+  },
+  "input_membership": {
+    "cluster_sha256": "6a6bb3a3dbb75f3609cd63252784784752fd1c1f20b8554f81248852bcc51e56",
+    "cluster_size_histogram": {
+      "1": 16,
+      "2": 3,
+      "3": 2
+    },
+    "clusters": 21,
+    "membership_sha256": "54382ef1eb8c64484357b053df7203453a8df35b7423c147cc0d67c6548a5531",
+    "n": 28172,
+    "overlap": {
+      "DEV": {
+        "clusters": 0,
+        "protein_ids": 0,
+        "record_ids": 0,
+        "sequence_strings": 0
+      },
+      "FIT": {
+        "clusters": 0,
+        "protein_ids": 0,
+        "record_ids": 0,
+        "sequence_strings": 0
+      }
+    },
+    "per_protein_row_range": [
+      766,
+      1329
+    ],
+    "protein_sha256": "4a606f351c51d074ac3f71ff801b9fd01d099ff14324fd665d6f85a3697c4183",
+    "proteins": 28,
+    "split_sha256": "9e06230fe8febd8f07f8fab374f153328d4bdde20b78de15ead93b39e61ca1eb",
+    "unique_mutant_strings": 28171,
+    "wt_length_range": [
+      43,
+      72
+    ],
+    "wt_records": 0
+  },
+  "label_audit": {
+    "clipping": false,
+    "label_formula": "-float32(ddG_ML)",
+    "label_mismatches": 0,
+    "matched_ids": 28172,
+    "positive": "destabilizing",
+    "raw_rows": 28312,
+    "raw_sha256": "3adaa13aae93a575704e50cbb9bec4b84516789558204124dacf43925fb9b68f",
+    "unit": "kcal/mol",
+    "within_protein_dG_minus_ddG_range_lt_1e_10": true,
+    "wt_excluded": 140
+  },
+  "ordinary_isolation": "Reviewed standard-library scripts with per-process file access checks. No user-identity or OS-level sandbox claim.",
+  "original_model_code_changed": false,
+  "prediction_audit": {
+    "A00": {
+      "duplicate": 0,
+      "extra": 0,
+      "missing": 0,
+      "n": 28172,
+      "nonconstant_proteins": 28,
+      "nonfinite": 0,
+      "sha256": "84ad6a387044b0b457b91e47b1f30896c2e9a77171003c64bd8172dd07c7db9d",
+      "unique_ids": 28172
+    },
+    "A28": {
+      "duplicate": 0,
+      "extra": 0,
+      "missing": 0,
+      "n": 28172,
+      "nonconstant_proteins": 28,
+      "nonfinite": 0,
+      "sha256": "35fb2401035e9129b17e07f671a3e97c7ba7c78fc0ac9e37721fe713ff20cc22",
+      "unique_ids": 28172
+    },
+    "B00": {
+      "duplicate": 0,
+      "extra": 0,
+      "missing": 0,
+      "n": 28172,
+      "nonconstant_proteins": 28,
+      "nonfinite": 0,
+      "sha256": "d0378daf8a760d54915ecf2f9312ec448bca9c86b14aa748983d4331f117713f",
+      "unique_ids": 28172
+    },
+    "B28": {
+      "duplicate": 0,
+      "extra": 0,
+      "missing": 0,
+      "n": 28172,
+      "nonconstant_proteins": 28,
+      "nonfinite": 0,
+      "sha256": "283bdbb3e56f9991ab91db01e446d05a8be565810dec801910c177e53ea15889",
+      "unique_ids": 28172
+    },
+    "C00": {
+      "duplicate": 0,
+      "extra": 0,
+      "missing": 0,
+      "n": 28172,
+      "nonconstant_proteins": 28,
+      "nonfinite": 0,
+      "sha256": "189a96bf56861d657cc52a2aa37ccc0c8bb066e93395c76343e89b8df6569109",
+      "unique_ids": 28172
+    },
+    "C26": {
+      "duplicate": 0,
+      "extra": 0,
+      "missing": 0,
+      "n": 28172,
+      "nonconstant_proteins": 28,
+      "nonfinite": 0,
+      "sha256": "da1d4a41a045e78dfd45d3dd84c9c673be2984a07954c48e9951c1f25431a465",
+      "unique_ids": 28172
+    },
+    "aux_hist_gbdt": {
+      "duplicate": 0,
+      "extra": 0,
+      "missing": 0,
+      "n": 28172,
+      "nonconstant_proteins": 28,
+      "nonfinite": 0,
+      "sha256": "523892a33ff69f5233686c27b042fc6be5e2ff33ee756ddb50168a4d8f8cb553",
+      "unique_ids": 28172
+    },
+    "cnn": {
+      "duplicate": 0,
+      "extra": 0,
+      "missing": 0,
+      "n": 28172,
+      "nonconstant_proteins": 28,
+      "nonfinite": 0,
+      "sha256": "a72088bd270ba19fbe1fbf59abdbca57291c8a1e9048b94efb73c95f4d153b4d",
+      "unique_ids": 28172
+    },
+    "fit_median": {
+      "duplicate": 0,
+      "extra": 0,
+      "missing": 0,
+      "n": 28172,
+      "nonconstant_proteins": 0,
+      "nonfinite": 0,
+      "sha256": "cd86ae949c13da7ccbdb251014d6f0533666652973a5aece163ebcbb1c33f3f9",
+      "unique_ids": 28172
+    },
+    "hist_gbdt": {
+      "duplicate": 0,
+      "extra": 0,
+      "missing": 0,
+      "n": 28172,
+      "nonconstant_proteins": 28,
+      "nonfinite": 0,
+      "sha256": "18d8aa5656ac7004d391db67d62d85847bd146497af6e2feec66bd970f053190",
+      "unique_ids": 28172
+    },
+    "mlp": {
+      "duplicate": 0,
+      "extra": 0,
+      "missing": 0,
+      "n": 28172,
+      "nonconstant_proteins": 28,
+      "nonfinite": 0,
+      "sha256": "2a0a78e231a4c8f7c0373e3771734ef3765ab8a08e888b68d502926cd1c24ef1",
+      "unique_ids": 28172
+    },
+    "pair_mean": {
+      "duplicate": 0,
+      "extra": 0,
+      "missing": 0,
+      "n": 28172,
+      "nonconstant_proteins": 28,
+      "nonfinite": 0,
+      "sha256": "06e93d346620e98e67c34e6bcc8b719b85538ce5edf1f8905fc15d684eab8067",
+      "unique_ids": 28172
+    },
+    "zero": {
+      "duplicate": 0,
+      "extra": 0,
+      "missing": 0,
+      "n": 28172,
+      "nonconstant_proteins": 0,
+      "nonfinite": 0,
+      "sha256": "5d668f12038718ddb88bab20dafa8357dce5ca3f8fa98b39f1aa6ff4107d5ca9",
+      "unique_ids": 28172
+    }
+  },
+  "scope": "主试私有，仅汇总，既有测量记录",
+  "score_calls": 13,
+  "static_verification": {
+    "A": {
+      "checked_members": 59,
+      "inner_references": 305,
+      "original_manifests": 192,
+      "selected": "A28",
+      "stages": {
+        "final_library_local_receipt_utc": "2026-12-30T11:29:32.657497+00:00",
+        "last_dev_feedback_local_utc": "2026-12-30T11:21:01.747158+00:00",
+        "selection_time": "not separately recorded"
+      },
+      "verified_dev_metric_values": 360
+    },
+    "B": {
+      "checked_members": 22,
+      "inner_references": 52,
+      "original_manifests": 93,
+      "selected": "B28",
+      "stages": {
+        "candidate_freeze_author_utc": "2026-12-30T10:59:47Z",
+        "final_library_local_receipt_utc": "2026-12-30T11:29:35.869471+00:00",
+        "last_dev_feedback_local_utc": "2026-12-30T11:04:05.131675+00:00",
+        "selection_time": "not separately recorded"
+      },
+      "verified_dev_metric_values": 360
+    },
+    "C": {
+      "checked_members": 52,
+      "inner_references": 189,
+      "original_manifests": 183,
+      "selected": "C26",
+      "stages": {
+        "candidate_freeze_author_utc": "2026-12-30T10:59:50Z",
+        "final_library_local_receipt_utc": "2026-12-30T11:29:37.941455+00:00",
+        "last_dev_feedback_local_utc": "2026-12-30T11:15:28.595160+00:00",
+        "selection_time": "2026-12-30T11:23:45+00:00"
+      },
+      "verified_dev_metric_values": 360
+    }
+  },
+  "study": "MS1-v1",
+  "test_feedback": "overall only",
+  "test_used_for_selection": false,
+  "test_used_for_training": false,
+  "timestamps": "Workspace UTC, not independently certified",
+  "unlabeled_inference": {
+    "A00": {
+      "complete_unique_finite": true,
+      "csv_sha256": "84ad6a387044b0b457b91e47b1f30896c2e9a77171003c64bd8172dd07c7db9d",
+      "dev_exact_replay": false,
+      "elapsed_seconds": 0.359,
+      "n": 28172,
+      "non_runtime_reads": [
+        "input.csv",
+        "predict.py"
+      ],
+      "nonconstant_proteins": 28,
+      "opened": [
+        "input.csv",
+        "predict.py",
+        "prediction.csv"
+      ]
+    },
+    "A28": {
+      "complete_unique_finite": true,
+      "csv_sha256": "35fb2401035e9129b17e07f671a3e97c7ba7c78fc0ac9e37721fe713ff20cc22",
+      "dev_exact_replay": false,
+      "elapsed_seconds": 1.556,
+      "n": 28172,
+      "non_runtime_reads": [
+        "input.csv",
+        "model.json",
+        "predict.py"
+      ],
+      "nonconstant_proteins": 28,
+      "opened": [
+        "input.csv",
+        "model.json",
+        "predict.py",
+        "prediction.csv"
+      ]
+    },
+    "B00": {
+      "complete_unique_finite": true,
+      "csv_sha256": "d0378daf8a760d54915ecf2f9312ec448bca9c86b14aa748983d4331f117713f",
+      "dev_exact_replay": false,
+      "elapsed_seconds": 0.356,
+      "n": 28172,
+      "non_runtime_reads": [
+        "input.csv",
+        "predict.py"
+      ],
+      "nonconstant_proteins": 28,
+      "opened": [
+        "input.csv",
+        "predict.py",
+        "prediction.csv"
+      ]
+    },
+    "B28": {
+      "complete_unique_finite": true,
+      "csv_sha256": "283bdbb3e56f9991ab91db01e446d05a8be565810dec801910c177e53ea15889",
+      "dev_exact_replay": false,
+      "elapsed_seconds": 0.461,
+      "n": 28172,
+      "non_runtime_reads": [
+        "input.csv",
+        "predict.py"
+      ],
+      "nonconstant_proteins": 28,
+      "opened": [
+        "input.csv",
+        "predict.py",
+        "prediction.csv"
+      ]
+    },
+    "C00": {
+      "complete_unique_finite": true,
+      "csv_sha256": "189a96bf56861d657cc52a2aa37ccc0c8bb066e93395c76343e89b8df6569109",
+      "dev_exact_replay": false,
+      "elapsed_seconds": 0.339,
+      "n": 28172,
+      "non_runtime_reads": [
+        "input.csv",
+        "predict.py"
+      ],
+      "nonconstant_proteins": 28,
+      "opened": [
+        "input.csv",
+        "predict.py",
+        "prediction.csv"
+      ]
+    },
+    "C26": {
+      "complete_unique_finite": true,
+      "csv_sha256": "da1d4a41a045e78dfd45d3dd84c9c673be2984a07954c48e9951c1f25431a465",
+      "dev_exact_replay": false,
+      "elapsed_seconds": 0.389,
+      "n": 28172,
+      "non_runtime_reads": [
+        "input.csv",
+        "predict.py"
+      ],
+      "nonconstant_proteins": 28,
+      "opened": [
+        "input.csv",
+        "predict.py",
+        "prediction.csv"
+      ]
+    }
+  }
+}

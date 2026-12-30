@@ -1,0 +1,103 @@
+{
+  "began": "2026-12-29T03:32:18+00:00",
+  "cv": 0.41325718402978184,
+  "dev": 0.47545867679838033,
+  "elapsed_s": 441.7,
+  "evaluations": [
+    {
+      "chromosomes": [
+        3,
+        5
+      ],
+      "complexity": {
+        "features": 76,
+        "kernel_axes": 76,
+        "landmarks": 300,
+        "slopes": 376
+      },
+      "fit_cpu_s": 0.31687,
+      "fit_wall_s": 0.317322,
+      "model_bytes": 910197,
+      "n": 2845,
+      "pearson": 0.41125645041393527,
+      "predict_cpu_s": 0.125029,
+      "predict_wall_s": 0.125839,
+      "rmse": 0.7667692176178258,
+      "spearman": 0.3995100145401919
+    },
+    {
+      "chromosomes": [
+        2,
+        4,
+        11
+      ],
+      "complexity": {
+        "features": 76,
+        "kernel_axes": 76,
+        "landmarks": 300,
+        "slopes": 376
+      },
+      "fit_cpu_s": 0.309931,
+      "fit_wall_s": 0.311066,
+      "model_bytes": 910197,
+      "n": 2647,
+      "pearson": 0.4342075646935607,
+      "predict_cpu_s": 0.114874,
+      "predict_wall_s": 0.115018,
+      "rmse": 0.7586414097752018,
+      "spearman": 0.4280165972148323
+    },
+    {
+      "chromosomes": [
+        9,
+        10,
+        12,
+        15
+      ],
+      "complexity": {
+        "features": 76,
+        "kernel_axes": 76,
+        "landmarks": 300,
+        "slopes": 376
+      },
+      "fit_cpu_s": 0.293933,
+      "fit_wall_s": 0.294181,
+      "model_bytes": 910197,
+      "n": 2855,
+      "pearson": 0.40718785890720266,
+      "predict_cpu_s": 0.125321,
+      "predict_wall_s": 0.125342,
+      "rmse": 0.7904582544959492,
+      "spearman": 0.41224494033432124
+    },
+    {
+      "chromosomes": [
+        1,
+        7,
+        14
+      ],
+      "complexity": {
+        "features": 76,
+        "kernel_axes": 76,
+        "landmarks": 300,
+        "slopes": 376
+      },
+      "fit_cpu_s": 0.47819,
+      "fit_wall_s": 0.4793,
+      "model_bytes": 910197,
+      "n": 1849,
+      "pearson": 0.4714292188118601,
+      "predict_cpu_s": 0.07981,
+      "predict_wall_s": 0.079802,
+      "rmse": 0.7617363961999345,
+      "spearman": 0.47545867679838033
+    }
+  ],
+  "finished": "2026-12-29T03:32:21+00:00",
+  "hypothesis": "Partially weighted sign-persistence coordinates in joint distance",
+  "id": "12c",
+  "program_sha256": "a4ffa5ffff2fae1dad0ed5c38becd34573fd68dafa5a4919dadba300638c7d60",
+  "rss_kib": 260820,
+  "score": 0.433991014952648,
+  "source_bytes": 17515
+}

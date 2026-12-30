@@ -1,0 +1,95 @@
+{
+  "began": "2026-12-29T03:29:58+00:00",
+  "cv": 0.38787030879916085,
+  "dev": 0.46305908903799425,
+  "elapsed_s": 301.1,
+  "evaluations": [
+    {
+      "chromosomes": [
+        3,
+        5
+      ],
+      "complexity": {
+        "features": 31,
+        "slopes": 527
+      },
+      "fit_cpu_s": 0.171406,
+      "fit_wall_s": 0.171576,
+      "model_bytes": 6160,
+      "n": 2845,
+      "pearson": 0.3550986602041561,
+      "predict_cpu_s": 0.053763,
+      "predict_wall_s": 0.053771,
+      "rmse": 0.7903702412481985,
+      "spearman": 0.3773596571531029
+    },
+    {
+      "chromosomes": [
+        2,
+        4,
+        11
+      ],
+      "complexity": {
+        "features": 31,
+        "slopes": 527
+      },
+      "fit_cpu_s": 0.167663,
+      "fit_wall_s": 0.167761,
+      "model_bytes": 6160,
+      "n": 2647,
+      "pearson": 0.404926246488219,
+      "predict_cpu_s": 0.045916,
+      "predict_wall_s": 0.045938,
+      "rmse": 0.7699630621958489,
+      "spearman": 0.4034270652977607
+    },
+    {
+      "chromosomes": [
+        9,
+        10,
+        12,
+        15
+      ],
+      "complexity": {
+        "features": 31,
+        "slopes": 527
+      },
+      "fit_cpu_s": 0.167435,
+      "fit_wall_s": 0.16749,
+      "model_bytes": 6160,
+      "n": 2855,
+      "pearson": 0.36528712821620263,
+      "predict_cpu_s": 0.043676,
+      "predict_wall_s": 0.04367,
+      "rmse": 0.8068331641596226,
+      "spearman": 0.38282420394661903
+    },
+    {
+      "chromosomes": [
+        1,
+        7,
+        14
+      ],
+      "complexity": {
+        "features": 31,
+        "slopes": 527
+      },
+      "fit_cpu_s": 0.208289,
+      "fit_wall_s": 0.20837,
+      "model_bytes": 6160,
+      "n": 1849,
+      "pearson": 0.4018131479320056,
+      "predict_cpu_s": 0.024874,
+      "predict_wall_s": 0.024881,
+      "rmse": 0.7934989314109838,
+      "spearman": 0.46305908903799425
+    }
+  ],
+  "finished": "2026-12-29T03:30:01+00:00",
+  "hypothesis": "Quadratic interactions of compact descriptors",
+  "id": "05b",
+  "program_sha256": "3edd0340119c34378a971d89813ace345a55b63fb7d4938172dd3a2980494761",
+  "rss_kib": 220520,
+  "score": 0.41293323554543865,
+  "source_bytes": 6347
+}

@@ -1,0 +1,74 @@
+{
+  "S": 0.4134591935413239,
+  "code": {
+    "PROTOCOL.md": "dd4f6fce2992658f4b1064de656fe971ce94f6dd0868a69d4bbe94852128871f",
+    "data-lock.json": "bcf5e94dbbb75b189b9ceb9e6292b1409635096e8d39cfc963f906405fe816e3",
+    "features.py": "10e9247db6d984690345542cadedb2354bb41185946e1dbedd31163316a9d64c",
+    "learn.py": "fb03fdbace52db5fd69486c604d80dc8ace5525fd69ed6140bc61d347f47181d",
+    "metrics.py": "ce5a9ba6cdfc6a66be0a65918307de5a8ded41dbd04c686fc36281d2e41af3d8",
+    "rounds/r07.py": "5c13d783c4291f824efafc40bb65b2d8f4582587c6ab68537cc26b7c20858606",
+    "search.py": "1a73dbd8ed79f1aee3027c862e6afd655065342b10065b03b358cd62c406264d"
+  },
+  "cv": {
+    "pearson": 0.39040879859838223,
+    "rho": 0.38229891979802116,
+    "rmse": 0.7820942956719868
+  },
+  "dev": {
+    "pearson": 0.43863648849773307,
+    "rho": 0.44461946728462653,
+    "rmse": 0.7762259157607437
+  },
+  "finished": "2026-12-29T03:32:11+00:00",
+  "folds": [
+    {
+      "pearson": 0.3829352259336023,
+      "rho": 0.3729199533934438,
+      "rmse": 0.7768623653023938
+    },
+    {
+      "pearson": 0.40743469405954436,
+      "rho": 0.3907998193021057,
+      "rmse": 0.7692279285197798
+    },
+    {
+      "pearson": 0.38085647580200005,
+      "rho": 0.3831769866985139,
+      "rmse": 0.800192593193787
+    }
+  ],
+  "id": "07b",
+  "nbytes": 1038,
+  "ncols": 107,
+  "peak_kib": 203368,
+  "resources": {
+    "cv_fit_predict": {
+      "cpu": 0.034320292999999946,
+      "wall": 0.0343186779999769
+    },
+    "dev_features": {
+      "cpu": 0.12312185900000028,
+      "wall": 0.12360921900000221
+    },
+    "fit": {
+      "cpu": 0.01507629399999999,
+      "wall": 0.015044413999987682
+    },
+    "predict": {
+      "cpu": 8.194699999997113e-05,
+      "wall": 8.136999997532257e-05
+    },
+    "train_features": {
+      "cpu": 0.8080305139999999,
+      "wall": 0.823184077999997
+    }
+  },
+  "scalars": 108,
+  "spec": {
+    "alpha": 100,
+    "blocks": "word2 word3 patch5 gc_spline gc_tri:2200 gc_runs:500 soft_spots:450",
+    "fit": "ridge",
+    "idea": "Soft worst-site binding penalty"
+  },
+  "started": "2026-12-29T03:32:10+00:00"
+}

@@ -1,0 +1,103 @@
+{
+  "began": "2026-12-29T03:37:29+00:00",
+  "cv": 0.42097436230750224,
+  "dev": 0.48795073846615666,
+  "elapsed_s": 754.88,
+  "evaluations": [
+    {
+      "chromosomes": [
+        3,
+        5
+      ],
+      "complexity": {
+        "features": 155,
+        "kernel_axes": 40,
+        "landmarks": 300,
+        "slopes": 455
+      },
+      "fit_cpu_s": 0.624897,
+      "fit_wall_s": 0.625613,
+      "model_bytes": 2587107,
+      "n": 2845,
+      "pearson": 0.41459044224722535,
+      "predict_cpu_s": 0.246829,
+      "predict_wall_s": 0.247368,
+      "rmse": 0.7659351005224341,
+      "spearman": 0.4069397478441839
+    },
+    {
+      "chromosomes": [
+        2,
+        4,
+        11
+      ],
+      "complexity": {
+        "features": 155,
+        "kernel_axes": 40,
+        "landmarks": 300,
+        "slopes": 455
+      },
+      "fit_cpu_s": 0.629331,
+      "fit_wall_s": 0.629917,
+      "model_bytes": 2650467,
+      "n": 2647,
+      "pearson": 0.4405529959684484,
+      "predict_cpu_s": 0.201029,
+      "predict_wall_s": 0.201268,
+      "rmse": 0.755971757503033,
+      "spearman": 0.4317348955766002
+    },
+    {
+      "chromosomes": [
+        9,
+        10,
+        12,
+        15
+      ],
+      "complexity": {
+        "features": 155,
+        "kernel_axes": 40,
+        "landmarks": 300,
+        "slopes": 455
+      },
+      "fit_cpu_s": 0.661661,
+      "fit_wall_s": 0.663562,
+      "model_bytes": 2583907,
+      "n": 2855,
+      "pearson": 0.4171017990799559,
+      "predict_cpu_s": 0.258513,
+      "predict_wall_s": 0.258779,
+      "rmse": 0.7872679946080499,
+      "spearman": 0.42424844350172264
+    },
+    {
+      "chromosomes": [
+        1,
+        7,
+        14
+      ],
+      "complexity": {
+        "features": 155,
+        "kernel_axes": 40,
+        "landmarks": 300,
+        "slopes": 455
+      },
+      "fit_cpu_s": 1.03944,
+      "fit_wall_s": 1.040879,
+      "model_bytes": 3497507,
+      "n": 1849,
+      "pearson": 0.48108447663542075,
+      "predict_cpu_s": 0.156182,
+      "predict_wall_s": 0.156503,
+      "rmse": 0.7570991716303995,
+      "spearman": 0.48795073846615666
+    }
+  ],
+  "finished": "2026-12-29T03:37:34+00:00",
+  "hypothesis": "Combine pooled residuals with local adjacent-window edges",
+  "id": "28a",
+  "program_sha256": "6474feb44ad93cdc5125ed4efa850c1b2573afc07a7bac530f98bd1e742d2f52",
+  "rss_kib": 281344,
+  "score": 0.44329982102705373,
+  "source_bytes": 38847
+}

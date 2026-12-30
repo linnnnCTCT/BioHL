@@ -1,0 +1,16 @@
+def cell(s):
+    must(s['chains']==s['valid'] and 3<=s['groups']<=s['chains'])
+    m=s['confusion_HEC_by_HEC_invalid']
+    must(len(m)==3 and all(len(r)==4 and r[3]==0 and all(type(c) is int and c>=0 for c in r) for r in m))
+    n=sum(map(sum,m))
+    must(n==s['n'] and n>0)
+    same(s['residue_q3'],sum(m[i][i] for i in range(3))/n)
+    parts=[]
+    for i in range(3):
+        den=sum(m[i])+sum(r[i] for r in m)
+        parts.append(2*m[i][i]/den if den else 0.)
+        same(s['class_f1'][i],parts[-1])
+        must(0<=abs(s['bias_HEC'][i])<=s['mae_HEC'][i]+1e-6<=1.000001)
+    same(s['residue_f1'],sum(parts)/3)
+    same(sum(s['bias_HEC']),0,0.0000016)
+    return list(map(sum,m))

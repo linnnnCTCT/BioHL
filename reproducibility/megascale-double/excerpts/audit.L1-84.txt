@@ -1,0 +1,84 @@
+"""Label/provenance census. Does not construct any new sequences."""
+from pathlib import Path
+from collections import Counter
+import pandas as pd,numpy as np,duckdb,re,json,hashlib
+from Bio.SeqUtils import seq1
+import gemmi
+Path('work').mkdir(exist_ok=True)
+D=duckdb.connect()
+D.sql("SET memory_limit='6GB'; SET threads=3")
+for n in range(1,4):D.sql(f"CREATE VIEW m{n} as FROM 'raw/dataset{n}_train-*.parquet'")
+def scalar(s):return D.sql(s).fetchall()[0][0]
+def save(x,f):Path(f).write_text(json.dumps(x,ensure_ascii=False,indent=2,sort_keys=True,default=lambda x:x.item())+'\n')
+def units():return {s:f for f,xx in (l.split('\t') for l in open('reviewed.tsv')) for s in xx.split()}
+if __name__=='__main__':
+ info=json.load(open('raw/hf.json'))
+ a={'snapshot':info['sha'],'files':{}}
+ for f in info['siblings']:
+  fs=f['rfilename'].split('/')
+  if fs[0] in ['AlphaFold_model_PDBs','dataset1','dataset2','dataset3']:
+   p=Path('raw')/(fs[0]+'_'+fs[-1]); sha=hashlib.file_digest(p.open('rb'),'sha256').hexdigest()
+   assert sha==f['lfs']['sha256'] and p.stat().st_size==f['size']
+   a['files'][f['rfilename']]={'sha256':sha,'bytes':f['size']}
+ for n in (1,2,3):
+  a['dataset'+str(n)]={'n':scalar(f'SELECT count(*) FROM m{n}'),'unique_name_DNA':scalar(f'SELECT count(distinct (name,dna_seq)) FROM m{n}')}
+  if n>1:
+   s=a['dataset'+str(n)]
+   s.update(dict(zip(['references','clust','nominal_double_rows','nominal_double_refs','wt_rows','num_ddg','dG_less_m1','dG_more_5','masked_dG','masked_ddG'],D.sql(f"""SELECT count(distinct WT_name),count(distinct WT_cluster),count(*) filter(contains(mut_type,':')),count(distinct WT_name) filter(contains(mut_type,':')),sum(mut_type='wt'), count(try_cast(ddG_ML as double)),sum(dG_ML='<-1'),sum(dG_ML='>5'),sum(dG_ML='-'),sum(ddG_ML='-') FROM m{n}""").fetchall()[0])))
+ # Whole-table multiset comparison, including missing values
+ a['D3_vs_D2_mismatches']=scalar('select count(*) from (select * from m3 except all select * from m2 where try_cast(ddG_ML as double) is not null)')
+ assert a['D3_vs_D2_mismatches']==0 and a['dataset2']['num_ddg']==a['dataset3']['n']
+ for c in ['','_t','_c']:
+  col='deltaG'+c
+  a[col]=dict(zip(['min','max','outside_open_range','median_width','n_nonfinite','max_width_recon_error','n_beyond_CI'],D.sql(f'''select min({col}),max({col}),sum({col}<=-1 or {col}>=5),median({col}_95CI),sum(not isfinite({col})),max(abs({col}_95CI_high-{col}_95CI_low-{col}_95CI)),sum({col} not between {col}_95CI_low and {col}_95CI_high) from m3''').fetchall()[0]))
+  if c:a[col]['fit_error_quantiles_50_95_99']=D.sql(f"select quantile_cont(fitting_error{c},[0.5,0.95,0.99]) from m3").fetchall()[0][0]
+ a['max_dG_ML_difference']=scalar("select max(abs(deltaG-cast(dG_ML as double))) from m3")
+ a['max_variation_G_minus_ddG_within_wt']=scalar('select max(hi-lo) from (select WT_name, max(deltaG-ddG_ML::double) hi,min(deltaG-ddG_ML::double) lo from m3 group by all)')
+ assert a['max_dG_ML_difference']<1e-8 and a['max_variation_G_minus_ddG_within_wt']<1e-8
+ cols=[f'deltaG{c}{q}' for c in ('','_t','_c') for q in ('','_95CI_low','_95CI_high','_95CI')]+['fitting_error_t','fitting_error_c']
+ cond=' and '.join(f'abs(w.{c}-r.{c})<=1e-8' for c in cols)
+ # Raw release encodes mutation names differently, so use exact DNA + numeric fingerprint.
+ D.sql(f"""create table check1 as select w.name,w.dna_seq,w.deltaG, count(r.name) as raw_n, min(r.name) raw_name from (select distinct name,dna_seq,{','.join(cols)} from m3) w left join m1 r on w.dna_seq=r.dna_seq and {cond} group by w.name,w.dna_seq,w.deltaG""")
+ a['raw_crosscheck']=dict(zip(['matched_unique_raw','name_changed_of_matches','unverified','ambiguous','nominal_double_unverified'],D.sql("""select sum(raw_n=1),sum(raw_n=1 and raw_name<>name),sum(raw_n=0),sum(raw_n>1),sum(raw_n<>1 and contains(mut_type,':')) from m3 join check1 using(name,dna_seq,deltaG)""").fetchall()[0]))
+ print('raw crosscheck',a['raw_crosscheck'],flush=True)
+ groups=units()
+ obs=pd.read_csv('work/meta.tsv',sep='\t',names=['ref','organism','description','title','class','db','method'],keep_default_na=False)
+ afs=dict(D.sql("select name,pdb from 'raw/AlphaFold*.parquet'").fetchall())
+ refs=D.sql("""select wt_name,wt_cluster,any_value(aa_seq) seq,count(distinct aa_seq) n from m3 where mut_type='wt' group by all""").df()
+ assert refs.n.max()==1
+ refs['ref']=refs.WT_name.str[:-4]
+ refs=refs[refs.ref.isin(groups)].copy()
+ assert len(refs)==len(groups)
+ refs=refs.merge(obs,how='left',on='ref').fillna('').sort_values('ref')
+ refs['family']=refs.ref.map(groups)
+ coords={};meta=[]; chars=set("ACDEFGHIKLMNPQRSTVWY")
+ for r in refs.itertuples():
+  i=r.ref;seq=r.seq;assert len(seq) in range(36,73) and set(seq)<=chars
+  af=afs[r.WT_name]
+  aa=[x for x in af.splitlines() if x.startswith('ATOM') and x[12:16].strip()=='CA']
+  assert ''.join(seq1(x[17:20]) for x in aa)==seq,(i,'AF sequence mismatch')
+  coords['model_'+i]=np.array([[float(x[j:j+8]) for j in (30,38,46)] for x in aa])
+  m={'ref':i,'L':len(seq),'aa_sha256':hashlib.sha256(seq.encode()).hexdigest(),'experimental_CA':False,'source':'published_de_novo'}
+  if len(i)==4:
+   assert r.organism and r.method in ['X-RAY DIFFRACTION','SOLUTION NMR','POWDER DIFFRACTION']
+   assert not re.search('virus|viral|phage|toxin|pathogen|immunoglobulin|virulence|antibiotic|transposase',r.organism+' '+r.description+' '+r.title,re.I)
+   fp=Path('raw/cif')/(i+'.cif.gz');cif=gemmi.cif.read(str(fp)).sole_block()
+   assert cif.name.upper()==i
+   entity={gemmi.cif.as_string(x[0]):gemmi.cif.as_string(x[1]).replace('\n','') for x in cif.find('_entity_poly.',['entity_id','pdbx_seq_one_letter_code_can'])}
+   e=next(k for k,v in entity.items() if seq in v)
+   lo=entity[e].index(seq)+1
+   m.update({'chain_start':lo,'entity':e,'source':'PDB','cif_sha256':hashlib.file_digest(fp.open('rb'),'sha256').hexdigest()})
+   chains={}
+   for line in cif.find('_atom_site.',['label_entity_id','label_asym_id','label_seq_id','label_atom_id','label_comp_id','Cartn_x','Cartn_y','Cartn_z','pdbx_PDB_model_num','label_alt_id']):
+    ent,chain,pos,atom,comp,x,y,z,mod,alt=list(line)
+    if ent!=e or mod!='1' or atom!='CA' or alt not in ['.','A','1'] or not pos.isdigit():continue
+    j=int(pos)-lo
+    if 0<=j<len(seq) and seq1(comp)==seq[j]:chains.setdefault(chain,{}).setdefault(j,(float(x),float(y),float(z)))
+   ok=[k for k,v in chains.items() if len(v)==len(seq)]
+   if ok:
+    k=sorted(ok)[0];m.update({'experimental_CA':True,'chain':k});coords['exp_'+i]=np.array([chains[k][j] for j in range(len(seq))])
+  else:assert r.WT_cluster==r.family and re.fullmatch(r'(?:HHH|EEHEE|EHEE|HEEH_KT)_rd\d+_\d+',i)
+  meta.append(m)
+ pd.DataFrame(meta).merge(refs.drop(columns=['seq','n']),on='ref').to_csv('work/candidates.tsv',sep='\t',index=False)
+ refs.to_csv('work/refs.tsv',sep='\t',index=False)
+ np.savez_compressed('work/coords.npz',**coords)

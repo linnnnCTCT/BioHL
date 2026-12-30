@@ -1,0 +1,95 @@
+{
+  "began": "2026-12-29T03:30:22+00:00",
+  "cv": 0.40063315903445096,
+  "dev": 0.46493223310248666,
+  "elapsed_s": 324.98,
+  "evaluations": [
+    {
+      "chromosomes": [
+        3,
+        5
+      ],
+      "complexity": {
+        "features": 43,
+        "slopes": 43
+      },
+      "fit_cpu_s": 0.119088,
+      "fit_wall_s": 0.119077,
+      "model_bytes": 1093,
+      "n": 2845,
+      "pearson": 0.39262112386366527,
+      "predict_cpu_s": 0.051758,
+      "predict_wall_s": 0.051734,
+      "rmse": 0.7738334746276594,
+      "spearman": 0.3838887322535107
+    },
+    {
+      "chromosomes": [
+        2,
+        4,
+        11
+      ],
+      "complexity": {
+        "features": 43,
+        "slopes": 43
+      },
+      "fit_cpu_s": 0.111522,
+      "fit_wall_s": 0.111521,
+      "model_bytes": 1093,
+      "n": 2647,
+      "pearson": 0.4143364226543043,
+      "predict_cpu_s": 0.052577,
+      "predict_wall_s": 0.052575,
+      "rmse": 0.7664990946909405,
+      "spearman": 0.41263364238969086
+    },
+    {
+      "chromosomes": [
+        9,
+        10,
+        12,
+        15
+      ],
+      "complexity": {
+        "features": 43,
+        "slopes": 43
+      },
+      "fit_cpu_s": 0.110376,
+      "fit_wall_s": 0.110362,
+      "model_bytes": 1093,
+      "n": 2855,
+      "pearson": 0.3957228321495525,
+      "predict_cpu_s": 0.057566,
+      "predict_wall_s": 0.05755,
+      "rmse": 0.7946426057711504,
+      "spearman": 0.40537710246015124
+    },
+    {
+      "chromosomes": [
+        1,
+        7,
+        14
+      ],
+      "complexity": {
+        "features": 43,
+        "slopes": 43
+      },
+      "fit_cpu_s": 0.227188,
+      "fit_wall_s": 0.227175,
+      "model_bytes": 1093,
+      "n": 1849,
+      "pearson": 0.4609640781781991,
+      "predict_cpu_s": 0.034069,
+      "predict_wall_s": 0.034053,
+      "rmse": 0.7670548543190634,
+      "spearman": 0.46493223310248666
+    }
+  ],
+  "finished": "2026-12-29T03:30:24+00:00",
+  "hypothesis": "Local strand imbalance envelopes across overlapping 45-mers",
+  "id": "06b",
+  "program_sha256": "d7c5428c103d638a02bdf7e8b7ae68c57fc6c4f749229c4deccde471f4493fb4",
+  "rss_kib": 214676,
+  "score": 0.42206618372379623,
+  "source_bytes": 7630
+}

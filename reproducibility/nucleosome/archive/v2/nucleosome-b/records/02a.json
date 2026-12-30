@@ -1,0 +1,95 @@
+{
+  "began": "2026-12-29T03:29:12+00:00",
+  "cv": 0.37479359932072925,
+  "dev": 0.4194239092532488,
+  "elapsed_s": 253.9,
+  "evaluations": [
+    {
+      "chromosomes": [
+        3,
+        5
+      ],
+      "complexity": {
+        "features": 10,
+        "slopes": 10
+      },
+      "fit_cpu_s": 0.007598,
+      "fit_wall_s": 0.007591,
+      "model_bytes": 473,
+      "n": 2845,
+      "pearson": 0.36021522818799645,
+      "predict_cpu_s": 0.002277,
+      "predict_wall_s": 0.002267,
+      "rmse": 0.7847147020002316,
+      "spearman": 0.36321115024830486
+    },
+    {
+      "chromosomes": [
+        2,
+        4,
+        11
+      ],
+      "complexity": {
+        "features": 10,
+        "slopes": 10
+      },
+      "fit_cpu_s": 0.004953,
+      "fit_wall_s": 0.004946,
+      "model_bytes": 473,
+      "n": 2647,
+      "pearson": 0.39345434816296926,
+      "predict_cpu_s": 0.001517,
+      "predict_wall_s": 0.001512,
+      "rmse": 0.7746403561361108,
+      "spearman": 0.3848841858474773
+    },
+    {
+      "chromosomes": [
+        9,
+        10,
+        12,
+        15
+      ],
+      "complexity": {
+        "features": 10,
+        "slopes": 10
+      },
+      "fit_cpu_s": 0.00452,
+      "fit_wall_s": 0.004509,
+      "model_bytes": 473,
+      "n": 2855,
+      "pearson": 0.36526879250927247,
+      "predict_cpu_s": 0.002647,
+      "predict_wall_s": 0.002642,
+      "rmse": 0.8052857397511651,
+      "spearman": 0.3762854618664056
+    },
+    {
+      "chromosomes": [
+        1,
+        7,
+        14
+      ],
+      "complexity": {
+        "features": 10,
+        "slopes": 10
+      },
+      "fit_cpu_s": 0.007141,
+      "fit_wall_s": 0.00713,
+      "model_bytes": 473,
+      "n": 1849,
+      "pearson": 0.41097757714703925,
+      "predict_cpu_s": 0.001137,
+      "predict_wall_s": 0.001133,
+      "rmse": 0.7875392053374557,
+      "spearman": 0.4194239092532488
+    }
+  ],
+  "finished": "2026-12-29T03:29:13+00:00",
+  "hypothesis": "Dinucleotide only ablation",
+  "id": "02a",
+  "program_sha256": "037130fbdd2c68784223abe12e427485a4d1260eb6bc536d9d128bac966effd2",
+  "rss_kib": 106116,
+  "score": 0.38967036929823573,
+  "source_bytes": 2081
+}

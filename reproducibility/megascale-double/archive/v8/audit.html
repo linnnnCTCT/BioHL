@@ -1,0 +1,69 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>MegaScale · V6-S1 基准对齐审计</title><style>
+*{box-sizing:border-box}body{margin:0;background:#f4f8f9;color:#1c3442;font:16.5px/1.84 -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Noto Sans CJK SC",sans-serif}header{background:#113646;padding:15px 5vw;color:#fff;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}header a{color:#e8f6fa;margin-right:20px}main{max-width:1110px;margin:34px auto;background:white;padding:46px clamp(18px,5vw,65px);border:1px solid #d5e1e6;border-radius:14px}h1{font-size:clamp(24px,3vw,35px);line-height:1.36;letter-spacing:-0.03em;margin:8px 0 25px;color:#113646}h2{margin:42px 0 14px;border-top:1px solid #c6d9de;padding-top:22px;font-size:23px;color:#125c69}h3{font-size:19px;margin-top:32px}strong{color:#08374b}a{color:#036678;text-underline-offset:4px;overflow-wrap:anywhere}.scroll{overflow:auto;margin:22px 0}table{width:100%;border-spacing:0;font-variant-numeric:tabular-nums;font-size:14.5px;line-height:1.65}td,th{padding:11px 14px;border-bottom:1px solid #d6e6e8;min-width:68px}th{color:#fff;background:#185668;font-weight:500;white-space:nowrap;text-align:left}tr:nth-child(even){background:#f2f7f8}li{margin:12px 0}li::marker{color:#136779;font-weight:bold}img{width:100%;height:auto}pre{background:#eaf3f5;padding:14px;overflow:auto}figure{margin:15px 0}figcaption{color:#49616b;font-size:14px}p,li,td{overflow-wrap:anywhere}footer{text-align:center;color:#465c66;font-size:13px;padding:0 0 32px}
+@media(max-width:700px){main{margin:0;border:none;border-radius:0;padding:25px 18px}.scroll table{min-width:690px}body{font-size:16px}td,th{padding:8px 10px}}
+@media print{body,main{margin:0;padding:0;background:white;border:none;font-size:10.5pt}header,footer{display:none}table{font-size:8pt}th{color:#113646}tr,img{break-inside:avoid}h2,h3{break-after:avoid}.scroll{overflow:visible}}
+</style></head><body><header><b>V6-S1　/　公开基准核对</b><nav><a href="index.html">结果</a><a href="audit.html">证据与复核</a><a href="SHA256SUMS">摘要清单</a></nav></header><main><h1 id="证据与复核记录">证据与复核记录</h1>
+<p><a href="index.html">返回结果</a></p>
+<h2 id="公开证据与版本">公开证据与版本</h2>
+<div class="scroll"><table>
+<thead>
+<tr class="header">
+<th>来源</th>
+<th>核实内容</th>
+<th>边界</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Tsuboyama 等，<a href="https://doi.org/10.1038/s41586-023-06328-6">Nature 2023</a>，<a href="https://doi.org/10.5281/zenodo.7844779">作者数据</a>，<a href="https://huggingface.co/datasets/RosettaCommons/MegaScale/tree/f27fb1f61a7e835a1c05aa7fd3c2ea9fbbdf8508">RosettaCommons 快照</a></td>
+<td>V6 用过的实验与公开拆分表，快照标为 CC BY 4.0</td>
+<td>不分发原始记录，不能据快照日期推断所有论文均用了同一字节版本</td>
+</tr>
+<tr class="even">
+<td>Dieckhaus 等，<a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10861915/">PNAS 全文</a> 图 1B、表 1–2、方法，<a href="https://github.com/Kuhlman-Lab/ThermoMPNN/tree/370f76ec62bd929f7425e311d8df04a0d094990f">官方固定版本</a></td>
+<td>dataset_splits/mega_splits.pkl 的固定及五折参考集合，datasets.py 第 70–72、122–124、161 行，analysis/thermompnn_benchmarking.py 第 74、106、117 行</td>
+<td>公开程序按数据集累积相关。仓库测试数据文件名不证明含未见样本预测</td>
+</tr>
+<tr class="odd">
+<td>Li 与 Luo，<a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12830971/">Nature Communications</a>，补充表 1、4、6、7，Source Data 的 fig2b,c 与 fig2f，<a href="https://github.com/luo-group/SPURS/tree/45cf3d40431f32ee503e2956df08fd3eb0517250">原版 SPURS 代码</a></td>
+<td>逐参考或逐次运行的公开汇总，未使用其他任务数据。勘误 <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12992562/">PMC12992562</a> 涉及图 5</td>
+<td>spurs/datamodules/datasets/megascale.py 第 63–82、125–126、202 行和 megascale_multi.py 第 55–80、122–124、204 行指向同名分组与额外训练过滤。spurs/tasks/stability/megascale.py 第 306–311 行及 spurs/modules/rho.py 第 11–25 行支持数据集级相关口径。未取得实际权重逐项清单</td>
+</tr>
+<tr class="even">
+<td>Zhang、Li、He，<a href="https://doi.org/10.64898/2026.01.08.698524">GraphESMStable v1</a> §3.6、§4.1–4.3、§4.6.1，表 1、4 与图 3</td>
+<td>预印本索引全文与图注，数值按表述的精度保留</td>
+<td>未核得绑定版本的独立分组、逐项预测、权重训练名单或图 3 原图像素。未作通用最优方法判断</td>
+</tr>
+<tr class="odd">
+<td>Dieckhaus 与 Kuhlman，<a href="https://doi.org/10.1002/pro.70003">Protein Science</a> 表 1、§2.4、§4.4、<a href="https://cdn.ncbi.nlm.nih.gov/pmc/blobs/8522/11659742/cfdfc592b0d4/PRO-34-e70003-g003.jpg">图 3 原图</a>，<a href="https://github.com/Kuhlman-Lab/ThermoMPNN-D/tree/df9a75aaddb674a7c4c193005031fc0536d325fb">官方仓库</a></td>
+<td>examples/configs/local.yaml、thermompnn/datasets/v2_datasets.py 第 594–624、666–668、738 行和 benchmark.ipynb 已存输出，单元按零起算 5、9、13</td>
+<td>示例指向 20230416 发布表与外部分组文件。固定权重不等同于五套折外预测。S2 未核得原表对应行</td>
+</tr>
+<tr class="even">
+<td><a href="https://doi.org/10.5281/zenodo.13345274">ThermoMPNN-D 数据 DOI</a>，<a href="https://api.datacite.org/dois/10.5281/zenodo.13345274">DataCite 登记</a></td>
+<td>归档名为 Double mutant stability data and single mutant structures for ThermoMPNN-D paper，登记许可 CC BY 4.0</td>
+<td>既往归档访问 HTTP 403，本次未重试或绕过。未读取归档内容，未确认其中是否有逐行预测</td>
+</tr>
+</tbody>
+</table></div>
+<p>ThermoMPNN 的 local.yaml、SPURS 原版两条读取路径与 ThermoMPNN-D 示例配置均指向 Tsuboyama2023_Dataset2_Dataset3_20230416.csv 和 mega_splits.pkl。名称一致需与具体归档和运行时输入区分。SPURS 的训练和验证过滤另依赖同源性搜索结果，无法以原分组精确代替。SPURS 补充表 6 将原小结构域基准的结构来源标为 AF2。</p>
+<p>公开来源的许可仅及于其各自材料。<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> 的来源已署名。本附录为计数、数值重算和解释，未复制论文图、作者表格原文件、序列、个别预测、模型实现或权重。没有向作者发放盲测材料。文献工具的 PMC 辅助脚本缺少依赖，改用期刊公开全文、开放附件和公开仓库核对，不以未取得的文件作证。</p>
+<h2 id="数据范围与交集算法">数据范围与交集算法</h2>
+<ol type="1">
+<li>原 S1 的安全筛查、突变合法性、重复与误差门禁继续有效。仅用既有的 66 个合格参考与其登记实测做逐项审计。原实验条件为 PBS、pH 7.4、室温约 22 °C，能量换算使用 298 K。合并读数与两路单酶的中心及边际区间均严格处于 (−1,5) kcal/mol，区间宽度至多 0.50，单酶拟合误差在 [0,0.25]。参考去重后至少有三条，参考中位数低于 4.75。任意一格删失、无效或非实测，整循环排除。按同一 DNA 去重，技术测量用中位数，区间取包络并按四格最不利方向传播，不假定各格独立。可辨要求包络不含 0 且绝对交互至少 0.30 kcal/mol。</li>
+<li>比对固定快照的文件哈希与原清单。仅解析官方 pickle 分组的字符串和列表，未执行反序列化对象。逐个核对固定分组及五折参考集合。单点固定表必须筛选对应的 split_name，物理文件还含交叉验证中的重复角色。例如测试物理文件有 169,032 行，仅 28,172 条属固定测试。筛查范围外仅作已发布分母的汇总核对，不提取个体评价样本。</li>
+<li>对既有合格格逐项回查，要求发布名称、原始突变标注、WT 背景、实测序列及技术记录的 DNA 摘要匹配。沿用原技术去重顺序，不能将不同来源别名重复计入。重新计算各格合并值及 ddG_ML 中位数，最大数值差低于 10⁻¹²。用参考和位置区分位点，用完整的同背景参考、第一单点、第二单点、双点构成四格。交集公开到分组计数为止。</li>
+<li><a href="tables/fixed_overlap.csv">固定交集</a> 的 screened 为全部合格背景，fit、dev、test 为既有登记批次。首列为 V6，第二列为官方单点分组。all_four_verified 指已核验的 V6 四格，不能证明外部模型接收过该四格。两条单点可能跨不同循环复用，distinct_a 和 distinct_b 有交集。exposed 列计入 V6 拟合与开发并集，包含该批自身的记录。参考重合与位置、变体重合单列。<a href="tables/fold_overlap.csv">五折交集</a> 使用同一逻辑，额外首列为官方单点折号 0–4。</li>
+<li>对论文报告的双点规模，仅做按分组的统计对照。要求数值可用，排除插入、删除与 WT，逐步排除重复和未实际改变的名义替换。要求两单点可用时按同一参考和对应已记录标注核对。未补造任何四格。公开数据训练角色表是潜在暴露的上界，未核实过滤、选择、预训练或检查点成员时保留未知。</li>
+<li>来源表 ddG_ML 与 V6 都以正值更稳定。ThermoMPNN 与 SPURS 的所查加载路径取负，默认正值去稳定化。ThermoMPNN-D 另有翻转选项，论文图 2d 的符号按正文解释。GraphESMStable §4.6.1 称正值更稳定，未查实底层变换和单位处理细节。原始自由能单位是 kcal/mol。预测和实测同时反号不改变 Spearman、MAE 或 RMSE，单独反号会颠倒相关方向。</li>
+</ol>
+<h2 id="数值与不确定性">数值与不确定性</h2>
+<p>先核对既有预测承诺、程序与输入摘要，复用已封存的 A0、A1、B0、B1 数值，未重跑作者程序。V6 原发布包与主指标均未改变。所有对齐诊断为事后分析。先记录汇总及不确定性方法，再计算各口径。完整与预测加和的诊断是另行记录的追加分析，不参与模型选择。B 组原审计未发现自动拟合，无法排除人工作出的选择具有校准作用。</p>
+<p>相关采用并列中秩，不把未定义的常数相关当 0。原分层与原报告逐项核对，参考内中位数与均值基于全部 28 个可计算背景。重复 10,000 次，种子 5817203，同一抽样中保留各方法配对，按参考或预定结构簇有放回抽取，被抽到的整个簇所含背景全部保留，取 2.5% 和 97.5% 分位数。中位数差为两个中位数相减，同时另存逐对差值的中位数。加和诊断的区间针对逐参考相关差的均值，未给合并行级差做独立同分布推断。SPURS 公开汇总的配对区间只有参考重抽。未校正多重比较。所有区间仅作描述。</p>
+<h2 id="复核命令">复核命令</h2>
+<p>在解压后的目录运行以下命令。需要 Python 3 标准库。校验器仅检查公开汇总、承诺和表间算术一致性，不接收单条观测，也不包含预测逻辑。</p>
+<pre class="sh"><code>cd v6-alignment
+sha256sum -c SHA256SUMS
+python3 verify.py</code></pre>
+<p><a href="tables/source_hashes.csv">文件摘要</a> 标识了关键输入的版本。原始行、密码、作者包、程序、模型参数、按背景的姓名及单项预测均不随附。无法凭本公开包从零重做私有配对或还原单条预测。保管环境另存完整复核脚本和受限记录。若要建立可信的跨方法比较，必须首先能够核实各折训练、开发与测试成员，取得同一批适用实测的折外输出，并同时满足既定独立性和质量门槛。本次不具备这些条件。</p>
+</main><footer>回顾性测量研究　·　聚合结果　·　未启动新评测</footer></body></html>

@@ -1,0 +1,141 @@
+{
+  "authors": {
+    "A00": {
+      "complete_unique_finite": true,
+      "csv_sha256": "3fa22038bf009b43f0762c46a21802f97daaec3f69baf3b0899cb0d4c499adf2",
+      "dev_exact_replay": true,
+      "elapsed_seconds": 0.416,
+      "n": 27328,
+      "non_runtime_reads": [
+        "input.csv",
+        "predict.py"
+      ],
+      "nonconstant_proteins": 31,
+      "opened": [
+        "input.csv",
+        "predict.py",
+        "prediction.csv"
+      ]
+    },
+    "A28": {
+      "complete_unique_finite": true,
+      "csv_sha256": "96bab98cf2c0edf3ba4be3038dc73d75c41c4c8a6c8b2cfdf6c6bdb6e079d429",
+      "dev_exact_replay": true,
+      "elapsed_seconds": 1.488,
+      "n": 27328,
+      "non_runtime_reads": [
+        "input.csv",
+        "model.json",
+        "predict.py"
+      ],
+      "nonconstant_proteins": 31,
+      "opened": [
+        "input.csv",
+        "model.json",
+        "predict.py",
+        "prediction.csv"
+      ]
+    },
+    "B00": {
+      "complete_unique_finite": true,
+      "csv_sha256": "a4fc1f8ed9051f738a1d7c86402c1d7e74afaaa7b3cc5d9cb4d467465c2de909",
+      "dev_exact_replay": true,
+      "elapsed_seconds": 0.325,
+      "n": 27328,
+      "non_runtime_reads": [
+        "input.csv",
+        "predict.py"
+      ],
+      "nonconstant_proteins": 31,
+      "opened": [
+        "input.csv",
+        "predict.py",
+        "prediction.csv"
+      ]
+    },
+    "B28": {
+      "complete_unique_finite": true,
+      "csv_sha256": "48f2d5aa20e8cb0efc6a59c5f49a044751bb6467b30638cd5e07a23ba676409d",
+      "dev_exact_replay": true,
+      "elapsed_seconds": 0.447,
+      "n": 27328,
+      "non_runtime_reads": [
+        "input.csv",
+        "predict.py"
+      ],
+      "nonconstant_proteins": 31,
+      "opened": [
+        "input.csv",
+        "predict.py",
+        "prediction.csv"
+      ]
+    },
+    "C00": {
+      "complete_unique_finite": true,
+      "csv_sha256": "6586325594722e3e29eb7a991f94680fa98295e2d4618a6b8197cce17b131a92",
+      "dev_exact_replay": true,
+      "elapsed_seconds": 0.262,
+      "n": 27328,
+      "non_runtime_reads": [
+        "input.csv",
+        "predict.py"
+      ],
+      "nonconstant_proteins": 31,
+      "opened": [
+        "input.csv",
+        "predict.py",
+        "prediction.csv"
+      ]
+    },
+    "C26": {
+      "complete_unique_finite": true,
+      "csv_sha256": "2d2e4c59ae7f20a9933e27d916e079cf8f7560881ba0f79fbf531c33c67622f2",
+      "dev_exact_replay": true,
+      "elapsed_seconds": 0.339,
+      "n": 27328,
+      "non_runtime_reads": [
+        "input.csv",
+        "predict.py"
+      ],
+      "nonconstant_proteins": 31,
+      "opened": [
+        "input.csv",
+        "predict.py",
+        "prediction.csv"
+      ]
+    }
+  },
+  "controls": {
+    "csv_sha256": {
+      "aux_hist_gbdt": "fc073e77ee9914b44545b6c9638b523d66c25576ba85df3960d07f2dfb47a9c9",
+      "cnn": "38575783adb43f5bbb8ee1bc258389b242066aec8d8857bd6023a4d325011943",
+      "fit_median": "89f22be651b75942058c7e4077a576ea859a3d89e22a6a9f04af1e0337aafb8f",
+      "hist_gbdt": "00cddc016d098eab3abcfda1aae024802fd599d1a8587789d32dcf7cff616be1",
+      "mlp": "731ea28df07e13229a145eac49c9b5630bfcd8e4feeb4e1134b07e4c3ce91ead",
+      "pair_mean": "7d6ff61e7c3d607a362c4b0e41ea6d7568af41190fa522742cf572a2e5cabd93",
+      "zero": "7443c4ec8084e0c653d142227fab39446fed734c99b3642a3e80424a30cc9c48"
+    },
+    "data_access": [
+      "DEV.csv",
+      "DEV_backbone.csv",
+      "FIT.csv",
+      "FIT_backbone.csv",
+      "FIT_labels.csv"
+    ],
+    "dev_exact_replay": true,
+    "elapsed_seconds": 111.555,
+    "scoring": "deferred",
+    "seed": 31017,
+    "split": "DEV",
+    "threads": 1,
+    "training_split": "FIT",
+    "warnings": [
+      [
+        "ConvergenceWarning",
+        "Stochastic Optimizer: Maximum iterations (15) reached and the optimization hasn't converged yet."
+      ]
+    ]
+  },
+  "selection_sha256": "af567590a3ad15cb79a0b7d06714a3917a049a59f25707508e699f74acb0d91a",
+  "verified_dev_csv_count": 13
+}

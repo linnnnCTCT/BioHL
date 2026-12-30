@@ -1,0 +1,40 @@
+本次只读恢复核验记录。使用已保留的官方 Git 对象。以下为原研究包核查、历史审计核查和 --full 评测复核的标准输出摘录。
+省略打包前的临时文件数量行。最终完整字节清单见根目录 SHA256SUMS。未训练，未执行预测，未重新选择。
+
+Release files 536
+A 101 receipt entries
+B 158 receipt entries
+C 220 receipt entries
+D 280 receipt entries
+E 316 receipt entries
+Numbered models 46 locked fits including controls 64 DEV prediction files 72 records each 1315
+Frozen AM-retro-1.0.0 overall 46 mechanism 41
+OK. Aggregate files 19 DEV candidates 46 historical models 10 paired comparisons 17
+OK  fit 24979 public IDs x 8 original prediction columns
+OK  dev 1315 public IDs x 134 original prediction columns
+OK  test 1438 public IDs x 14 original prediction columns
+OK  supplementary prior FIT, 2 columns, no separate historical file commitment
+OK  original DEV and TEST prediction digests, model seals, FIT reference digests
+OK  fit 24979 frozen input and label digests
+OK  dev 1315 frozen input and label digests
+OK  test 1438 frozen input and label digests
+OK  V7 prior and feedback manifests, AM input-kit manifest
+OK  fit 8 score vectors, maximum |difference| 0
+OK  dev 134 score vectors, maximum |difference| 0
+   V7_A00 MAE 1.431855619
+   V7_A30 MAE 0.169093352
+   V7_B00 MAE 0.967640656
+   V7_B29 MAE 0.690074333
+   AM_41 MAE 0.253675249
+   AM_46 MAE 0.217072239
+   AM_Compact88 MAE 0.384459790
+   AM_K88 MAE 0.887294772
+   AM_K88_ref MAE 0.832211466
+   AM_Rich88 MAE 0.326748386
+   AM_V75 MAE 1.023172564
+   AM_V75_ref MAE 1.014221566
+   AM_V88 MAE 1.011416805
+   AM_V88_ref MAE 1.010384556
+OK  test 14 score vectors, maximum |difference| 0
+OK  13 supplementary DEV diagnostic vectors, 4 historical anchors, maximum metric |difference| 0
+OK  original V7 uncertainty, AM overall, paired, matching, structure and series tables

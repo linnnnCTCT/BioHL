@@ -1,0 +1,74 @@
+{
+  "S": 0.4132155944915244,
+  "code": {
+    "PROTOCOL.md": "dd4f6fce2992658f4b1064de656fe971ce94f6dd0868a69d4bbe94852128871f",
+    "data-lock.json": "bcf5e94dbbb75b189b9ceb9e6292b1409635096e8d39cfc963f906405fe816e3",
+    "features.py": "8336979ab994bf0bf6d9e36b719319f55493b586b914e03a85dd9c3e0b73e274",
+    "learn.py": "e2be4353eed2467492b9fbe18c73329ac1e4c63880228d8723d2b27d9cc94d22",
+    "metrics.py": "ce5a9ba6cdfc6a66be0a65918307de5a8ded41dbd04c686fc36281d2e41af3d8",
+    "rounds/r05.py": "1d0f678942a0833b6a0b8ec8ad93f98dc29444acea4f4de9bae41d943b466cdc",
+    "search.py": "1a73dbd8ed79f1aee3027c862e6afd655065342b10065b03b358cd62c406264d"
+  },
+  "cv": {
+    "pearson": 0.39023669200432076,
+    "rho": 0.3823304915389631,
+    "rmse": 0.7821458773823506
+  },
+  "dev": {
+    "pearson": 0.43792625171801836,
+    "rho": 0.4441006974440857,
+    "rmse": 0.7765310354010082
+  },
+  "finished": "2026-12-29T03:31:31+00:00",
+  "folds": [
+    {
+      "pearson": 0.381865404783347,
+      "rho": 0.3720549998686898,
+      "rmse": 0.777260042597502
+    },
+    {
+      "pearson": 0.4083926329690265,
+      "rho": 0.39151596660919785,
+      "rmse": 0.7689435403554773
+    },
+    {
+      "pearson": 0.3804520382605888,
+      "rho": 0.3834205081390015,
+      "rmse": 0.8002340491940724
+    }
+  ],
+  "id": "05b",
+  "nbytes": 894,
+  "ncols": 89,
+  "peak_kib": 157948,
+  "resources": {
+    "cv_fit_predict": {
+      "cpu": 0.039867859999999755,
+      "wall": 0.0403481220000117
+    },
+    "dev_features": {
+      "cpu": 0.05910674599999988,
+      "wall": 0.05910163699996929
+    },
+    "fit": {
+      "cpu": 0.013266674000000034,
+      "wall": 0.013263948999963304
+    },
+    "predict": {
+      "cpu": 0.00022692699999993238,
+      "wall": 0.0002268320000098356
+    },
+    "train_features": {
+      "cpu": 0.37434636200000004,
+      "wall": 0.376199607999979
+    }
+  },
+  "scalars": 90,
+  "spec": {
+    "alpha": 100,
+    "blocks": "word2 word3 patch5 gc_spline gc_tri:2200",
+    "fit": "ridge",
+    "idea": "Saturating GC gate on trinucleotides"
+  },
+  "started": "2026-12-29T03:31:30+00:00"
+}

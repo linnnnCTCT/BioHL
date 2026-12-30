@@ -1,0 +1,99 @@
+{
+  "began": "2026-12-29T03:31:57+00:00",
+  "cv": 0.41221332995786625,
+  "dev": 0.47482338556321546,
+  "elapsed_s": 420.55,
+  "evaluations": [
+    {
+      "chromosomes": [
+        3,
+        5
+      ],
+      "complexity": {
+        "features": 40,
+        "landmarks": 300,
+        "slopes": 340
+      },
+      "fit_cpu_s": 0.280472,
+      "fit_wall_s": 0.280848,
+      "model_bytes": 822571,
+      "n": 2845,
+      "pearson": 0.40742084983929333,
+      "predict_cpu_s": 0.135438,
+      "predict_wall_s": 0.135513,
+      "rmse": 0.7681755615274101,
+      "spearman": 0.39639320288711993
+    },
+    {
+      "chromosomes": [
+        2,
+        4,
+        11
+      ],
+      "complexity": {
+        "features": 40,
+        "landmarks": 300,
+        "slopes": 340
+      },
+      "fit_cpu_s": 0.226197,
+      "fit_wall_s": 0.226261,
+      "model_bytes": 822571,
+      "n": 2647,
+      "pearson": 0.4355467906363269,
+      "predict_cpu_s": 0.091589,
+      "predict_wall_s": 0.091578,
+      "rmse": 0.7582112351976008,
+      "spearman": 0.4291768658546785
+    },
+    {
+      "chromosomes": [
+        9,
+        10,
+        12,
+        15
+      ],
+      "complexity": {
+        "features": 40,
+        "landmarks": 300,
+        "slopes": 340
+      },
+      "fit_cpu_s": 0.220374,
+      "fit_wall_s": 0.220426,
+      "model_bytes": 822571,
+      "n": 2855,
+      "pearson": 0.40184617239486564,
+      "predict_cpu_s": 0.104628,
+      "predict_wall_s": 0.104669,
+      "rmse": 0.7927171063292904,
+      "spearman": 0.41106992113180035
+    },
+    {
+      "chromosomes": [
+        1,
+        7,
+        14
+      ],
+      "complexity": {
+        "features": 40,
+        "landmarks": 300,
+        "slopes": 340
+      },
+      "fit_cpu_s": 0.35331,
+      "fit_wall_s": 0.353488,
+      "model_bytes": 822571,
+      "n": 1849,
+      "pearson": 0.47051100144066715,
+      "predict_cpu_s": 0.066269,
+      "predict_wall_s": 0.066252,
+      "rmse": 0.7622398498850039,
+      "spearman": 0.47482338556321546
+    }
+  ],
+  "finished": "2026-12-29T03:32:00+00:00",
+  "hypothesis": "Additive intersection kernel on shifted clipped values",
+  "id": "11c",
+  "program_sha256": "034bab7231e3640a004dd93afb10a29aac5579ed44956a94590596703bdeff67",
+  "rss_kib": 247904,
+  "score": 0.43308334849298263,
+  "source_bytes": 15680
+}

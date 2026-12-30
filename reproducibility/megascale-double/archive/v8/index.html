@@ -1,0 +1,474 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>MegaScale · V6-S1 基准对齐审计</title><style>
+*{box-sizing:border-box}body{margin:0;background:#f4f8f9;color:#1c3442;font:16.5px/1.84 -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Noto Sans CJK SC",sans-serif}header{background:#113646;padding:15px 5vw;color:#fff;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}header a{color:#e8f6fa;margin-right:20px}main{max-width:1110px;margin:34px auto;background:white;padding:46px clamp(18px,5vw,65px);border:1px solid #d5e1e6;border-radius:14px}h1{font-size:clamp(24px,3vw,35px);line-height:1.36;letter-spacing:-0.03em;margin:8px 0 25px;color:#113646}h2{margin:42px 0 14px;border-top:1px solid #c6d9de;padding-top:22px;font-size:23px;color:#125c69}h3{font-size:19px;margin-top:32px}strong{color:#08374b}a{color:#036678;text-underline-offset:4px;overflow-wrap:anywhere}.scroll{overflow:auto;margin:22px 0}table{width:100%;border-spacing:0;font-variant-numeric:tabular-nums;font-size:14.5px;line-height:1.65}td,th{padding:11px 14px;border-bottom:1px solid #d6e6e8;min-width:68px}th{color:#fff;background:#185668;font-weight:500;white-space:nowrap;text-align:left}tr:nth-child(even){background:#f2f7f8}li{margin:12px 0}li::marker{color:#136779;font-weight:bold}img{width:100%;height:auto}pre{background:#eaf3f5;padding:14px;overflow:auto}figure{margin:15px 0}figcaption{color:#49616b;font-size:14px}p,li,td{overflow-wrap:anywhere}footer{text-align:center;color:#465c66;font-size:13px;padding:0 0 32px}
+@media(max-width:700px){main{margin:0;border:none;border-radius:0;padding:25px 18px}.scroll table{min-width:690px}body{font-size:16px}td,th{padding:8px 10px}}
+@media print{body,main{margin:0;padding:0;background:white;border:none;font-size:10.5pt}header,footer{display:none}table{font-size:8pt}th{color:#113646}tr,img{break-inside:avoid}h2,h3{break-after:avoid}.scroll{overflow:visible}}
+</style></head><body><header><b>V6-S1　/　公开基准核对</b><nav><a href="index.html">结果</a><a href="audit.html">证据与复核</a><a href="SHA256SUMS">摘要清单</a></nav></header><main><h1 id="megascale-上的-v6-s1-与公开基准能否直接比较">MegaScale 上的 V6-S1 与公开基准能否直接比较</h1>
+<p><strong>单点和双点均未通过同样本盲测门槛。</strong> V6-S1 与 ThermoMPNN、SPURS 的固定单点测试各有 28 个参考背景，只重叠 1 个。这个背景已在 V6 拟合阶段出现，因此按双方都未见过背景的要求，可比背景为 <strong>0</strong>。GraphESMStable 报告相同规模，独立分组清单未核实。双点论文另有固定消融、五折和 cDNA2 三种评测，未取得能与封存记录逐项对应的未见样本预测。</p>
+<p>这份附录区分了三类证据。第一类是论文原表、图和作者公开汇总。第二类是同样本配对，<strong>V6 与论文之间无可报告的分差</strong>。第三类是 V6 原预测的重新汇总与加和诊断。所有计算仅涉及既有实验，未运行新作者程序或外部模型，未改动原版 V6。</p>
+<p><img src="alignment.png" alt="固定分组交集及 V6 内部计分诊断" /></p>
+<h2 id="1-已核实的单点结果">1　已核实的单点结果</h2>
+<p>Spearman 相关可以先在每个参考内部计算，再取中位数或算术平均，也可以合并所有测量计算一次。三者回答不同的问题。以下数值保留各来源口径。</p>
+<div class="scroll"><table>
+<thead>
+<tr class="header">
+<th>证据与定位</th>
+<th>方法</th>
+<th style="text-align: right;">单点 ΔΔG 的 Spearman</th>
+<th>复核程度</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><a href="https://doi.org/10.64898/2026.01.08.698524">GraphESMStable v1</a> §4.2.1 表 1</td>
+<td>GraphESMStable / SPURS / ThermoMPNN</td>
+<td style="text-align: right;">0.84 / 0.83 / 0.77</td>
+<td>论文所称中位数。未核实逐项预测与分片</td>
+</tr>
+<tr class="even">
+<td><a href="https://doi.org/10.1038/s41467-025-67609-4">Li 与 Luo</a> 图 2b、源表 fig2b,c</td>
+<td>SPURS / ThermoMPNN</td>
+<td style="text-align: right;">0.82655 / 0.76525</td>
+<td>从 28 对背景汇总重算中位数</td>
+</tr>
+<tr class="odd">
+<td>同一源表，本次重算</td>
+<td>SPURS / ThermoMPNN</td>
+<td style="text-align: right;">0.79687 / 0.76300</td>
+<td>逐背景算术均值</td>
+</tr>
+<tr class="even">
+<td>同一论文图 2d、补充表 1</td>
+<td>SPURS / ThermoMPNN</td>
+<td style="text-align: right;">0.74 / 0.72</td>
+<td>数据集级，公开实现按数据集合并观测</td>
+</tr>
+<tr class="odd">
+<td><a href="https://doi.org/10.1073/pnas.2314853121">Dieckhaus 等，PNAS</a> 表 1、表 2</td>
+<td>ThermoMPNN</td>
+<td style="text-align: right;">0.725 ± 0.003 / 0.73</td>
+<td>前者为三次训练的汇总，后者为方法比较表</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>可复核的一项论文内比较。</strong> SPURS 图 2b,c 源表中 28 个参考全部匹配 ThermoMPNN 官方测试名单。SPURS 在 24 个背景上更高。两组中位数之差为 +0.06130，按背景成对重抽的 95% 描述区间为 [0.0161, 0.0783]。逐对差值再取中位数为 +0.03035。源表提供的是各背景已汇总的相关，无法抽出个别位置再计算。此处没有这 28 个参考的独立结构簇保证。PNAS 表 1 还报告 RMSE 0.708 ± 0.007 kcal/mol、Pearson 0.754 ± 0.004，表 2 为 0.71 和 0.75。SPURS 补充方法记载其在过滤后训练集重训了 ThermoMPNN。</p>
+<p><strong>为何论文写 28,312，而代码常见 28,172。</strong> 对照 ThermoMPNN 官方分组和固定发布快照，三批总记录恰好等于 SPURS 补充表 6 的计数。测试分组内含 140 条 WT 参考测量，因此可识别的真正单点替换有 28,172 个。两套公开单点读取代码均将 WT 单列。尚不能逐项核实 GraphESMStable 实际评分时的行数。</p>
+<div class="scroll"><table>
+<thead>
+<tr class="header">
+<th>官方分组</th>
+<th style="text-align: right;">参考数</th>
+<th style="text-align: right;">名义观察，含 WT</th>
+<th style="text-align: right;">WT 行</th>
+<th style="text-align: right;">单点替换</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>训练</td>
+<td style="text-align: right;">239</td>
+<td style="text-align: right;">216,919</td>
+<td style="text-align: right;">1,188</td>
+<td style="text-align: right;">215,731</td>
+</tr>
+<tr class="even">
+<td>验证</td>
+<td style="text-align: right;">31</td>
+<td style="text-align: right;">27,481</td>
+<td style="text-align: right;">153</td>
+<td style="text-align: right;">27,328</td>
+</tr>
+<tr class="odd">
+<td>测试</td>
+<td style="text-align: right;">28</td>
+<td style="text-align: right;">28,312</td>
+<td style="text-align: right;">140</td>
+<td style="text-align: right;">28,172</td>
+</tr>
+<tr class="even">
+<td>合计</td>
+<td style="text-align: right;">298</td>
+<td style="text-align: right;">272,712</td>
+<td style="text-align: right;">1,481</td>
+<td style="text-align: right;">271,231</td>
+</tr>
+</tbody>
+</table></div>
+<p>PNAS 图 1B 和方法给出 272,712，按 MMseqs2 的 25% 序列同一性划分。SPURS 正文和 GraphESMStable §4.1.1 使用约 272,721，与补充表 6 的合计差 9 条。保留此差异。SPURS 另报过滤后训练 203,789 条、212 个背景，验证 26,548 条、29 个背景。源表核实了固定测试参考，但未核实每个权重的过滤名单。GraphESMStable §4.1.4 称训练与测试及泛化集间序列同源性低于 25%，优先用实验结构，缺失时用 AlphaFold2。仅凭总数和相似方法无法认定它沿用了逐项相同的测试集。</p>
+<p><a href="tables/published_split_counts.csv">固定计数</a> · <a href="tables/spurs_source_summary.csv">SPURS 重算</a> · <a href="tables/spurs_paired.csv">论文内配对</a></p>
+<h2 id="2-双点总变化与非加和量要分开读">2　双点总变化与非加和量要分开读</h2>
+<p>本文记单点为 D1，双点总变化为 D2。设 G 为展开自由能，S1 定义 D(X) = G(X) − G(0)，正值表示更稳定，单位 kcal/mol。完整实测非加和量为 <strong>I = D(AB) − D(A) − D(B) = G(AB) − G(A) − G(B) + G(0)</strong>。预测 I 仅由本方法三份预测按同式得到。单点实测相加只在测量诊断中使用。原始发布表 ddG_ML 的基准与 S1 显式 WT 去重中位基准略有不同，见第 4 节。</p>
+<h3 id="graphesmstable-与-spurs">GraphESMStable 与 SPURS</h3>
+<ul>
+<li><a href="https://www.biorxiv.org/content/10.64898/2026.01.08.698524v1.full.pdf#page=13">GraphESMStable v1 表 4、图 3，第 13 页</a> 给出 GraphESMStable、SPURS 的 D2 相关约 0.60、0.58。表 4 写作平均值和标准差，实际显示近似值，未给出可复核的离散度。表中加和 ThermoMPNN 约 0.44，图 3 中泛称的加和模型约 0.52，两个标注不能互换。</li>
+<li>图 3 的 <strong>Epistatic Term SP</strong> 约为 <strong>0.35、0.30</strong>。本次只核对到索引 PDF 的图表解析与图注。出版页 PDF 直接访问返回 HTTP 429，未能逐像素复核。按近似读图记录，数值精度和分组均未独立确认。图注称为学习到的交互项，未核实对应实测四格清单、删失、配对误差或加权方法。不能将约 0.35 与 V6 的 0.352 作等效检验。</li>
+<li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12830971/">SPURS 图 2f、补充表 4、7</a> 以 D2 评分。训练、验证、测试依次为 122,278 / 10,672 / 22,081 条，116 / 17 / 20 个背景。SPURS 0.59、SPURS 加和 0.52、ThermoMPNN 加和 0.45。图 2f 源表重算 SPURS 的 10 次平均为 0.58820，样本标准差 0.00157。该离散度只反映不同运行，不能代表独立蛋白的不确定性。该表没有提供可与 S1 配对的四格 I 预测。</li>
+</ul>
+<h3 id="dieckhaus-与-kuhlman">Dieckhaus 与 Kuhlman</h3>
+<p><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11659742/">Protein Science 正文</a> §2.3、§2.4 和 §4.4 描述了多种评测。为防止同一数字对应不同含义，下表分别列示。</p>
+<div class="scroll"><table>
+<thead>
+<tr class="header">
+<th>评测</th>
+<th>数据规模</th>
+<th>D2 的 Spearman 与证据</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>表 1 固定消融</td>
+<td>测试 18,574 条，20 个参考</td>
+<td>最终集成 0.55，Pearson 0.54，RMSE 1.07 kcal/mol。无数据增强时 0.49 ± 0.01</td>
+</tr>
+<tr class="even">
+<td>图 3a 无星号，五折</td>
+<td>双点有配套单点，127,476 条，153 个参考</td>
+<td>原图目读，交互版约 0.54，加和版约 0.58。折间合并方式和完整折外预测未核实</td>
+</tr>
+<tr class="odd">
+<td>图 3a 星号，cDNA2</td>
+<td>另行重训，22,913 条，18 个参考</td>
+<td>交互版约 0.55，加和版约 0.59。正文 §2.4 在匹配划分讨论中亦给出 0.55 与 0.59</td>
+</tr>
+<tr class="even">
+<td>表 1、图 3b，PTMUL-D</td>
+<td>536 条，83 个参考</td>
+<td>最终集成 0.59，Pearson 0.57，RMSE 1.95 kcal/mol。不能由这组 D2 判定四格交互外部复现</td>
+</tr>
+</tbody>
+</table></div>
+<p>固定消融先排除与 PTMUL 序列相似性超过 25% 的同源项，取有定义的 ddG_ML 并去重。训练与验证分别为 85,253 / 10,282 条，90 / 17 个参考。另一个问题是图 2d 里实测双点与实测单点和的相关 0.81，平均交互 −0.9 kcal/mol，采用正值去稳定化方向。0.81 是两组实测量的相关。</p>
+<p><strong>专门检验 I 的是补充表 S2。</strong> §2.4 引述 FoldX 和 MAESTRO 的交互 Spearman 为 0.25、0.24。已定位 <a href="https://onlinelibrary.wiley.com/doi/10.1002/pro.70003">出版者补充材料</a> Tables S1–S3，下载返回 HTTP 403，PMC 附件也未得到可读的 PDF。因此 ThermoMPNN-D 的 S2 交互值留空。表 1 的 0.55、0.59 分属两个总变化测试集。图 3 的加和与交互模型也按总变化评分。</p>
+<p><a href="tables/literature.csv">按表图登记的论文数值</a> · <a href="tables/spurs_seeds.csv">SPURS 运行汇总</a></p>
+<h2 id="3-从官方名单到共同盲测">3　从官方名单到共同盲测</h2>
+<h3 id="背景位置和四格">背景、位置和四格</h3>
+<p>用官方固定分组映射既有核准测量。对 66 个通过原门禁中安全和测量质量筛选的背景，已回核 95,696 个去重测量格，其中 WT 66 个、单点 58,405 个、双点 37,225 个。与固定单点表逐项核对来源、背景、实际替换、实验序列、DNA 摘要和数值，58,405 个均有精确匹配。双点通过原始发布表复核。以下“双点”列仅表示同一官方单点分组对应背景下 S1 持有的实测四格。它给出了可能覆盖的上限，具体论文使用了其中多少尚待逐项清单证实。</p>
+<div class="scroll"><table>
+<thead>
+<tr class="header">
+<th>S1 批次</th>
+<th>官方固定分组</th>
+<th style="text-align: right;">背景</th>
+<th style="text-align: right;">位置</th>
+<th style="text-align: right;">单点</th>
+<th style="text-align: right;">其中组成单点</th>
+<th style="text-align: right;">位置对块</th>
+<th style="text-align: right;">实测双点</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>拟合</td>
+<td>训练</td>
+<td style="text-align: right;">39</td>
+<td style="text-align: right;">1,844</td>
+<td style="text-align: right;">6,186</td>
+<td style="text-align: right;">1,184</td>
+<td style="text-align: right;">46</td>
+<td style="text-align: right;">8,986</td>
+</tr>
+<tr class="even">
+<td>拟合</td>
+<td>验证</td>
+<td style="text-align: right;">5</td>
+<td style="text-align: right;">249</td>
+<td style="text-align: right;">733</td>
+<td style="text-align: right;">89</td>
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">530</td>
+</tr>
+<tr class="odd">
+<td>拟合</td>
+<td>测试</td>
+<td style="text-align: right;">4</td>
+<td style="text-align: right;">201</td>
+<td style="text-align: right;">622</td>
+<td style="text-align: right;">110</td>
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">657</td>
+</tr>
+<tr class="even">
+<td>开发</td>
+<td>训练</td>
+<td style="text-align: right;">23</td>
+<td style="text-align: right;">63</td>
+<td style="text-align: right;">1,024</td>
+<td style="text-align: right;">1,005</td>
+<td style="text-align: right;">44</td>
+<td style="text-align: right;">9,677</td>
+</tr>
+<tr class="odd">
+<td>开发</td>
+<td>验证</td>
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">7</td>
+<td style="text-align: right;">128</td>
+<td style="text-align: right;">128</td>
+<td style="text-align: right;">4</td>
+<td style="text-align: right;">1,200</td>
+</tr>
+<tr class="even">
+<td>开发</td>
+<td>测试</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">37</td>
+<td style="text-align: right;">37</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">233</td>
+</tr>
+<tr class="odd">
+<td>测试</td>
+<td>训练</td>
+<td style="text-align: right;">23</td>
+<td style="text-align: right;">65</td>
+<td style="text-align: right;">1,002</td>
+<td style="text-align: right;">979</td>
+<td style="text-align: right;">48</td>
+<td style="text-align: right;">9,236</td>
+</tr>
+<tr class="even">
+<td>测试</td>
+<td>验证</td>
+<td style="text-align: right;">4</td>
+<td style="text-align: right;">10</td>
+<td style="text-align: right;">166</td>
+<td style="text-align: right;">166</td>
+<td style="text-align: right;">5</td>
+<td style="text-align: right;">1,212</td>
+</tr>
+<tr class="odd">
+<td>测试</td>
+<td>测试</td>
+<td style="text-align: right;"><strong>1</strong></td>
+<td style="text-align: right;"><strong>3</strong></td>
+<td style="text-align: right;"><strong>57</strong></td>
+<td style="text-align: right;"><strong>56</strong></td>
+<td style="text-align: right;"><strong>3</strong></td>
+<td style="text-align: right;"><strong>1,006</strong></td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>S1 测试共 28 个背景、78 个位置、1,225 条单点和 11,454 个完整循环。各项与本次拟合、开发中对应的变体、组成单点、背景内位置和位置对交集均为 0。所有测试背景在拟合阶段出现过，21 个已有其他位置对的双点。WT 只作为实验基准，未将其能量提供给推理程序。</li>
+<li>官方测试与 S1 测试仅重叠 57/1,225 条单点，占 4.65%，也只占官方 28,172 个真替换的 0.20%。该交集内四格用到 1 个 WT、第一位置 37 个独特单点、第二位置 37 个独特单点，两者并集 56 个，以及 1,006 个双点。构成 3 块的循环复用单点和参考，不能充当 1,006 个独立背景。S1 拟合与开发已见官方测试分组中的 622 + 37 条单点。</li>
+<li>反向检查发现，S1 测试所需的 1,201 条组成单点中，979 条位于官方训练分组，166 条位于其验证分组。已有 9,236 个测试循环的两个组成单点都在官方训练表。训练表可见性不足以断言某一权重确实用过某项，但已经不足以将权重视为干净盲测。SPURS 的额外训练过滤、GraphESMStable 的版本与最终清单、各双点模型的筛选和权重成员均未逐行核实。</li>
+<li>即便回到全部 66 个背景，官方固定测试中也只有 5 个，覆盖 5,060 个合格单点、8 块及 1,977 个合格循环。其中仅 1 个背景从未进入 V6 拟合或开发。A0、B0 在标签反馈前冻结，但其开发输入允许出现已登记背景，且连续四版本比较不能把后续已见背景重新标成未见。</li>
+</ul>
+<h3 id="双点分母为何不同">双点分母为何不同</h3>
+<p>在已有发布快照中，按 ThermoMPNN 参考分组做汇总核对。只数 ddG_ML 有效的两处标注，逐步核对重复和退化记录。各列是分母敏感性诊断。</p>
+<div class="scroll"><table>
+<thead>
+<tr class="header">
+<th>官方参考分组</th>
+<th style="text-align: right;">双点标注行</th>
+<th style="text-align: right;">按背景与标注去重</th>
+<th style="text-align: right;">只检查第一处有改变</th>
+<th style="text-align: right;">两处都有改变</th>
+<th style="text-align: right;">再要求两个单点均有值</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>训练</td>
+<td style="text-align: right;">125,511</td>
+<td style="text-align: right;">122,208</td>
+<td style="text-align: right;">115,501</td>
+<td style="text-align: right;">109,280</td>
+<td style="text-align: right;">100,849</td>
+</tr>
+<tr class="even">
+<td>验证</td>
+<td style="text-align: right;">11,459</td>
+<td style="text-align: right;">11,454</td>
+<td style="text-align: right;">10,836</td>
+<td style="text-align: right;">10,282</td>
+<td style="text-align: right;">9,704</td>
+</tr>
+<tr class="odd">
+<td>测试</td>
+<td style="text-align: right;">22,081</td>
+<td style="text-align: right;">20,851</td>
+<td style="text-align: right;">19,671</td>
+<td style="text-align: right;">18,574</td>
+<td style="text-align: right;">16,923</td>
+</tr>
+</tbody>
+</table></div>
+<p>这解释了若干<strong>计数吻合</strong>。22,081 与 SPURS 补充表 7 测试规模相同，未过滤训练、验证规模与其不同。18,574 和 10,282 与 ThermoMPNN-D 表 1 测试、验证规模相同，训练未复原排除同源项后的清单。最后一列合计 127,476，涉及 153 个背景，与图 3a 五折口径吻合。列末只检查发布的两个单点可用性，尚未施加 S1 的完整 WT 与测量区间要求。三种吻合均不能认证具体训练成员或折外预测。</p>
+<p><strong>代码与论文存在可见差异。</strong> ThermoMPNN-D 仓库的公开数据读取文件第 604–614 行用 Python 列表间的逻辑或，首个非空列表会被直接采用。因此示例可保留第二处未实际改变的记录。本次聚合核对的 19,671 比 18,574 多 1,097。仓库 benchmark.ipynb 已保存输出为单点 28,172 条，相关 0.71865，双点 19,671 条，加和 0.52995，交互模型 0.55707。这是示例的 D2 相关。未从示例获得论文原始逐项预测，无法认定论文当时执行了同一版本。</p>
+<p><strong>五折仍需逐折核实。</strong> ThermoMPNN 官方单点五折的测试背景数为 51、59、63、63、62，正好覆盖 298 个背景各一次。若沿用它们映射，S1 测试分别落入 10、7、3、5、3 个背景和 4,285、3,631、1,359、1,644、535 个循环。这只是单点名单投影。无法认证双点论文实际折号、cDNA2 对应记录或逐折预测，不能用一套固定或集成权重回评全部五折。</p>
+<p><a href="tables/fixed_overlap.csv">固定分组与四格角色</a> · <a href="tables/fold_overlap.csv">五折覆盖矩阵</a> · <a href="tables/double_counts.csv">双点计数</a> · <a href="tables/split_sizes.csv">官方分组规模</a></p>
+<h2 id="4-v6-s1-冻结预测的同口径重算">4　V6-S1 冻结预测的同口径重算</h2>
+<p>仅对 V6 已冻结的测试结果做数值重算。A 是允许传统非神经拟合的组，B 是不允许任务标签自动拟合的机制假说组。0 表示反馈前先验，1 表示冻结终版。以下采用原 S1 实测标签，逐参考中位数后的方括号是按 17 个预定结构簇重抽的 95% 描述区间。原分层列在每个位置或位置对内算相关，先在参考内等权再对 28 个参考等权。</p>
+<div class="scroll"><table>
+<thead>
+<tr class="header">
+<th>终点</th>
+<th>方法</th>
+<th style="text-align: right;">合并 Spearman</th>
+<th style="text-align: right;">逐参考中位数及簇区间</th>
+<th style="text-align: right;">逐参考均值</th>
+<th style="text-align: right;">原分层 Spearman</th>
+<th style="text-align: right;">原分层 MAE</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>D1</td>
+<td>A0</td>
+<td style="text-align: right;">0.281</td>
+<td style="text-align: right;">0.356 [0.239, 0.429]</td>
+<td style="text-align: right;">0.338</td>
+<td style="text-align: right;">0.402</td>
+<td style="text-align: right;">0.936</td>
+</tr>
+<tr class="even">
+<td>D1</td>
+<td>A1</td>
+<td style="text-align: right;">0.261</td>
+<td style="text-align: right;">0.457 [0.335, 0.544]</td>
+<td style="text-align: right;">0.417</td>
+<td style="text-align: right;">0.461</td>
+<td style="text-align: right;">0.887</td>
+</tr>
+<tr class="odd">
+<td>D1</td>
+<td>B0</td>
+<td style="text-align: right;">0.139</td>
+<td style="text-align: right;">0.200 [0.128, 0.330]</td>
+<td style="text-align: right;">0.242</td>
+<td style="text-align: right;">0.275</td>
+<td style="text-align: right;">1.472</td>
+</tr>
+<tr class="even">
+<td>D1</td>
+<td>B1</td>
+<td style="text-align: right;">0.279</td>
+<td style="text-align: right;">0.355 [0.304, 0.516]</td>
+<td style="text-align: right;">0.374</td>
+<td style="text-align: right;">0.398</td>
+<td style="text-align: right;">0.745</td>
+</tr>
+<tr class="odd">
+<td>D2</td>
+<td>A0</td>
+<td style="text-align: right;">0.286</td>
+<td style="text-align: right;">0.435 [0.140, 0.563]</td>
+<td style="text-align: right;">0.352</td>
+<td style="text-align: right;">0.370</td>
+<td style="text-align: right;">0.939</td>
+</tr>
+<tr class="even">
+<td>D2</td>
+<td>A1</td>
+<td style="text-align: right;">0.146</td>
+<td style="text-align: right;">0.475 [0.339, 0.543]</td>
+<td style="text-align: right;">0.400</td>
+<td style="text-align: right;">0.423</td>
+<td style="text-align: right;">0.934</td>
+</tr>
+<tr class="odd">
+<td>D2</td>
+<td>B0</td>
+<td style="text-align: right;">0.068</td>
+<td style="text-align: right;">0.139 [0.082, 0.346]</td>
+<td style="text-align: right;">0.199</td>
+<td style="text-align: right;">0.230</td>
+<td style="text-align: right;">1.754</td>
+</tr>
+<tr class="even">
+<td>D2</td>
+<td>B1</td>
+<td style="text-align: right;">0.218</td>
+<td style="text-align: right;">0.335 [0.211, 0.437]</td>
+<td style="text-align: right;">0.268</td>
+<td style="text-align: right;">0.280</td>
+<td style="text-align: right;">0.788</td>
+</tr>
+<tr class="odd">
+<td>I</td>
+<td>A0</td>
+<td style="text-align: right;">0.234</td>
+<td style="text-align: right;">0.292 [0.174, 0.435]</td>
+<td style="text-align: right;">0.293</td>
+<td style="text-align: right;">0.308</td>
+<td style="text-align: right;">0.945</td>
+</tr>
+<tr class="even">
+<td>I</td>
+<td>A1</td>
+<td style="text-align: right;">0.231</td>
+<td style="text-align: right;">0.352 [0.215, 0.391]</td>
+<td style="text-align: right;">0.301</td>
+<td style="text-align: right;">0.313</td>
+<td style="text-align: right;">0.843</td>
+</tr>
+<tr class="odd">
+<td>I</td>
+<td>B0</td>
+<td style="text-align: right;">0.235</td>
+<td style="text-align: right;">0.297 [0.234, 0.397]</td>
+<td style="text-align: right;">0.259</td>
+<td style="text-align: right;">0.252</td>
+<td style="text-align: right;">1.025</td>
+</tr>
+<tr class="even">
+<td>I</td>
+<td>B1</td>
+<td style="text-align: right;">0.298</td>
+<td style="text-align: right;">0.307 [0.175, 0.503]</td>
+<td style="text-align: right;">0.326</td>
+<td style="text-align: right;">0.352</td>
+<td style="text-align: right;">0.846</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>口径能改变排序。</strong> I 的原分层相关 B1 较高，逐参考中位数 A1 较高。A1 减 B1 的中位数差为 +0.045，簇区间 [−0.137, 0.134]。D2 的逐参考中位数差为 +0.139 [0.020, 0.214]，但合并所有观测后，A1 为 0.146，B1 为 0.218。合并计算引入背景间均值与观测数量的影响，逐参考中位数也保留同背景不同块的差异，原分层相关只比较同一块内的排序。</p>
+<p><strong>改用发布表基准。</strong> S1 与去重后的 ddG_ML 间的偏移在每个背景内近似恒定，最大绝对偏移 0.06944 kcal/mol，背景内偏移极差小于 4×10⁻¹⁵。改用发布值时每背景的相关中位数不变。合并计分下，A1 / B1 的 D1 相关为 0.262 / 0.279，D2 为 0.149 / 0.220，I 为 0.230 / 0.298。该敏感性核对沿用同一批去重记录，未复原论文的重复加权。</p>
+<p><a href="tables/frozen_rescore.csv">两套标签的完整数值、Pearson、RMSE 及区间</a> · <a href="tables/paired_v6.csv">配对差</a> · <a href="tables/label_consistency.csv">基准一致性</a></p>
+<h2 id="5-加入交互项后能否更好地预测-d2">5　加入交互项后，能否更好地预测 D2</h2>
+<p>受双点论文 §2.4 启发的<strong>事后诊断</strong>。同一方法的完整双点预测与两条预测单点之和，均只对同一批 11,454 个 D2 实测评分。下表箭头从加和到完整，差值以完整减加和。最后一列对逐参考的相关差取均值，区间按簇重抽。</p>
+<div class="scroll"><table>
+<thead>
+<tr class="header">
+<th>版本</th>
+<th style="text-align: right;">合并 Spearman</th>
+<th style="text-align: right;">合并 MAE，kcal/mol</th>
+<th style="text-align: right;">逐参考相关差及 95% 簇区间</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>A0</td>
+<td style="text-align: right;">0.251 → 0.286</td>
+<td style="text-align: right;">0.824 → 0.887</td>
+<td style="text-align: right;">+0.015 [−0.033, 0.070]</td>
+</tr>
+<tr class="even">
+<td>A1</td>
+<td style="text-align: right;">0.080 → 0.146</td>
+<td style="text-align: right;">0.763 → 0.884</td>
+<td style="text-align: right;">+0.054 [0.011, 0.114]</td>
+</tr>
+<tr class="odd">
+<td>B0</td>
+<td style="text-align: right;">0.059 → 0.068</td>
+<td style="text-align: right;">1.764 → 1.791</td>
+<td style="text-align: right;">+0.009 [0.002, 0.016]</td>
+</tr>
+<tr class="even">
+<td>B1</td>
+<td style="text-align: right;">0.191 → 0.218</td>
+<td style="text-align: right;">0.816 → 0.771</td>
+<td style="text-align: right;">+0.048 [0.014, 0.090]</td>
+</tr>
+</tbody>
+</table></div>
+<p>A1、B1 在 28 个背景中分别有 19、18 个 D2 相关上升。合并 MAE 分别变差 0.121、改善 0.045 kcal/mol。单独将实测单点相加，合并 D2 相关为 0.797，MAE 为 0.851。这个 oracle 使用了测试实测值，不能作为模型推理成绩。排序改善也可能来自尺度修正或平均偏移，不能独立证明识别了真实交互。</p>
+<p><strong>原主结论不变。</strong> S1 唯一主要终点为层级等权 I MAE。A1、B1 为 0.8433、0.8460 kcal/mol，低于零交互 1.0856，高于拟合批次的分背景中位数 0.7709 和各自纯校准 0.7241、0.7263。两组都未通过原机制判据。两路酶交互的原分层相关为 0.7144，双路可辨且同号的 5,379 个循环有 195 个为负，A1 命中 46 个，B1 命中 0 个。B1 的 11,454 个交互预测全为正。两个读出共享测量假设，不能当作独立实验室验证。</p>
+<p><a href="tables/additive.csv">配对加和诊断</a> · <a href="tables/oracle.csv">实测单点诊断</a> · <a href="tables/original_I.csv">原预注册主指标</a></p>
+<h2 id="6-决策和适用范围">6　决策和适用范围</h2>
+<p><strong>不启动新实验。</strong> 原跨家族预注册要求至少 22 个独立家族，其中至少 10 个用于测试。严格相似性图把 66 个背景连成一组。即使仅要求代表之间无直接冲突，保留人工背景约束时上界也只有 20 个。原任务永久停止。已筛选材料与固定测试的交集只有 5 个背景，新的同划分实验也不能满足原门槛。</p>
+<p>V6-S1 回答的是已观察参考内未见位置和位置对的回顾性问题。当前不能判定它相对 GraphESMStable、SPURS 或 ThermoMPNN-D 的胜负、差距或等效性，不能声称外部家族泛化、功能效果、临床效用或设计能力。文献间输入资源也不同，结构与预训练模型拥有额外信息。没有证据据此追溯通用模型的训练来源。</p>
+<p><a href="audit.html">核对步骤、来源与访问边界</a> · <a href="tables/source_hashes.csv">原始来源文件摘要</a> · <a href="verify.py">公开包校验</a></p>
+</main><footer>回顾性测量研究　·　聚合结果　·　未启动新评测</footer></body></html>

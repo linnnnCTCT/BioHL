@@ -1,0 +1,74 @@
+{
+  "S": 0.4141985014210158,
+  "code": {
+    "PROTOCOL.md": "dd4f6fce2992658f4b1064de656fe971ce94f6dd0868a69d4bbe94852128871f",
+    "data-lock.json": "bcf5e94dbbb75b189b9ceb9e6292b1409635096e8d39cfc963f906405fe816e3",
+    "features.py": "0d4d03432c5295ae6fcf2f028f4bad3afe78da404645d14732a6aa689d8af2f9",
+    "learn.py": "fb03fdbace52db5fd69486c604d80dc8ace5525fd69ed6140bc61d347f47181d",
+    "metrics.py": "ce5a9ba6cdfc6a66be0a65918307de5a8ded41dbd04c686fc36281d2e41af3d8",
+    "rounds/r08.py": "e9d9f42c034f4bfa5a03b4a793ac8eb804a55f99731c57f8db441dd61d196573",
+    "search.py": "1a73dbd8ed79f1aee3027c862e6afd655065342b10065b03b358cd62c406264d"
+  },
+  "cv": {
+    "pearson": 0.3913574006762384,
+    "rho": 0.3832305997355668,
+    "rmse": 0.7817327756735274
+  },
+  "dev": {
+    "pearson": 0.43876979949000994,
+    "rho": 0.4451664031064648,
+    "rmse": 0.7761657071282484
+  },
+  "finished": "2026-12-29T03:32:32+00:00",
+  "folds": [
+    {
+      "pearson": 0.38377705042916305,
+      "rho": 0.37331031419561983,
+      "rmse": 0.7765737915289025
+    },
+    {
+      "pearson": 0.40885933587145673,
+      "rho": 0.39255685703685755,
+      "rmse": 0.7687231741955238
+    },
+    {
+      "pearson": 0.38143581572809543,
+      "rho": 0.383824627974223,
+      "rmse": 0.799901361296156
+    }
+  ],
+  "id": "08a",
+  "nbytes": 998,
+  "ncols": 102,
+  "peak_kib": 157936,
+  "resources": {
+    "cv_fit_predict": {
+      "cpu": 0.04520997700000007,
+      "wall": 0.04520840199995746
+    },
+    "dev_features": {
+      "cpu": 0.04722339199999981,
+      "wall": 0.0472188210000013
+    },
+    "fit": {
+      "cpu": 0.019147430000000076,
+      "wall": 0.019144363000009434
+    },
+    "predict": {
+      "cpu": 0.0001288680000000042,
+      "wall": 0.00012834500000735716
+    },
+    "train_features": {
+      "cpu": 0.35169818900000016,
+      "wall": 0.35171164899998075
+    }
+  },
+  "scalars": 103,
+  "spec": {
+    "alpha": 100,
+    "blocks": "word2 word3 patch5 gc_spline gc_tri:2200 gc_runs:500 contacts:350",
+    "fit": "ridge",
+    "idea": "Transfer recursion over neighboring contacts"
+  },
+  "started": "2026-12-29T03:32:31+00:00"
+}

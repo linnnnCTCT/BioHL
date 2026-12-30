@@ -1,0 +1,29 @@
+{
+  "dev-test": {
+    "block_overlap": 0,
+    "chromosome_overlap": 0,
+    "edit_le_15": 0,
+    "exact_or_rc": 0,
+    "oriented_candidates": 162412,
+    "shared40": 0,
+    "total_pairs": 4450543
+  },
+  "train-dev": {
+    "block_overlap": 0,
+    "chromosome_overlap": 0,
+    "edit_le_15": 0,
+    "exact_or_rc": 0,
+    "oriented_candidates": 548082,
+    "shared40": 0,
+    "total_pairs": 15433603
+  },
+  "train-test": {
+    "block_overlap": 0,
+    "chromosome_overlap": 0,
+    "edit_le_15": 0,
+    "exact_or_rc": 0,
+    "oriented_candidates": 715885,
+    "shared40": 0,
+    "total_pairs": 20091229
+  }
+}

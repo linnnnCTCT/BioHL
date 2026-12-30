@@ -1,0 +1,74 @@
+{
+  "S": 0.40622714503908686,
+  "code": {
+    "PROTOCOL.md": "dd4f6fce2992658f4b1064de656fe971ce94f6dd0868a69d4bbe94852128871f",
+    "data-lock.json": "bcf5e94dbbb75b189b9ceb9e6292b1409635096e8d39cfc963f906405fe816e3",
+    "features.py": "7acbfbb892f6847cd92cffe7a45ea9f509586ba656051b0b2ec774ec9f23163b",
+    "learn.py": "467fcaf734acf926418f3b7338c17facebcd13dc0452c8b2c6aeac87849ff05a",
+    "metrics.py": "ce5a9ba6cdfc6a66be0a65918307de5a8ded41dbd04c686fc36281d2e41af3d8",
+    "rounds/r03.py": "edefe9c00002721745372cbdf406e65621b2776141b25b0e714216caa99074ce",
+    "search.py": "1a73dbd8ed79f1aee3027c862e6afd655065342b10065b03b358cd62c406264d"
+  },
+  "cv": {
+    "pearson": 0.3876618724191845,
+    "rho": 0.379152847882605,
+    "rmse": 0.7830853847437896
+  },
+  "dev": {
+    "pearson": 0.4294708643744869,
+    "rho": 0.4333014421955687,
+    "rmse": 0.7799213946744757
+  },
+  "finished": "2026-12-29T03:30:56+00:00",
+  "folds": [
+    {
+      "pearson": 0.38050976551382143,
+      "rho": 0.3702518874011898,
+      "rmse": 0.7776886616325314
+    },
+    {
+      "pearson": 0.40594924413366607,
+      "rho": 0.388821985206638,
+      "rmse": 0.769750553030226
+    },
+    {
+      "pearson": 0.3765266076100659,
+      "rho": 0.37838467103998724,
+      "rmse": 0.8018169395686116
+    }
+  ],
+  "id": "03a",
+  "nbytes": 758,
+  "ncols": 72,
+  "peak_kib": 176344,
+  "resources": {
+    "cv_fit_predict": {
+      "cpu": 0.021266342000000105,
+      "wall": 0.021284320999995998
+    },
+    "dev_features": {
+      "cpu": 0.046072537000000136,
+      "wall": 0.046365245999993476
+    },
+    "fit": {
+      "cpu": 0.011142886000000018,
+      "wall": 0.011446831999990081
+    },
+    "predict": {
+      "cpu": 7.845400000006109e-05,
+      "wall": 7.793100002118081e-05
+    },
+    "train_features": {
+      "cpu": 0.378972176,
+      "wall": 0.379565327000023
+    }
+  },
+  "scalars": 73,
+  "spec": {
+    "alpha": 100,
+    "blocks": "word2 word3 patch5 gc_spline helical:650",
+    "fit": "ridge",
+    "idea": "Register-marginalized helical contrast"
+  },
+  "started": "2026-12-29T03:30:55+00:00"
+}

@@ -1,0 +1,95 @@
+{
+  "began": "2026-12-29T03:29:58+00:00",
+  "cv": 0.4025102287498144,
+  "dev": 0.46320620157001924,
+  "elapsed_s": 301.22,
+  "evaluations": [
+    {
+      "chromosomes": [
+        3,
+        5
+      ],
+      "complexity": {
+        "features": 31,
+        "nodes": 1045
+      },
+      "fit_cpu_s": 0.27912,
+      "fit_wall_s": 0.279408,
+      "model_bytes": 96437,
+      "n": 2845,
+      "pearson": 0.3831656195807412,
+      "predict_cpu_s": 0.060569,
+      "predict_wall_s": 0.060553,
+      "rmse": 0.7767737307714547,
+      "spearman": 0.3888604747571633
+    },
+    {
+      "chromosomes": [
+        2,
+        4,
+        11
+      ],
+      "complexity": {
+        "features": 31,
+        "nodes": 1045
+      },
+      "fit_cpu_s": 0.221073,
+      "fit_wall_s": 0.221329,
+      "model_bytes": 96501,
+      "n": 2647,
+      "pearson": 0.42073652938313405,
+      "predict_cpu_s": 0.054731,
+      "predict_wall_s": 0.054714,
+      "rmse": 0.7656052039716017,
+      "spearman": 0.4183725701083432
+    },
+    {
+      "chromosomes": [
+        9,
+        10,
+        12,
+        15
+      ],
+      "complexity": {
+        "features": 31,
+        "nodes": 1045
+      },
+      "fit_cpu_s": 0.193048,
+      "fit_wall_s": 0.194772,
+      "model_bytes": 96309,
+      "n": 2855,
+      "pearson": 0.3914386375892521,
+      "predict_cpu_s": 0.042968,
+      "predict_wall_s": 0.042957,
+      "rmse": 0.7957050822897905,
+      "spearman": 0.4002976413839368
+    },
+    {
+      "chromosomes": [
+        1,
+        7,
+        14
+      ],
+      "complexity": {
+        "features": 31,
+        "nodes": 1045
+      },
+      "fit_cpu_s": 0.258139,
+      "fit_wall_s": 0.259348,
+      "model_bytes": 96701,
+      "n": 1849,
+      "pearson": 0.46205833673599417,
+      "predict_cpu_s": 0.028769,
+      "predict_wall_s": 0.028777,
+      "rmse": 0.7682085585087443,
+      "spearman": 0.46320620157001924
+    }
+  ],
+  "finished": "2026-12-29T03:30:01+00:00",
+  "hypothesis": "Shallow boosted threshold partitions",
+  "id": "05c",
+  "program_sha256": "3edd0340119c34378a971d89813ace345a55b63fb7d4938172dd3a2980494761",
+  "rss_kib": 207832,
+  "score": 0.4227422196898827,
+  "source_bytes": 6347
+}

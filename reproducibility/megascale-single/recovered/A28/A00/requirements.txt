@@ -1,0 +1,2 @@
+# CPython 3.12.14, Linux. Standard library only.
+# argparse, csv, math, functools, pathlib, typing

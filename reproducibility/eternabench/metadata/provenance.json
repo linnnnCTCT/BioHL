@@ -1,0 +1,45 @@
+{
+  "checked_against_BioHL": "bec3bee0229c30f49070f96b61d6a0e377b7823d",
+  "local_code_revision": "9ba0e04c0c9a7b7cf696c56b4ab022191ab7a3ed",
+  "lock_entries_copied": 21,
+  "log_records": 104,
+  "log_sha256": "d06b4253e488df2603b0f554d23bb3a2c26467c55c957e9e2e7f1b703cec7fa9",
+  "log_tip": "7fcdb9568de896b7d5aca94f906306b8d3ea0b7c664bf9fccec9a284f15af502",
+  "original_lock_entries": 28,
+  "original_public_tree_metadata": {
+    "bytes": 12999,
+    "sha256": "7ad3518586076d1784485bf28abeae10ccb09aeee96a3caf24841767caf6add8"
+  },
+  "private_terminal_aggregate": {
+    "bytes": 28189,
+    "sha256": "ddb5cdeb3803ecae67d8f12050acd45acaf2e4affa384df1f4b9704e15ed259a"
+  },
+  "public_table_cells_checked": 60,
+  "routing_v2": {
+    "bytes": 1370,
+    "sha256": "1fe012fd2d1f24d9952ff80f51065d4fee2ed7330f6e6ca080ae68a075250f6d"
+  },
+  "routing_v2_verified_files": {
+    "Q17_E0_submit.txt": {
+      "bytes": 671,
+      "sha256": "db3420e97bc4060ad7e057cea1090e44ca653026c62f51f3fc3cda72bd35725d"
+    },
+    "Q17_routes.md": {
+      "bytes": 3436,
+      "sha256": "b577c0ca8c3503627561a390594cf7a84a33bb0cc30bb3df82fdf04ed79fe2a0"
+    },
+    "q17_text.py": {
+      "bytes": 1919,
+      "sha256": "e0d5d6385dc07b5d9efbc142fae3fc8036eb26eab2dc5d4b3c4e16347c9486a6"
+    }
+  },
+  "signed_rows_retained": 55,
+  "withheld_D_predictions": {
+    "bytes": 639,
+    "sha256": "7282a8ba5fe3c77f9cc3a6a42b083bc71d572843c5bc46fd43d18c225a8bb676"
+  },
+  "withheld_D_registration": {
+    "bytes": 1639,
+    "sha256": "3d0a22ff55070855274d66852881add782c0a4670d2f30d738cf079b24fd6a5e"
+  }
+}

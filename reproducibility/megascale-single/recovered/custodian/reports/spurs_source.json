@@ -1,0 +1,33 @@
+{
+  "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12830971.1/41467_2025_67609_MOESM4_ESM.xlsx",
+  "worksheet": "fig2b,c",
+  "n_matching_wt": 28,
+  "level": "published per-protein Spearman, not predictions",
+  "sheet_xml_sha256": "01c2f41bdd74d3781cc2f8632ca3bd749fc924f44d6d1ecdee49e0978364725d",
+  "models": {
+    "SPURS": {
+      "median": 0.82655,
+      "mean": 0.79686786
+    },
+    "ThermoMPNN": {
+      "median": 0.76525,
+      "mean": 0.76299643
+    },
+    "FT-ProteinMPNN": {
+      "median": 0.76895,
+      "mean": 0.761775
+    },
+    "ProteinMPNN": {
+      "median": 0.6149,
+      "mean": 0.56509286
+    },
+    "ESM": {
+      "median": 0.45595,
+      "mean": 0.41259286
+    },
+    "FT-ESM": {
+      "median": 0.6994,
+      "mean": 0.70009643
+    }
+  }
+}

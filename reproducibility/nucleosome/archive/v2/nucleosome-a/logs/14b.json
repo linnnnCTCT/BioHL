@@ -1,0 +1,74 @@
+{
+  "S": 0.44592201303208423,
+  "code": {
+    "PROTOCOL.md": "dd4f6fce2992658f4b1064de656fe971ce94f6dd0868a69d4bbe94852128871f",
+    "data-lock.json": "bcf5e94dbbb75b189b9ceb9e6292b1409635096e8d39cfc963f906405fe816e3",
+    "features.py": "79355277c728ace2944fda9211b7f206a48663752d1dae1e857b89d5db749851",
+    "learn.py": "fb03fdbace52db5fd69486c604d80dc8ace5525fd69ed6140bc61d347f47181d",
+    "metrics.py": "ce5a9ba6cdfc6a66be0a65918307de5a8ded41dbd04c686fc36281d2e41af3d8",
+    "rounds/r14.py": "454b086a75fa21e5bd6c5b084b6ed14f3200f327bf15dd6d9c9e833d51c74101",
+    "search.py": "1a73dbd8ed79f1aee3027c862e6afd655065342b10065b03b358cd62c406264d"
+  },
+  "cv": {
+    "pearson": 0.41933279721034267,
+    "rho": 0.41341329246013764,
+    "rmse": 0.771084371861424
+  },
+  "dev": {
+    "pearson": 0.4793754943851101,
+    "rho": 0.4784307336040309,
+    "rmse": 0.7583244908150284
+  },
+  "finished": "2026-12-29T03:34:19+00:00",
+  "folds": [
+    {
+      "pearson": 0.4094859169523631,
+      "rho": 0.3975310590894841,
+      "rmse": 0.76737217358631
+    },
+    {
+      "pearson": 0.4359806607444034,
+      "rho": 0.42768365810664544,
+      "rmse": 0.7579838589140037
+    },
+    {
+      "pearson": 0.4125318139342615,
+      "rho": 0.4150251601842834,
+      "rmse": 0.7878970830839581
+    }
+  ],
+  "id": "14b",
+  "nbytes": 1478,
+  "ncols": 162,
+  "peak_kib": 207800,
+  "resources": {
+    "cv_fit_predict": {
+      "cpu": 0.05223507899999991,
+      "wall": 0.0522323420000248
+    },
+    "dev_features": {
+      "cpu": 0.06206209499999993,
+      "wall": 0.06228664899992964
+    },
+    "fit": {
+      "cpu": 0.02251782999999996,
+      "wall": 0.022514375000014297
+    },
+    "predict": {
+      "cpu": 0.00011562600000014633,
+      "wall": 0.0001151010000057795
+    },
+    "train_features": {
+      "cpu": 0.460590265,
+      "wall": 0.46284514199999194
+    }
+  },
+  "scalars": 163,
+  "spec": {
+    "alpha": 100,
+    "blocks": "word2 word3 patch5 gc_spline gc_tri:2200 gc_runs:500 entropy:700 simplex:1400 end_contrast:950",
+    "fit": "ridge",
+    "idea": "Nested reciprocal terminal windows"
+  },
+  "started": "2026-12-29T03:34:18+00:00"
+}

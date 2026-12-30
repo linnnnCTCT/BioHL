@@ -1,0 +1,216 @@
+{
+  "track": "MS1-v1 sequence",
+  "group": "A",
+  "selected": "A28",
+  "reference": "A00",
+  "budget": 30,
+  "dev_feedback_count": 30,
+  "terminal_evaluation": false,
+  "selection_order": [
+    "descending per-protein median Spearman",
+    "ascending pooled MAE",
+    "earlier submission"
+  ],
+  "primary_rank_order": [
+    "A28",
+    "A26",
+    "A21",
+    "A29",
+    "A15",
+    "A13",
+    "A12",
+    "A22",
+    "A07",
+    "A16",
+    "A24",
+    "A10",
+    "A19",
+    "A27",
+    "A14",
+    "A23",
+    "A11",
+    "A20",
+    "A17",
+    "A08",
+    "A18",
+    "A09",
+    "A04",
+    "A05",
+    "A25",
+    "A02",
+    "A06",
+    "A03",
+    "A01",
+    "A00"
+  ],
+  "selected_dev": {
+    "prediction_sha256": "96bab98cf2c0edf3ba4be3038dc73d75c41c4c8a6c8b2cfdf6c6bdb6e079d429",
+    "preregistered_checks": {
+      "auxiliary": {
+        "passed": false,
+        "rule": "蛋白等权 Spearman 均值高于 A26",
+        "threshold": 0.6066886182048253,
+        "value": 0.606616557883474
+      },
+      "primary_delta": 0.0004605807588002886,
+      "primary_pass": false,
+      "reference": "A26",
+      "required_minimum_delta": 0.002
+    },
+    "scores": {
+      "clusters": 18,
+      "defined_proteins": {
+        "mae": 31,
+        "pearson": 31,
+        "rmse": 31,
+        "spearman": 31
+      },
+      "n": 27328,
+      "pooled": {
+        "mae": 0.5711997057680962,
+        "pearson": 0.6062205894720717,
+        "rmse": 0.7481038232902422,
+        "spearman": 0.5924321155188172
+      },
+      "primary": 0.627759042530233,
+      "protein_mean": {
+        "mae": 0.566020539963765,
+        "pearson": 0.6311298697972965,
+        "rmse": 0.7317189975661688,
+        "spearman": 0.606616557883474
+      },
+      "protein_median": {
+        "mae": 0.568620346538664,
+        "pearson": 0.6407922283894472,
+        "rmse": 0.724554360901116,
+        "spearman": 0.627759042530233
+      },
+      "proteins": 31
+    }
+  },
+  "prior_dev": {
+    "candidate": "A00",
+    "prediction_sha256": "3fa22038bf009b43f0762c46a21802f97daaec3f69baf3b0899cb0d4c499adf2",
+    "primary_metric": "median of per-protein Spearman",
+    "scores": {
+      "clusters": 18,
+      "defined_proteins": {
+        "mae": 31,
+        "pearson": 31,
+        "rmse": 31,
+        "spearman": 31
+      },
+      "n": 27328,
+      "pooled": {
+        "mae": 0.7217796768853707,
+        "pearson": 0.5335788196889474,
+        "rmse": 0.9387412105907411,
+        "spearman": 0.4637932078017847
+      },
+      "primary": 0.482786703762628,
+      "protein_mean": {
+        "mae": 0.7175834966932961,
+        "pearson": 0.5463524783470324,
+        "rmse": 0.928596604808378,
+        "spearman": 0.4739095414718627
+      },
+      "protein_median": {
+        "mae": 0.6950577394798881,
+        "pearson": 0.5870533572911081,
+        "rmse": 0.9129334174400657,
+        "spearman": 0.482786703762628
+      },
+      "proteins": 31
+    },
+    "split": "DEV",
+    "track": "MS1-v1 sequence",
+    "units": "kcal/mol"
+  },
+  "execution": {
+    "python": "CPython 3.12.14",
+    "platform": "Linux x86_64",
+    "dependencies": "standard library only",
+    "network": false,
+    "labels": false,
+    "entry": "python predict.py --input DEV.csv --output pred.csv",
+    "prior_entry": "python A00/predict.py --input DEV.csv --output prior.csv",
+    "primary_files": [
+      "predict.py",
+      "model.json"
+    ],
+    "prior_files": [
+      "A00/predict.py"
+    ],
+    "columns": [
+      "id",
+      "wt_seq",
+      "mut_seq",
+      "pos",
+      "wt",
+      "mut"
+    ],
+    "optional_group_fields": [
+      "protein_id",
+      "cluster_id"
+    ],
+    "output": [
+      "id",
+      "ddg"
+    ],
+    "unit": "kcal/mol",
+    "positive": "destabilizing"
+  },
+  "original_sources": {
+    "A28": {
+      "batch": "b10",
+      "first": "A28",
+      "last": "A29",
+      "archive": "HL_MS1_A28-A29.zip",
+      "archive_library_id": "[REDACTED_PRIVATE_IDENTIFIER]",
+      "archive_version": 0,
+      "archive_sha256": "47fe4d014f773c7c28b40942043286bea34b669976904da3e62ca60416cc2a4b",
+      "feedback_library_id": "[REDACTED_PRIVATE_IDENTIFIER]",
+      "feedback_sha256": "b8780a407611cfa83313e2b06f80deca137262b3d2ebd04a9fcfd0bee832c00d",
+      "source_sha256": "3b3863b7d104d5a481566642974855f44a0fc0d88417797f920f2e1bdcef76c4",
+      "locks_sha256": "c750097cb272c1f5bdd9b8eee30caf05748d8fe18516e0c740491ea61dab41f4"
+    },
+    "A00": {
+      "batch": "b00",
+      "first": "A00",
+      "last": "A00",
+      "archive": "HL_MS1_00_prior.zip",
+      "archive_library_id": "[REDACTED_PRIVATE_IDENTIFIER]",
+      "archive_version": 0,
+      "archive_sha256": "cd3371ae947bb15a18fa14c9c6f2c887d3b511d3da4d7be0ebba6ae8bcab1ca8",
+      "feedback_library_id": "[REDACTED_PRIVATE_IDENTIFIER]",
+      "feedback_sha256": "8abfba0a5925cd0096b07edc5498f99b3317b163fb033d7d2e8be794d528df62",
+      "source_sha256": "e80cdb0a2a99cf504b96af83c2d10bea89453aa8d18d5981bcbbe7e1fd6a742d",
+      "locks_sha256": "e80cdb0a2a99cf504b96af83c2d10bea89453aa8d18d5981bcbbe7e1fd6a742d"
+    }
+  },
+  "root_from_batch10": {
+    "predict.py": "28/predict.py",
+    "model.json": "28/model.json",
+    "pred.csv": "28/pred.csv",
+    "requirements.txt": "requirements.txt"
+  },
+  "a00_from_prior": "A00/ contains the seven unchanged files from the prior ZIP",
+  "original_batch10_seals": {
+    "SOURCE.sha256": {
+      "sha256": "3b3863b7d104d5a481566642974855f44a0fc0d88417797f920f2e1bdcef76c4",
+      "text": "2eb2a4397c392ee23ba31be6f49182907641b76a6366b895c5eb4696471493f2  PREREG.md\n61f4a504f8267f5a3c78cea30113b171ce08d8cf66fb7c9fc0d3357e305a89ea  METHODS.md\n02b0e1b393b487ae4e2d7c3e563fc89192a6a50b6215a0775b03ee2065b9c702  requirements.txt\nab376a176f89067bd58f8a3ecec0807f0a997aae3ce36cc450b2622aa108f3bf  train.py\n1c167c7960a83e721d980684e791f87a0485db9400d219b7d8a97f60e75eaa91  28/predict.py\n1c167c7960a83e721d980684e791f87a0485db9400d219b7d8a97f60e75eaa91  29/predict.py\n"
+    },
+    "28/LOCK.sha256": {
+      "sha256": "85f3fdf8cf949073a28cf21172fdb707aa95c22b6fafc71c538dc2dc9fa55d3e",
+      "text": "3b3863b7d104d5a481566642974855f44a0fc0d88417797f920f2e1bdcef76c4  SOURCE.sha256\n2eb2a4397c392ee23ba31be6f49182907641b76a6366b895c5eb4696471493f2  PREREG.md\n61f4a504f8267f5a3c78cea30113b171ce08d8cf66fb7c9fc0d3357e305a89ea  METHODS.md\n02b0e1b393b487ae4e2d7c3e563fc89192a6a50b6215a0775b03ee2065b9c702  requirements.txt\nab376a176f89067bd58f8a3ecec0807f0a997aae3ce36cc450b2622aa108f3bf  train.py\n1c167c7960a83e721d980684e791f87a0485db9400d219b7d8a97f60e75eaa91  28/predict.py\n947be2a4d2bcc82e0a6f4762599bc2dcb1d33b29869bcc00b62b85a70ea130ea  28/model.json\n"
+    },
+    "LOCKS.sha256": {
+      "sha256": "c750097cb272c1f5bdd9b8eee30caf05748d8fe18516e0c740491ea61dab41f4",
+      "text": "85f3fdf8cf949073a28cf21172fdb707aa95c22b6fafc71c538dc2dc9fa55d3e  28/LOCK.sha256\n0704723acde2c10019f1dd90ac4b3fef1e975b26354e296eb152cc1235711c95  29/LOCK.sha256\n"
+    },
+    "SHA256SUMS": {
+      "sha256": "6736049dfee7a967caa5e69fcd47d3560fcab9b0fc2c14bba5167e9893f16091",
+      "text": "85f3fdf8cf949073a28cf21172fdb707aa95c22b6fafc71c538dc2dc9fa55d3e  28/LOCK.sha256\n947be2a4d2bcc82e0a6f4762599bc2dcb1d33b29869bcc00b62b85a70ea130ea  28/model.json\n96bab98cf2c0edf3ba4be3038dc73d75c41c4c8a6c8b2cfdf6c6bdb6e079d429  28/pred.csv\n1c167c7960a83e721d980684e791f87a0485db9400d219b7d8a97f60e75eaa91  28/predict.py\n0704723acde2c10019f1dd90ac4b3fef1e975b26354e296eb152cc1235711c95  29/LOCK.sha256\n6844874013a8f0c619924e46765b5c9fc503239555e085ecba85e68f812f3957  29/model.json\n884a8886bdfc8f69db274a8d16f4d6d1c2403e80f2aa8adb3c055600bd554521  29/pred.csv\n1c167c7960a83e721d980684e791f87a0485db9400d219b7d8a97f60e75eaa91  29/predict.py\nadb51b833518616c7d10938e84acaaef2c386d0dfc24267f6ec58c6640d3642e  FIT_AUDIT.md\nc750097cb272c1f5bdd9b8eee30caf05748d8fe18516e0c740491ea61dab41f4  LOCKS.sha256\n61f4a504f8267f5a3c78cea30113b171ce08d8cf66fb7c9fc0d3357e305a89ea  METHODS.md\n2eb2a4397c392ee23ba31be6f49182907641b76a6366b895c5eb4696471493f2  PREREG.md\n3b3863b7d104d5a481566642974855f44a0fc0d88417797f920f2e1bdcef76c4  SOURCE.sha256\n02b0e1b393b487ae4e2d7c3e563fc89192a6a50b6215a0775b03ee2065b9c702  requirements.txt\nab376a176f89067bd58f8a3ecec0807f0a997aae3ce36cc450b2622aa108f3bf  train.py\n"
+    }
+  }
+}

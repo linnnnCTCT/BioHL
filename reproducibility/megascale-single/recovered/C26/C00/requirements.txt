@@ -1,0 +1,2 @@
+# Python >= 3.9, standard library only. Reference interpreter CPython 3.12.14.
+# No installation, third-party packages, data files or remote services required.

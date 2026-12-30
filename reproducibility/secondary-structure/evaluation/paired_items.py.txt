@@ -1,0 +1,14 @@
+def paired_items(rows,left,right):
+    gs=defaultdict(list)
+    for x in rows:
+        a=left[x['id']];b=right[x['id']]
+        gs[x['group']].append([a[k]-b[k] for k in ('q3','f1','gain')])
+    assert len(gs)>=3
+    m=np.asarray([np.sum(gs[k],axis=0) for k in sorted(gs)])
+    n=np.asarray([len(gs[k]) for k in sorted(gs)])
+    draws=np.random.default_rng(20261230).integers(len(n),size=(10000,len(n)))
+    delta=m.sum(axis=0)/n.sum();dist=m[draws].sum(axis=1)/n[draws].sum(axis=1)[:,None]
+    limits=np.quantile(dist,[.025,.975],axis=0)
+    return {k:dict(delta=r6(delta[j]),ci95=list(map(r6,limits[:,j])),
+                  group_WTL=[int(np.sum(m[:,j]>1e-12)),int(np.sum(np.abs(m[:,j])<=1e-12)),int(np.sum(m[:,j]<-1e-12))])
+            for j,k in enumerate(['protein_q3','protein_f1','protein_context_gain'])}

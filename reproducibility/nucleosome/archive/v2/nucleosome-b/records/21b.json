@@ -1,0 +1,103 @@
+{
+  "began": "2026-12-29T03:35:17+00:00",
+  "cv": 0.4177691750018126,
+  "dev": 0.48364672613009996,
+  "elapsed_s": 621.83,
+  "evaluations": [
+    {
+      "chromosomes": [
+        3,
+        5
+      ],
+      "complexity": {
+        "features": 79,
+        "kernel_axes": 41,
+        "landmarks": 300,
+        "slopes": 379
+      },
+      "fit_cpu_s": 0.510063,
+      "fit_wall_s": 0.510045,
+      "model_bytes": 2587031,
+      "n": 2845,
+      "pearson": 0.41543238726482656,
+      "predict_cpu_s": 0.206247,
+      "predict_wall_s": 0.20623,
+      "rmse": 0.7651818746867556,
+      "spearman": 0.4027896355577503
+    },
+    {
+      "chromosomes": [
+        2,
+        4,
+        11
+      ],
+      "complexity": {
+        "features": 79,
+        "kernel_axes": 41,
+        "landmarks": 300,
+        "slopes": 379
+      },
+      "fit_cpu_s": 0.489433,
+      "fit_wall_s": 0.489416,
+      "model_bytes": 2650391,
+      "n": 2647,
+      "pearson": 0.43974413659508854,
+      "predict_cpu_s": 0.191764,
+      "predict_wall_s": 0.191747,
+      "rmse": 0.7563929679678314,
+      "spearman": 0.4305786958140056
+    },
+    {
+      "chromosomes": [
+        9,
+        10,
+        12,
+        15
+      ],
+      "complexity": {
+        "features": 79,
+        "kernel_axes": 41,
+        "landmarks": 300,
+        "slopes": 379
+      },
+      "fit_cpu_s": 0.521135,
+      "fit_wall_s": 0.521132,
+      "model_bytes": 2583831,
+      "n": 2855,
+      "pearson": 0.4126169749484247,
+      "predict_cpu_s": 0.232747,
+      "predict_wall_s": 0.233744,
+      "rmse": 0.7883103946647888,
+      "spearman": 0.4199391936336817
+    },
+    {
+      "chromosomes": [
+        1,
+        7,
+        14
+      ],
+      "complexity": {
+        "features": 79,
+        "kernel_axes": 41,
+        "landmarks": 300,
+        "slopes": 379
+      },
+      "fit_cpu_s": 0.812081,
+      "fit_wall_s": 0.812979,
+      "model_bytes": 3497431,
+      "n": 1849,
+      "pearson": 0.47778893296545516,
+      "predict_cpu_s": 0.115097,
+      "predict_wall_s": 0.11508,
+      "rmse": 0.7589124727238747,
+      "spearman": 0.48364672613009996
+    }
+  ],
+  "finished": "2026-12-29T03:35:21+00:00",
+  "hypothesis": "Overlapping experts for weak and strong A/T imbalance",
+  "id": "21b",
+  "program_sha256": "7a29e00de4d10b26e256db7cb2a429fe10915e050d6ebcb03d52adc04c396bcc",
+  "rss_kib": 275228,
+  "score": 0.4397283587112417,
+  "source_bytes": 29556
+}

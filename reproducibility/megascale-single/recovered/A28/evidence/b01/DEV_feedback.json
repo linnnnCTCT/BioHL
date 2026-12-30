@@ -1,0 +1,109 @@
+{
+  "batch": "A01-A03",
+  "candidates": {
+    "A01": {
+      "prediction_sha256": "963940fd47a4c4d2ba1d93974c5b1f8a0a856f0b5a80c6443998fa2a41a56f06",
+      "scores": {
+        "clusters": 18,
+        "defined_proteins": {
+          "mae": 31,
+          "pearson": 31,
+          "rmse": 31,
+          "spearman": 31
+        },
+        "n": 27328,
+        "pooled": {
+          "mae": 0.6117894031772666,
+          "pearson": 0.5465882816144925,
+          "rmse": 0.7809899546395809,
+          "spearman": 0.5058926751443996
+        },
+        "primary": 0.5266871301694134,
+        "protein_mean": {
+          "mae": 0.6071325626403802,
+          "pearson": 0.5498116674231592,
+          "rmse": 0.7638177037986671,
+          "spearman": 0.5042297734563402
+        },
+        "protein_median": {
+          "mae": 0.608902446723582,
+          "pearson": 0.5979350264634414,
+          "rmse": 0.7640933643059252,
+          "spearman": 0.5266871301694134
+        },
+        "proteins": 31
+      }
+    },
+    "A02": {
+      "prediction_sha256": "9f8cb122a9fd2b28ab406a5f397ee30a33dd793e419ec8dcac2d683b9538de8c",
+      "scores": {
+        "clusters": 18,
+        "defined_proteins": {
+          "mae": 31,
+          "pearson": 31,
+          "rmse": 31,
+          "spearman": 31
+        },
+        "n": 27328,
+        "pooled": {
+          "mae": 0.5726399981207556,
+          "pearson": 0.6086993721021904,
+          "rmse": 0.7440277360439679,
+          "spearman": 0.5897827115636105
+        },
+        "primary": 0.5907520249705893,
+        "protein_mean": {
+          "mae": 0.5745448229018861,
+          "pearson": 0.6092681677833439,
+          "rmse": 0.732415214698133,
+          "spearman": 0.5779770098999143
+        },
+        "protein_median": {
+          "mae": 0.5905084188749088,
+          "pearson": 0.6279043708868728,
+          "rmse": 0.7459738630519627,
+          "spearman": 0.5907520249705893
+        },
+        "proteins": 31
+      }
+    },
+    "A03": {
+      "prediction_sha256": "1908a42a44aa40cb298801992f1b7db72c1bdd3d2de59837230b368c1e3e5c2b",
+      "scores": {
+        "clusters": 18,
+        "defined_proteins": {
+          "mae": 31,
+          "pearson": 31,
+          "rmse": 31,
+          "spearman": 31
+        },
+        "n": 27328,
+        "pooled": {
+          "mae": 0.5614521050443674,
+          "pearson": 0.6120970314002272,
+          "rmse": 0.7322904439354349,
+          "spearman": 0.5751551749086982
+        },
+        "primary": 0.5825967481858803,
+        "protein_mean": {
+          "mae": 0.557180456577044,
+          "pearson": 0.6185066771656275,
+          "rmse": 0.7120529633880617,
+          "spearman": 0.5802515848351281
+        },
+        "protein_median": {
+          "mae": 0.575133765079108,
+          "pearson": 0.654211776990435,
+          "rmse": 0.7410387081921036,
+          "spearman": 0.5825967481858803
+        },
+        "proteins": 31
+      }
+    }
+  },
+  "group": "A",
+  "primary_metric": "median of per-protein Spearman",
+  "split": "DEV",
+  "track": "MS1-v1 sequence",
+  "units": "kcal/mol"
+}

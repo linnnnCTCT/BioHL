@@ -1,0 +1,103 @@
+{
+  "began": "2026-12-29T03:34:52+00:00",
+  "cv": 0.4157144019286269,
+  "dev": 0.48353324685888566,
+  "elapsed_s": 596.28,
+  "evaluations": [
+    {
+      "chromosomes": [
+        3,
+        5
+      ],
+      "complexity": {
+        "features": 79,
+        "kernel_axes": 15,
+        "landmarks": 300,
+        "slopes": 379
+      },
+      "fit_cpu_s": 0.469184,
+      "fit_wall_s": 0.469276,
+      "model_bytes": 768750,
+      "n": 2845,
+      "pearson": 0.4127227371849636,
+      "predict_cpu_s": 0.201126,
+      "predict_wall_s": 0.201126,
+      "rmse": 0.7661967118549665,
+      "spearman": 0.39977803426834396
+    },
+    {
+      "chromosomes": [
+        2,
+        4,
+        11
+      ],
+      "complexity": {
+        "features": 79,
+        "kernel_axes": 15,
+        "landmarks": 300,
+        "slopes": 379
+      },
+      "fit_cpu_s": 0.481238,
+      "fit_wall_s": 0.481342,
+      "model_bytes": 768750,
+      "n": 2647,
+      "pearson": 0.4387340304428571,
+      "predict_cpu_s": 0.189199,
+      "predict_wall_s": 0.189232,
+      "rmse": 0.7567643000899388,
+      "spearman": 0.43019532100368385
+    },
+    {
+      "chromosomes": [
+        9,
+        10,
+        12,
+        15
+      ],
+      "complexity": {
+        "features": 79,
+        "kernel_axes": 15,
+        "landmarks": 300,
+        "slopes": 379
+      },
+      "fit_cpu_s": 0.379102,
+      "fit_wall_s": 0.37917,
+      "model_bytes": 768750,
+      "n": 2855,
+      "pearson": 0.4101420123135611,
+      "predict_cpu_s": 0.183103,
+      "predict_wall_s": 0.183129,
+      "rmse": 0.7893739260176057,
+      "spearman": 0.4171698505138528
+    },
+    {
+      "chromosomes": [
+        1,
+        7,
+        14
+      ],
+      "complexity": {
+        "features": 79,
+        "kernel_axes": 15,
+        "landmarks": 300,
+        "slopes": 379
+      },
+      "fit_cpu_s": 0.649888,
+      "fit_wall_s": 0.650148,
+      "model_bytes": 768750,
+      "n": 1849,
+      "pearson": 0.4766717049031136,
+      "predict_cpu_s": 0.112363,
+      "predict_wall_s": 0.112342,
+      "rmse": 0.7594506846678466,
+      "spearman": 0.48353324685888566
+    }
+  ],
+  "finished": "2026-12-29T03:34:56+00:00",
+  "hypothesis": "Principal subspace angle instead of all summaries",
+  "id": "20b",
+  "program_sha256": "12221f7f1b41c52799ad231f9a91c6d0bc4debd75812a4a4024e274cf9400507",
+  "rss_kib": 271196,
+  "score": 0.4383206835720465,
+  "source_bytes": 28246
+}

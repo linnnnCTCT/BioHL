@@ -1,0 +1,103 @@
+{
+  "began": "2026-12-29T03:33:58+00:00",
+  "cv": 0.4157295669174657,
+  "dev": 0.47919372188468556,
+  "elapsed_s": 542.92,
+  "evaluations": [
+    {
+      "chromosomes": [
+        3,
+        5
+      ],
+      "complexity": {
+        "features": 79,
+        "kernel_axes": 40,
+        "landmarks": 300,
+        "slopes": 379
+      },
+      "fit_cpu_s": 0.569608,
+      "fit_wall_s": 0.56976,
+      "model_bytes": 823927,
+      "n": 2845,
+      "pearson": 0.411770166580783,
+      "predict_cpu_s": 0.224976,
+      "predict_wall_s": 0.22908,
+      "rmse": 0.766705879206541,
+      "spearman": 0.40106424328226886
+    },
+    {
+      "chromosomes": [
+        2,
+        4,
+        11
+      ],
+      "complexity": {
+        "features": 79,
+        "kernel_axes": 40,
+        "landmarks": 300,
+        "slopes": 379
+      },
+      "fit_cpu_s": 0.533202,
+      "fit_wall_s": 0.533728,
+      "model_bytes": 823927,
+      "n": 2647,
+      "pearson": 0.4388894708207482,
+      "predict_cpu_s": 0.190222,
+      "predict_wall_s": 0.190389,
+      "rmse": 0.7567987840125505,
+      "spearman": 0.4301710028542652
+    },
+    {
+      "chromosomes": [
+        9,
+        10,
+        12,
+        15
+      ],
+      "complexity": {
+        "features": 79,
+        "kernel_axes": 40,
+        "landmarks": 300,
+        "slopes": 379
+      },
+      "fit_cpu_s": 0.449396,
+      "fit_wall_s": 0.450368,
+      "model_bytes": 823927,
+      "n": 2855,
+      "pearson": 0.4075290714175689,
+      "predict_cpu_s": 0.238048,
+      "predict_wall_s": 0.238469,
+      "rmse": 0.7905014785086399,
+      "spearman": 0.41595345461586325
+    },
+    {
+      "chromosomes": [
+        1,
+        7,
+        14
+      ],
+      "complexity": {
+        "features": 79,
+        "kernel_axes": 40,
+        "landmarks": 300,
+        "slopes": 379
+      },
+      "fit_cpu_s": 0.83051,
+      "fit_wall_s": 0.832444,
+      "model_bytes": 823927,
+      "n": 1849,
+      "pearson": 0.4749377650316302,
+      "predict_cpu_s": 0.118542,
+      "predict_wall_s": 0.11951,
+      "rmse": 0.7601525580144708,
+      "spearman": 0.47919372188468556
+    }
+  ],
+  "finished": "2026-12-29T03:34:02+00:00",
+  "hypothesis": "Separate additive kernels for five descriptor families",
+  "id": "17a",
+  "program_sha256": "e552c3907a6fb7aca1011829934250bb1af0334dc5cd7f0eefd3b43bc3c26221",
+  "rss_kib": 272016,
+  "score": 0.4368842852398724,
+  "source_bytes": 24986
+}

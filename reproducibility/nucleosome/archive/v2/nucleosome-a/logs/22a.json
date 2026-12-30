@@ -1,0 +1,74 @@
+{
+  "S": 0.45614780236152236,
+  "code": {
+    "PROTOCOL.md": "dd4f6fce2992658f4b1064de656fe971ce94f6dd0868a69d4bbe94852128871f",
+    "data-lock.json": "bcf5e94dbbb75b189b9ceb9e6292b1409635096e8d39cfc963f906405fe816e3",
+    "features.py": "95b9e430ca8d4ef0cb9b3feafac781474bc1920821f57e1434214011865f1e5d",
+    "learn.py": "696e3ac880a9d9973c19ccab90bed8040d8fe2dc0005ea7fea823c9bbb567d68",
+    "metrics.py": "ce5a9ba6cdfc6a66be0a65918307de5a8ded41dbd04c686fc36281d2e41af3d8",
+    "rounds/r22.py": "c4384f6319d458d7ae73ee52ddab8e04a4239fe1412d0ad5fd9605086c6a4dfb",
+    "search.py": "1a73dbd8ed79f1aee3027c862e6afd655065342b10065b03b358cd62c406264d"
+  },
+  "cv": {
+    "pearson": 0.4242229885986124,
+    "rho": 0.4212272602194484,
+    "rmse": 0.7692007232674465
+  },
+  "dev": {
+    "pearson": 0.48017128563280514,
+    "rho": 0.4910683445035963,
+    "rmse": 0.7575550158529695
+  },
+  "finished": "2026-12-29T03:37:04+00:00",
+  "folds": [
+    {
+      "pearson": 0.4118032388782421,
+      "rho": 0.4043361143763626,
+      "rmse": 0.7667054866004471
+    },
+    {
+      "pearson": 0.4427111115826644,
+      "rho": 0.438024396961777,
+      "rmse": 0.7550706804915096
+    },
+    {
+      "pearson": 0.4181546153349307,
+      "rho": 0.4213212693202054,
+      "rmse": 0.7858260027103826
+    }
+  ],
+  "id": "22a",
+  "nbytes": 104769,
+  "ncols": 203,
+  "peak_kib": 226644,
+  "resources": {
+    "cv_fit_predict": {
+      "cpu": 1.4688294350000004,
+      "wall": 1.468843889000027
+    },
+    "dev_features": {
+      "cpu": 0.06420157000000026,
+      "wall": 0.06420198299997537
+    },
+    "fit": {
+      "cpu": 1.2823800560000003,
+      "wall": 1.2840524839999716
+    },
+    "predict": {
+      "cpu": 0.008910374000000054,
+      "wall": 0.008906235000040397
+    },
+    "train_features": {
+      "cpu": 0.5646193879999999,
+      "wall": 0.5657257810000829
+    }
+  },
+  "scalars": 2118,
+  "spec": {
+    "alpha": 100,
+    "blocks": "g ramp patch5 word2 word3 gc_spline gc_tri:2200 gc_runs:500 entropy:700 simplex:1400 end_contrast:950 ramp_tensor:1200 sat_ramp:1250",
+    "fit": "res_tree",
+    "idea": "Shallow randomized residual trees"
+  },
+  "started": "2026-12-29T03:37:01+00:00"
+}

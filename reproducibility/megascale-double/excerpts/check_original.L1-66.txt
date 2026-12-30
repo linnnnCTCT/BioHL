@@ -1,0 +1,66 @@
+"""Independent v1 logic audit. Only identities and metadata, never assay outcomes."""
+import itertools,hashlib,json,sys
+from pathlib import Path
+import numpy as np,pandas as pd
+from scipy.sparse.csgraph import connected_components
+from scipy.sparse import csr_matrix
+from scipy.optimize import milp,Bounds,LinearConstraint
+from Bio.Align import PairwiseAligner,substitution_matrices
+from tmtools import tm_align
+from concurrent.futures import ProcessPoolExecutor
+assert hashlib.sha256(Path('prereg.md').read_bytes()).hexdigest()=='cdfc55b2a7e0ceb39fa9919bb4f6e6b8df0f055b92b7033aafc96984c304a706'
+r=pd.read_csv('work/refs.tsv',sep='\t',keep_default_na=False).set_index('ref')
+edges=pd.read_csv('work/edges.csv',keep_default_na=False).set_index(['a','b'])
+ids=sorted(pd.read_csv('work/both_cycles.csv.gz',usecols=['ref']).ref.unique())
+xy=list(itertools.combinations(ids,2))
+with np.load('work/coords.npz') as pack:co=dict(pack)
+def check(pair):
+ a,b=pair;x,y=r.loc[a],r.loc[b];s,t=x.seq,y.seq
+ keys=[]
+ if x.family==y.family:keys.append('family')
+ if x.WT_cluster==y.WT_cluster:keys.append('cluster')
+ if set(q for q in x.db.split(' | ') if len(q)>=6).intersection(q for q in y.db.split(' | ') if len(q)>=6):keys.append('accession')
+ def pair_counts(mode):
+  j=PairwiseAligner(mode=mode);j.substitution_matrix=substitution_matrices.load("BLOSUM62")
+  j.open_gap_score=-10;j.extend_gap_score=-.5
+  z=j.align(s,t)[0]
+  vals=list(zip(z[0],z[1]));paired=[(u,v) for u,v in vals if '-' not in (u,v)]
+  return sum(u==v for u,v in paired),len(paired),sum(u!='-' for u,_ in vals),sum(v!='-' for _,v in vals),z.score
+ n,_,_,_,score=pair_counts('global');j,k,ns,nt,_=pair_counts('local')
+ glob=10*n>=3*min(len(s),len(t));loc=10*ns>=7*len(s) and 10*nt>=7*len(t) and 10*j>=3*k
+ same=any(s[i:i+13] in t for i in range(len(s)-12))
+ if glob or loc or same:keys.append('sequence')
+ for ty in ('model','exp'):
+  if ty+'_'+a not in co or ty+'_'+b not in co:continue
+  for u,v in ((a,b),(b,a)):
+   result=tm_align(co[ty+'_'+u],co[ty+'_'+v],r.at[u,'seq'],r.at[v,'seq'])
+   l,h=sorted((result.tm_norm_chain1,result.tm_norm_chain2))
+   if l>=.5 or (h>=.55 and l>=.45):
+    keys.append(ty);break
+ assert edges.at[pair,'reasons']==','.join(keys)
+ return (a,b,keys,glob,loc,same,score)
+def components(matrix):
+ return connected_components(csr_matrix(matrix),directed=False)
+def verify():
+ with ProcessPoolExecutor(3) as pool: pairs=list(pool.map(check,xy,chunksize=16))
+ ix={a:i for i,a in enumerate(ids)};n=len(ix)
+ a=np.zeros((n,n),int);b=a.copy();s=a.copy();g=a.copy()
+ for x,y,keys,*vs in pairs:
+  i,j=ix[x],ix[y]
+  for mat,match in [(a,set(keys)&{'cluster','family','accession'}),(b,set(keys)-{'sequence'}),(s,'sequence' in keys),(g,keys)]:
+   if match:mat[i,j]=mat[j,i]=1
+ roots=components(b)[1]
+ out={'pairs_recalculated':len(pairs),'different_edges':0,'families':components(a)[0],'family_and_structure':components(b)[0],'sequence_only_graph_components':components(s)[0],'union_components':components(g)[0],
+ 'criterion_counts':{k:sum(k in v[2] for v in pairs) for k in ['family','cluster','accession','model','exp','sequence']},
+ 'global':sum(v[3] for v in pairs),'local':sum(v[4] for v in pairs),'run13':sum(v[5] for v in pairs),'edges':int(g.sum()//2),'sequence_only_edges':int(((g==1)&(b==0)).sum()//2),'between_structure_components':sum(int(roots[ix[x]]!=roots[ix[y]]) for x,y,keys,*_ in pairs if 'sequence' in keys),
+ 'above_threshold_but_global_nonpositive':sum(v[3] and v[6]<=0 for v in pairs)}
+ bridges=[];cuts=[]
+ for i,j in zip(*np.where(np.triu(g)==1)):
+  h=g.copy();h[i,j]=h[j,i]=0
+  if components(h)[0]>1:bridges.append((i,j))
+ for i in range(n):
+  h=np.delete(np.delete(g,i,0),i,1)
+  if components(h)[0]>1:cuts.append(i)
+ h=g.copy()
+ for i,j in bridges:h[i,j]=h[j,i]=0
+ out.update(bridges=len(bridges),cut_vertices=len(cuts),without_all_bridges=components(h)[0],without_all_cut_vertices=components(np.delete(np.delete(g,cuts,0),cuts,1))[0])

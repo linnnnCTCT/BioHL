@@ -1,0 +1,19 @@
+{
+  "S1_readout_gate": "PASS",
+  "author_run": false,
+  "criteria": {
+    "dev_joint": true,
+    "dev_rho": true,
+    "full_disjoint": true,
+    "population": true,
+    "test_c_sign": true,
+    "test_direction_coverage": true,
+    "test_joint": true,
+    "test_joint_sign": true,
+    "test_narrow": true,
+    "test_rho": true,
+    "test_t_sign": true
+  },
+  "test_predictions_scored": false,
+  "v1": "HOLD"
+}

@@ -1,0 +1,95 @@
+{
+  "began": "2026-12-29T03:31:16+00:00",
+  "cv": 0.410042359022248,
+  "dev": 0.47476524446264284,
+  "elapsed_s": 379.16,
+  "evaluations": [
+    {
+      "chromosomes": [
+        3,
+        5
+      ],
+      "complexity": {
+        "features": 56,
+        "slopes": 56
+      },
+      "fit_cpu_s": 0.234915,
+      "fit_wall_s": 0.234933,
+      "model_bytes": 1347,
+      "n": 2845,
+      "pearson": 0.40512912405733054,
+      "predict_cpu_s": 0.106595,
+      "predict_wall_s": 0.106559,
+      "rmse": 0.769032861297779,
+      "spearman": 0.3953199493567871
+    },
+    {
+      "chromosomes": [
+        2,
+        4,
+        11
+      ],
+      "complexity": {
+        "features": 56,
+        "slopes": 56
+      },
+      "fit_cpu_s": 0.234369,
+      "fit_wall_s": 0.234354,
+      "model_bytes": 1347,
+      "n": 2647,
+      "pearson": 0.42722614934265635,
+      "predict_cpu_s": 0.100667,
+      "predict_wall_s": 0.100653,
+      "rmse": 0.7614001369988147,
+      "spearman": 0.42166545931109395
+    },
+    {
+      "chromosomes": [
+        9,
+        10,
+        12,
+        15
+      ],
+      "complexity": {
+        "features": 56,
+        "slopes": 56
+      },
+      "fit_cpu_s": 0.22894,
+      "fit_wall_s": 0.228935,
+      "model_bytes": 1347,
+      "n": 2855,
+      "pearson": 0.40109645921598136,
+      "predict_cpu_s": 0.115706,
+      "predict_wall_s": 0.115692,
+      "rmse": 0.7929648368595807,
+      "spearman": 0.4131416683988629
+    },
+    {
+      "chromosomes": [
+        1,
+        7,
+        14
+      ],
+      "complexity": {
+        "features": 56,
+        "slopes": 56
+      },
+      "fit_cpu_s": 0.375047,
+      "fit_wall_s": 0.376003,
+      "model_bytes": 1347,
+      "n": 1849,
+      "pearson": 0.4659736011317623,
+      "predict_cpu_s": 0.08563,
+      "predict_wall_s": 0.085615,
+      "rmse": 0.7643459203392746,
+      "spearman": 0.47476524446264284
+    }
+  ],
+  "finished": "2026-12-29T03:31:19+00:00",
+  "hypothesis": "Mixture of exponential autocorrelation scales",
+  "id": "09a",
+  "program_sha256": "9973aba2efe08983dbeabf67d4e65f5cd5dde456ef5d825a7b218cc12d196caa",
+  "rss_kib": 405428,
+  "score": 0.43161665416904627,
+  "source_bytes": 12018
+}

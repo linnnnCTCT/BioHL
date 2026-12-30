@@ -1,0 +1,74 @@
+{
+  "S": 0.44461112938213854,
+  "code": {
+    "PROTOCOL.md": "dd4f6fce2992658f4b1064de656fe971ce94f6dd0868a69d4bbe94852128871f",
+    "data-lock.json": "bcf5e94dbbb75b189b9ceb9e6292b1409635096e8d39cfc963f906405fe816e3",
+    "features.py": "79355277c728ace2944fda9211b7f206a48663752d1dae1e857b89d5db749851",
+    "learn.py": "fb03fdbace52db5fd69486c604d80dc8ace5525fd69ed6140bc61d347f47181d",
+    "metrics.py": "ce5a9ba6cdfc6a66be0a65918307de5a8ded41dbd04c686fc36281d2e41af3d8",
+    "rounds/r14.py": "454b086a75fa21e5bd6c5b084b6ed14f3200f327bf15dd6d9c9e833d51c74101",
+    "search.py": "1a73dbd8ed79f1aee3027c862e6afd655065342b10065b03b358cd62c406264d"
+  },
+  "cv": {
+    "pearson": 0.41729441445538135,
+    "rho": 0.4117003274940417,
+    "rmse": 0.7719149196778288
+  },
+  "dev": {
+    "pearson": 0.4770300026033133,
+    "rho": 0.4775219312702354,
+    "rmse": 0.7593451940366523
+  },
+  "finished": "2026-12-29T03:34:19+00:00",
+  "folds": [
+    {
+      "pearson": 0.4065474709369031,
+      "rho": 0.3941466081301495,
+      "rmse": 0.7685523397321448
+    },
+    {
+      "pearson": 0.43369654138807734,
+      "rho": 0.42542968386716423,
+      "rmse": 0.7589244922474696
+    },
+    {
+      "pearson": 0.4116392310411637,
+      "rho": 0.4155246904848113,
+      "rmse": 0.7882679270538722
+    }
+  ],
+  "id": "14c",
+  "nbytes": 1542,
+  "ncols": 170,
+  "peak_kib": 207728,
+  "resources": {
+    "cv_fit_predict": {
+      "cpu": 0.05676224200000002,
+      "wall": 0.05676003300004595
+    },
+    "dev_features": {
+      "cpu": 0.08153918699999996,
+      "wall": 0.0819047300000193
+    },
+    "fit": {
+      "cpu": 0.029586824999999983,
+      "wall": 0.02959386399993491
+    },
+    "predict": {
+      "cpu": 0.00014184299999997485,
+      "wall": 0.00014104699994277325
+    },
+    "train_features": {
+      "cpu": 0.5424594439999999,
+      "wall": 0.5434231289999616
+    }
+  },
+  "scalars": 171,
+  "spec": {
+    "alpha": 100,
+    "blocks": "word2 word3 patch5 gc_spline gc_tri:2200 gc_runs:500 entropy:700 simplex:1400 pair_modes:1750",
+    "fit": "ridge",
+    "idea": "Oriented dimer positional gradients"
+  },
+  "started": "2026-12-29T03:34:18+00:00"
+}

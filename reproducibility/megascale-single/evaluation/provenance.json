@@ -1,0 +1,262 @@
+{
+  "controller_sha256": {
+    "final_bootstrap.py": "d81248e43684584d54fe0a3a7601a5d5c4ca21920f447bc474ec12521ab87d53",
+    "final_child.py": "4ccfe139eb1f0bba3e1e0781f934b0973647ab675e3d1e1c30d513adc3779b1c",
+    "final_controls.py": "c18a8e77427531161c9597faa2cf888ff53aa6c91650755674ef1d164d6ec7b6",
+    "final_infer.py": "eed2f4250992da17cc68b52bb6c2e33bce78a00cef7f04dc833684fdf5346b7d",
+    "final_lock.py": "331c0577f81b8e9702ca6e7b3d4f09d9e2187ffe202b299cff9eda88233fbe02",
+    "final_score.py": "80c0430da92e2b488b68bc1cb050f3b18ef16ecb0638c43974e0ae6636a62d0c",
+    "final_verify.py": "40fb08ae99cb36d01e81c80d3b610e4c004fd2bc7f452d99e30f1eb0cf8d6ec4"
+  },
+  "models": {
+    "A": {
+      "dev_last_feedback_included": true,
+      "files": {
+        "A00": {
+          "dev_feedback_utc": "2026-12-30T09:09:59.862124+00:00",
+          "imports": [
+            "argparse",
+            "csv",
+            "functools",
+            "math",
+            "pathlib",
+            "typing"
+          ],
+          "original_accepted_before_feedback": true,
+          "original_archive": "cd3371ae947bb15a18fa14c9c6f2c887d3b511d3da4d7be0ebba6ae8bcab1ca8",
+          "original_archive_name": "HL_MS1_00_prior.zip",
+          "original_local_receipt_utc": "2026-12-30T09:08:49.476769+00:00",
+          "prediction_dev_sha256": "3fa22038bf009b43f0762c46a21802f97daaec3f69baf3b0899cb0d4c499adf2",
+          "source_sha256": "27047e635a65def340a494f92f87a8c38f168cd6bafc04b3827687b05fbac231"
+        },
+        "A28": {
+          "dev_feedback_utc": "2026-12-30T11:21:01.747158+00:00",
+          "finite_numeric_parameters": 65927,
+          "imports": [
+            "argparse",
+            "csv",
+            "functools",
+            "json",
+            "math",
+            "pathlib"
+          ],
+          "model_sha256": "947be2a4d2bcc82e0a6f4762599bc2dcb1d33b29869bcc00b62b85a70ea130ea",
+          "original_accepted_before_feedback": true,
+          "original_archive": "47fe4d014f773c7c28b40942043286bea34b669976904da3e62ca60416cc2a4b",
+          "original_archive_name": "HL_MS1_A28-A29.zip",
+          "original_local_receipt_utc": "2026-12-30T11:19:54.426018+00:00",
+          "prediction_dev_sha256": "96bab98cf2c0edf3ba4be3038dc73d75c41c4c8a6c8b2cfdf6c6bdb6e079d429",
+          "source_sha256": "1c167c7960a83e721d980684e791f87a0485db9400d219b7d8a97f60e75eaa91"
+        }
+      },
+      "final_manifest_entries_checked": 59,
+      "final_zip_sha256": "42ccbc07ab8d366f9bc9058606e72c8a5906ed3a1cf12a7c35afe6941a9f7e28",
+      "prior": "A00",
+      "ranked_dev_candidates": [
+        "A28",
+        "A26",
+        "A21",
+        "A29",
+        "A15",
+        "A13",
+        "A12",
+        "A22",
+        "A07",
+        "A16",
+        "A24",
+        "A10",
+        "A19",
+        "A27",
+        "A14",
+        "A23",
+        "A11",
+        "A20",
+        "A17",
+        "A08",
+        "A18",
+        "A09",
+        "A04",
+        "A05",
+        "A25",
+        "A02",
+        "A06",
+        "A03",
+        "A01",
+        "A00"
+      ],
+      "selected": "A28",
+      "selection_timestamp_independently_certified": false
+    },
+    "B": {
+      "dev_last_feedback_included": true,
+      "files": {
+        "B00": {
+          "dev_feedback_utc": "2026-12-30T09:10:00.158577+00:00",
+          "imports": [
+            "argparse",
+            "csv",
+            "functools",
+            "math"
+          ],
+          "original_accepted_before_feedback": true,
+          "original_archive": "317d14975eb863cebf3017a42eda6c622c7232f230a28f64cffd55ad3429ae5b",
+          "original_archive_name": "HL00_MS1_v1.zip",
+          "original_local_receipt_utc": "2026-12-30T09:08:49.468769+00:00",
+          "prediction_dev_sha256": "a4fc1f8ed9051f738a1d7c86402c1d7e74afaaa7b3cc5d9cb4d467465c2de909",
+          "source_sha256": "0ca00732824611c1d7cb6930535b6e9adb7d6878daf00e2b6703729ed47eb439"
+        },
+        "B28": {
+          "dev_feedback_utc": "2026-12-30T11:04:05.131675+00:00",
+          "imports": [
+            "argparse",
+            "csv",
+            "functools",
+            "math"
+          ],
+          "original_accepted_before_feedback": true,
+          "original_archive": "2379eec927b24fd49cdc06161b776472ecbcc1347fd84faa7f11e7eeb49c3951",
+          "original_archive_name": "MS1_v1_B28-B29.zip",
+          "original_local_receipt_utc": "2026-12-30T11:03:05.797941+00:00",
+          "prediction_dev_sha256": "48f2d5aa20e8cb0efc6a59c5f49a044751bb6467b30638cd5e07a23ba676409d",
+          "source_sha256": "e54468ba116f3df746df60639ee374bd01a2cf878c24aa3dd8ca31c39f180b45"
+        }
+      },
+      "final_manifest_entries_checked": 22,
+      "final_zip_sha256": "b31ae5e6cc20b5cc009d07371768e48e8ba0da9232b2fd3c506d5fb6be020068",
+      "prior": "B00",
+      "ranked_dev_candidates": [
+        "B28",
+        "B25",
+        "B24",
+        "B26",
+        "B21",
+        "B22",
+        "B23",
+        "B20",
+        "B27",
+        "B19",
+        "B17",
+        "B29",
+        "B13",
+        "B10",
+        "B14",
+        "B08",
+        "B11",
+        "B04",
+        "B18",
+        "B09",
+        "B07",
+        "B15",
+        "B00",
+        "B06",
+        "B01",
+        "B12",
+        "B05",
+        "B16",
+        "B02",
+        "B03"
+      ],
+      "selected": "B28",
+      "selection_timestamp_independently_certified": false
+    },
+    "C": {
+      "dev_last_feedback_included": true,
+      "files": {
+        "C00": {
+          "dev_feedback_utc": "2026-12-30T09:10:01.364537+00:00",
+          "imports": [
+            "argparse",
+            "csv",
+            "functools",
+            "math"
+          ],
+          "original_accepted_before_feedback": true,
+          "original_archive": "0b624d54ee7cc7f0812da0f072313fce81590bad88db9c6129e0f7a9add19fde",
+          "original_archive_name": "MS1_v1_C_HL_00.zip",
+          "original_local_receipt_utc": "2026-12-30T09:08:49.472769+00:00",
+          "prediction_dev_sha256": "6586325594722e3e29eb7a991f94680fa98295e2d4618a6b8197cce17b131a92",
+          "source_sha256": "aca37520010ad3c3249a429fc4083b2b4adf29da67f34fb15aecda7fbf0fad7f"
+        },
+        "C26": {
+          "dev_feedback_utc": "2026-12-30T11:07:07.509052+00:00",
+          "imports": [
+            "argparse",
+            "csv",
+            "functools",
+            "math"
+          ],
+          "original_accepted_before_feedback": true,
+          "original_archive": "933de7dc8f87b923b6f67b2303af2c2646ff3bf1deef8aebe9cbe2d633ad9fa4",
+          "original_archive_name": "MS1_v1_C_HL_25-27.zip",
+          "original_local_receipt_utc": "2026-12-30T11:03:07.981925+00:00",
+          "prediction_dev_sha256": "2d2e4c59ae7f20a9933e27d916e079cf8f7560881ba0f79fbf531c33c67622f2",
+          "source_sha256": "77a75c10adf2b5930b5e1ae06cb53d6436db805e76e52778225443a70cd4c2dd"
+        }
+      },
+      "final_manifest_entries_checked": 52,
+      "final_zip_sha256": "991c461851c91947a23b20bdf68653ec6aa7490b3403c960d587e3b593533d47",
+      "prior": "C00",
+      "ranked_dev_candidates": [
+        "C26",
+        "C28",
+        "C27",
+        "C23",
+        "C18",
+        "C20",
+        "C21",
+        "C22",
+        "C19",
+        "C25",
+        "C29",
+        "C24",
+        "C16",
+        "C17",
+        "C13",
+        "C14",
+        "C11",
+        "C10",
+        "C15",
+        "C12",
+        "C09",
+        "C06",
+        "C08",
+        "C02",
+        "C07",
+        "C04",
+        "C05",
+        "C00",
+        "C03",
+        "C01"
+      ],
+      "selected": "C26",
+      "selection_timestamp_independently_certified": false
+    }
+  },
+  "official_csv_sha256": {
+    "A00": "84ad6a387044b0b457b91e47b1f30896c2e9a77171003c64bd8172dd07c7db9d",
+    "A28": "35fb2401035e9129b17e07f671a3e97c7ba7c78fc0ac9e37721fe713ff20cc22",
+    "B00": "d0378daf8a760d54915ecf2f9312ec448bca9c86b14aa748983d4331f117713f",
+    "B28": "283bdbb3e56f9991ab91db01e446d05a8be565810dec801910c177e53ea15889",
+    "C00": "189a96bf56861d657cc52a2aa37ccc0c8bb066e93395c76343e89b8df6569109",
+    "C26": "da1d4a41a045e78dfd45d3dd84c9c673be2984a07954c48e9951c1f25431a465",
+    "aux_hist_gbdt": "523892a33ff69f5233686c27b042fc6be5e2ff33ee756ddb50168a4d8f8cb553",
+    "cnn": "a72088bd270ba19fbe1fbf59abdbca57291c8a1e9048b94efb73c95f4d153b4d",
+    "fit_median": "cd86ae949c13da7ccbdb251014d6f0533666652973a5aece163ebcbb1c33f3f9",
+    "hist_gbdt": "18d8aa5656ac7004d391db67d62d85847bd146497af6e2feec66bd970f053190",
+    "mlp": "2a0a78e231a4c8f7c0373e3771734ef3765ab8a08e888b68d502926cd1c24ef1",
+    "pair_mean": "06e93d346620e98e67c34e6bcc8b719b85538ce5edf1f8905fc15d684eab8067",
+    "zero": "5d668f12038718ddb88bab20dafa8357dce5ca3f8fa98b39f1aa6ff4107d5ca9"
+  },
+  "original_protocol_archive_sha256": "111db372a234eed10f9152aebd10e0d822530d24f0d4347a6471e7dc41521864",
+  "original_test_audit_zip_sha256": "bcc072f50e6f9e5d0ef52c61fe66f22a780f52bb180c7d2b603800c9800d62c6",
+  "pre_score_csv_lock_sha256": "aa1242a8a3ff6e2ee011fbcc557c724ca5d969811a6b47bdd999b40593d06ba7",
+  "python": "3.12.14",
+  "selection_sha256": "af567590a3ad15cb79a0b7d06714a3917a049a59f25707508e699f74acb0d91a",
+  "software": {
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "scikit-learn": "1.8.0",
+    "scipy": "1.17.0",
+    "threadpoolctl": "3.6.0"
+  }
+}

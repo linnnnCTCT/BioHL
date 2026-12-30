@@ -1,0 +1,103 @@
+{
+  "began": "2026-12-29T03:34:33+00:00",
+  "cv": 0.4182225160913706,
+  "dev": 0.48455738506089663,
+  "elapsed_s": 578.08,
+  "evaluations": [
+    {
+      "chromosomes": [
+        3,
+        5
+      ],
+      "complexity": {
+        "features": 79,
+        "kernel_axes": 40,
+        "landmarks": 300,
+        "slopes": 379
+      },
+      "fit_cpu_s": 0.462786,
+      "fit_wall_s": 0.462884,
+      "model_bytes": 2584609,
+      "n": 2845,
+      "pearson": 0.4167957468622955,
+      "predict_cpu_s": 0.220216,
+      "predict_wall_s": 0.220204,
+      "rmse": 0.7646385481075341,
+      "spearman": 0.4043681404276342
+    },
+    {
+      "chromosomes": [
+        2,
+        4,
+        11
+      ],
+      "complexity": {
+        "features": 79,
+        "kernel_axes": 40,
+        "landmarks": 300,
+        "slopes": 379
+      },
+      "fit_cpu_s": 0.498647,
+      "fit_wall_s": 0.498934,
+      "model_bytes": 2647969,
+      "n": 2647,
+      "pearson": 0.4383616230504105,
+      "predict_cpu_s": 0.172764,
+      "predict_wall_s": 0.172797,
+      "rmse": 0.7569427767213401,
+      "spearman": 0.429807959165991
+    },
+    {
+      "chromosomes": [
+        9,
+        10,
+        12,
+        15
+      ],
+      "complexity": {
+        "features": 79,
+        "kernel_axes": 40,
+        "landmarks": 300,
+        "slopes": 379
+      },
+      "fit_cpu_s": 0.438405,
+      "fit_wall_s": 0.438473,
+      "model_bytes": 2581409,
+      "n": 2855,
+      "pearson": 0.41257387393035905,
+      "predict_cpu_s": 0.192528,
+      "predict_wall_s": 0.192553,
+      "rmse": 0.7883815076463643,
+      "spearman": 0.4204914486804868
+    },
+    {
+      "chromosomes": [
+        1,
+        7,
+        14
+      ],
+      "complexity": {
+        "features": 79,
+        "kernel_axes": 40,
+        "landmarks": 300,
+        "slopes": 379
+      },
+      "fit_cpu_s": 0.728974,
+      "fit_wall_s": 0.729161,
+      "model_bytes": 3495009,
+      "n": 1849,
+      "pearson": 0.4783689459502193,
+      "predict_cpu_s": 0.122411,
+      "predict_wall_s": 0.122431,
+      "rmse": 0.7586234803218268,
+      "spearman": 0.48455738506089663
+    }
+  ],
+  "finished": "2026-12-29T03:34:38+00:00",
+  "hypothesis": "Full-fit midranks for discrete counts on a sphere",
+  "id": "19a",
+  "program_sha256": "285eecdf45c9716f37f00a8cbffebd7d1483b8d1000e21d94ec063e0be41de33",
+  "rss_kib": 275084,
+  "score": 0.4403341390812126,
+  "source_bytes": 27173
+}

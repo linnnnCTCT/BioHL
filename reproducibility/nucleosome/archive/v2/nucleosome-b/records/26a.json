@@ -1,0 +1,103 @@
+{
+  "began": "2026-12-29T03:36:52+00:00",
+  "cv": 0.4202463741451643,
+  "dev": 0.48848974863106187,
+  "elapsed_s": 716.98,
+  "evaluations": [
+    {
+      "chromosomes": [
+        3,
+        5
+      ],
+      "complexity": {
+        "features": 143,
+        "kernel_axes": 40,
+        "landmarks": 300,
+        "slopes": 443
+      },
+      "fit_cpu_s": 0.595458,
+      "fit_wall_s": 0.596138,
+      "model_bytes": 2586703,
+      "n": 2845,
+      "pearson": 0.41409413540662104,
+      "predict_cpu_s": 0.213866,
+      "predict_wall_s": 0.213827,
+      "rmse": 0.7661815890239796,
+      "spearman": 0.406231621419423
+    },
+    {
+      "chromosomes": [
+        2,
+        4,
+        11
+      ],
+      "complexity": {
+        "features": 143,
+        "kernel_axes": 40,
+        "landmarks": 300,
+        "slopes": 443
+      },
+      "fit_cpu_s": 0.553133,
+      "fit_wall_s": 0.55409,
+      "model_bytes": 2650063,
+      "n": 2647,
+      "pearson": 0.4403063807190072,
+      "predict_cpu_s": 0.182903,
+      "predict_wall_s": 0.18289,
+      "rmse": 0.7560922174382213,
+      "spearman": 0.4304202968845725
+    },
+    {
+      "chromosomes": [
+        9,
+        10,
+        12,
+        15
+      ],
+      "complexity": {
+        "features": 143,
+        "kernel_axes": 40,
+        "landmarks": 300,
+        "slopes": 443
+      },
+      "fit_cpu_s": 0.51496,
+      "fit_wall_s": 0.514923,
+      "model_bytes": 2583503,
+      "n": 2855,
+      "pearson": 0.4170297092174004,
+      "predict_cpu_s": 0.202744,
+      "predict_wall_s": 0.202925,
+      "rmse": 0.7872836133397779,
+      "spearman": 0.42408720413149725
+    },
+    {
+      "chromosomes": [
+        1,
+        7,
+        14
+      ],
+      "complexity": {
+        "features": 143,
+        "kernel_axes": 40,
+        "landmarks": 300,
+        "slopes": 443
+      },
+      "fit_cpu_s": 0.839464,
+      "fit_wall_s": 0.839485,
+      "model_bytes": 3497103,
+      "n": 1849,
+      "pearson": 0.48055514133228217,
+      "predict_cpu_s": 0.127528,
+      "predict_wall_s": 0.128655,
+      "rmse": 0.7573425769697867,
+      "spearman": 0.48848974863106187
+    }
+  ],
+  "finished": "2026-12-29T03:36:56+00:00",
+  "hypothesis": "Collapsed trigram departure from a fitted local Markov chain",
+  "id": "26a",
+  "program_sha256": "80165f74c724180f32b49d52aeb233b97a3707fd1d653000ba4da5856ec22af8",
+  "rss_kib": 277908,
+  "score": 0.4429941656404635,
+  "source_bytes": 36534
+}

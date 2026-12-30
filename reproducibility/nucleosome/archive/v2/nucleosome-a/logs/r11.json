@@ -1,0 +1,12 @@
+{
+  "agent_seconds": 508.3755886554718,
+  "best": "11c",
+  "best_S": 0.43158770507720173,
+  "finished": "2026-12-29T03:33:23+00:00",
+  "leader": "11c",
+  "leader_S": 0.43158770507720173,
+  "plan": "Are symmetric compositional nonlinearities or within-GC skew penalties more useful than raw entropy?",
+  "round": 11,
+  "round_wall": 3.52053705000003,
+  "stale": 0
+}

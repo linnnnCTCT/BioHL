@@ -1,0 +1,74 @@
+{
+  "S": 0.4555873546879049,
+  "code": {
+    "PROTOCOL.md": "dd4f6fce2992658f4b1064de656fe971ce94f6dd0868a69d4bbe94852128871f",
+    "data-lock.json": "bcf5e94dbbb75b189b9ceb9e6292b1409635096e8d39cfc963f906405fe816e3",
+    "features.py": "95b9e430ca8d4ef0cb9b3feafac781474bc1920821f57e1434214011865f1e5d",
+    "learn.py": "696e3ac880a9d9973c19ccab90bed8040d8fe2dc0005ea7fea823c9bbb567d68",
+    "metrics.py": "ce5a9ba6cdfc6a66be0a65918307de5a8ded41dbd04c686fc36281d2e41af3d8",
+    "rounds/r22.py": "c4384f6319d458d7ae73ee52ddab8e04a4239fe1412d0ad5fd9605086c6a4dfb",
+    "search.py": "1a73dbd8ed79f1aee3027c862e6afd655065342b10065b03b358cd62c406264d"
+  },
+  "cv": {
+    "pearson": 0.423709853440869,
+    "rho": 0.42098510950803264,
+    "rmse": 0.7694416054633875
+  },
+  "dev": {
+    "pearson": 0.4804821621242769,
+    "rho": 0.4901895998677772,
+    "rmse": 0.7573787020241839
+  },
+  "finished": "2026-12-29T03:37:04+00:00",
+  "folds": [
+    {
+      "pearson": 0.4111436282402466,
+      "rho": 0.40389587010252254,
+      "rmse": 0.767112219671769
+    },
+    {
+      "pearson": 0.4416742026772882,
+      "rho": 0.43720967489982343,
+      "rmse": 0.7554982521881622
+    },
+    {
+      "pearson": 0.41831172940507216,
+      "rho": 0.4218497835217522,
+      "rmse": 0.7857143445302313
+    }
+  ],
+  "id": "22c",
+  "nbytes": 11551,
+  "ncols": 203,
+  "peak_kib": 199444,
+  "resources": {
+    "cv_fit_predict": {
+      "cpu": 1.217653673,
+      "wall": 1.219508086000019
+    },
+    "dev_features": {
+      "cpu": 0.07442377200000028,
+      "wall": 0.07441856000002645
+    },
+    "fit": {
+      "cpu": 0.6737107010000001,
+      "wall": 0.6737214839999979
+    },
+    "predict": {
+      "cpu": 0.0032239429999996183,
+      "wall": 0.003220263999992312
+    },
+    "train_features": {
+      "cpu": 0.4819093069999998,
+      "wall": 0.4819251679999752
+    }
+  },
+  "scalars": 1408,
+  "spec": {
+    "alpha": 100,
+    "blocks": "g ramp patch5 word2 word3 gc_spline gc_tri:2200 gc_runs:500 entropy:700 simplex:1400 end_contrast:950 ramp_tensor:1200 sat_ramp:1250",
+    "fit": "res_smooth",
+    "idea": "Landmark kernel residual smoothing"
+  },
+  "started": "2026-12-29T03:37:01+00:00"
+}

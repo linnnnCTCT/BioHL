@@ -1,0 +1,95 @@
+{
+  "began": "2026-12-29T03:29:03+00:00",
+  "cv": 0.37004824734655467,
+  "dev": 0.4284909462109882,
+  "elapsed_s": 243.98,
+  "evaluations": [
+    {
+      "chromosomes": [
+        3,
+        5
+      ],
+      "complexity": {
+        "features": 38,
+        "slopes": 38
+      },
+      "fit_cpu_s": 0.025696,
+      "fit_wall_s": 0.025684,
+      "model_bytes": 955,
+      "n": 2845,
+      "pearson": 0.36023526466760114,
+      "predict_cpu_s": 0.008929,
+      "predict_wall_s": 0.008911,
+      "rmse": 0.7846958434860958,
+      "spearman": 0.3595923164117011
+    },
+    {
+      "chromosomes": [
+        2,
+        4,
+        11
+      ],
+      "complexity": {
+        "features": 38,
+        "slopes": 38
+      },
+      "fit_cpu_s": 0.01268,
+      "fit_wall_s": 0.012668,
+      "model_bytes": 955,
+      "n": 2647,
+      "pearson": 0.3907236905016955,
+      "predict_cpu_s": 0.003371,
+      "predict_wall_s": 0.003364,
+      "rmse": 0.7753417894451169,
+      "spearman": 0.3767395808654215
+    },
+    {
+      "chromosomes": [
+        9,
+        10,
+        12,
+        15
+      ],
+      "complexity": {
+        "features": 38,
+        "slopes": 38
+      },
+      "fit_cpu_s": 0.008689,
+      "fit_wall_s": 0.008676,
+      "model_bytes": 955,
+      "n": 2855,
+      "pearson": 0.3661148917454831,
+      "predict_cpu_s": 0.004949,
+      "predict_wall_s": 0.00494,
+      "rmse": 0.8052006856443394,
+      "spearman": 0.37381284476254134
+    },
+    {
+      "chromosomes": [
+        1,
+        7,
+        14
+      ],
+      "complexity": {
+        "features": 38,
+        "slopes": 38
+      },
+      "fit_cpu_s": 0.014754,
+      "fit_wall_s": 0.014742,
+      "model_bytes": 955,
+      "n": 1849,
+      "pearson": 0.4193775821071074,
+      "predict_cpu_s": 0.00239,
+      "predict_wall_s": 0.002386,
+      "rmse": 0.7841456674397321,
+      "spearman": 0.4284909462109882
+    }
+  ],
+  "finished": "2026-12-29T03:29:03+00:00",
+  "hypothesis": "Purine, amino and weak/strong switching on a trinucleotide background",
+  "id": "01c",
+  "program_sha256": "a26473c7b3d06794b05a6804077dd6548e43a08ce8a59408d147e5e21164b64d",
+  "rss_kib": 107840,
+  "score": 0.3895291469680325,
+  "source_bytes": 1312
+}

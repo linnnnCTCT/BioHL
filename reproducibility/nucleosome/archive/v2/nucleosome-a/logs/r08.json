@@ -1,0 +1,12 @@
+{
+  "agent_seconds": 459.2345268726349,
+  "best": "08a",
+  "best_S": 0.4141985014210158,
+  "finished": "2026-12-29T03:32:34+00:00",
+  "leader": "06b",
+  "leader_S": 0.4147674366487265,
+  "plan": "Do cooperative contact states or a partition over contiguous wraps improve a local summary?",
+  "round": 8,
+  "round_wall": 3.6491006900000116,
+  "stale": 2
+}

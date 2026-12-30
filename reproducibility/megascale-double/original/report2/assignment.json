@@ -1,0 +1,70 @@
+{
+  "dev": {
+    "also_fit_double": 21,
+    "artificial_refs": 4,
+    "backgrounds": 27,
+    "blocks": 49,
+    "clusters": 16,
+    "components": 30,
+    "constituents": 1170,
+    "doubles": 11110,
+    "positions": 72,
+    "singles": 1189,
+    "variants": 12299,
+    "with_double": 27
+  },
+  "disjoint": {
+    "cross_11mer": 0,
+    "cross_DNA": 0,
+    "cross_blocks": 0,
+    "cross_components": 0,
+    "cross_constituents": 0,
+    "cross_raw": 0,
+    "crossing_sites": 0,
+    "duplicate_variants": 0
+  },
+  "fit": {
+    "also_fit_double": 35,
+    "artificial_refs": 3,
+    "backgrounds": 48,
+    "blocks": 52,
+    "clusters": 18,
+    "components": 40,
+    "constituents": 1383,
+    "doubles": 10173,
+    "positions": 2294,
+    "singles": 7541,
+    "variants": 17714,
+    "with_double": 35
+  },
+  "fit_per_ref_min": {
+    "n": 128,
+    "positions": 31
+  },
+  "locked_sha256": {
+    "assignment": "76db6d3208119132b42695cf5b9bb484e96f49c026606844314b3695695ce5b3",
+    "blocks": "2248e1359249b8182104a5f005cffd16cb3afb59ac906eee640dc9776c97baa2",
+    "cycles": "f98193364fdbfe00b9f90b9df512d5d001e3d522e2a8e351a4aa840c96213857"
+  },
+  "population": {
+    "blocks": 157,
+    "components": 102,
+    "cycles": 32737,
+    "references": 48,
+    "structure_clusters": 22
+  },
+  "test": {
+    "also_fit_double": 21,
+    "artificial_refs": 4,
+    "backgrounds": 28,
+    "blocks": 56,
+    "clusters": 17,
+    "components": 32,
+    "constituents": 1201,
+    "doubles": 11454,
+    "positions": 78,
+    "singles": 1225,
+    "variants": 12679,
+    "with_double": 28
+  }
+}

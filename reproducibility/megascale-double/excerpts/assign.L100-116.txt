@@ -1,0 +1,17 @@
+ print(json.dumps(info,indent=2))
+ assert not any(info['disjoint'].values()) and v.n.min()>=50 and v.positions.min()>=10
+ for f in ['fit','dev']:
+  u=info[f];assert u['with_double']>=16 and u['blocks']>=20 and u['doubles']>=1500
+ u=info['test'];assert u['with_double']>=22 and u['blocks']>=30 and u['doubles']>=2000 and u['clusters']>=12 and u['also_fit_double']>=15
+ hashes={}
+ for name,z in [('assignment',idx[['uid','ref','cluster','id','background','split']]),('blocks',b),('cycles',y)]:
+  content=z.sort_values(['block','ab'] if name=='cycles' else ['id'] if name=='assignment' else ['block']).to_csv(index=False).encode()
+  p=ROOT/(name+'.csv')
+  if p.exists():assert p.read_bytes()==content
+  else:p.write_bytes(content)
+  hashes[name]=sha(content)
+ info['locked_sha256']=hashes
+ p=Path('report2/assignment.json');s=json.dumps(info,indent=2,sort_keys=True)+'\n'
+ if p.exists():assert p.read_text()==s
+ else:p.write_text(s)
+if __name__=='__main__':run()

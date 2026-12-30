@@ -1,0 +1,103 @@
+{
+  "began": "2026-12-29T03:37:12+00:00",
+  "cv": 0.41893411657742136,
+  "dev": 0.48358502939948284,
+  "elapsed_s": 737.14,
+  "evaluations": [
+    {
+      "chromosomes": [
+        3,
+        5
+      ],
+      "complexity": {
+        "features": 335,
+        "kernel_axes": 40,
+        "landmarks": 300,
+        "slopes": 635
+      },
+      "fit_cpu_s": 0.625395,
+      "fit_wall_s": 0.625855,
+      "model_bytes": 2592851,
+      "n": 2845,
+      "pearson": 0.4140106352177137,
+      "predict_cpu_s": 0.201619,
+      "predict_wall_s": 0.201673,
+      "rmse": 0.7662002781423095,
+      "spearman": 0.40579528611077875
+    },
+    {
+      "chromosomes": [
+        2,
+        4,
+        11
+      ],
+      "complexity": {
+        "features": 335,
+        "kernel_axes": 40,
+        "landmarks": 300,
+        "slopes": 635
+      },
+      "fit_cpu_s": 0.601611,
+      "fit_wall_s": 0.601638,
+      "model_bytes": 2656211,
+      "n": 2647,
+      "pearson": 0.4385749984683719,
+      "predict_cpu_s": 0.193267,
+      "predict_wall_s": 0.193284,
+      "rmse": 0.7568536197427285,
+      "spearman": 0.42975863474582787
+    },
+    {
+      "chromosomes": [
+        9,
+        10,
+        12,
+        15
+      ],
+      "complexity": {
+        "features": 335,
+        "kernel_axes": 40,
+        "landmarks": 300,
+        "slopes": 635
+      },
+      "fit_cpu_s": 0.608764,
+      "fit_wall_s": 0.608766,
+      "model_bytes": 2589651,
+      "n": 2855,
+      "pearson": 0.41404210344749326,
+      "predict_cpu_s": 0.262618,
+      "predict_wall_s": 0.262668,
+      "rmse": 0.7888039799682525,
+      "spearman": 0.4212484288756575
+    },
+    {
+      "chromosomes": [
+        1,
+        7,
+        14
+      ],
+      "complexity": {
+        "features": 335,
+        "kernel_axes": 40,
+        "landmarks": 300,
+        "slopes": 635
+      },
+      "fit_cpu_s": 1.052849,
+      "fit_wall_s": 1.052927,
+      "model_bytes": 3503251,
+      "n": 1849,
+      "pearson": 0.4775521998107594,
+      "predict_cpu_s": 0.131335,
+      "predict_wall_s": 0.131316,
+      "rmse": 0.7587566141124668,
+      "spearman": 0.48358502939948284
+    }
+  ],
+  "finished": "2026-12-29T03:37:17+00:00",
+  "hypothesis": "Four-base second-order conditional residual tensor",
+  "id": "27b",
+  "program_sha256": "361dd8d76067b4eaac774dfc63de326c7d2a52615ad7dc20bc0590380e9ff4ce",
+  "rss_kib": 348880,
+  "score": 0.44048442085144185,
+  "source_bytes": 37936
+}

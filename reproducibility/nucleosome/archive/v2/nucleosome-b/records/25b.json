@@ -1,0 +1,103 @@
+{
+  "began": "2026-12-29T03:36:31+00:00",
+  "cv": 0.4187218529740118,
+  "dev": 0.4833925897032442,
+  "elapsed_s": 696.67,
+  "evaluations": [
+    {
+      "chromosomes": [
+        3,
+        5
+      ],
+      "complexity": {
+        "features": 79,
+        "kernel_axes": 40,
+        "landmarks": 300,
+        "slopes": 379
+      },
+      "fit_cpu_s": 0.687716,
+      "fit_wall_s": 0.687693,
+      "model_bytes": 839688,
+      "n": 2845,
+      "pearson": 0.41402322795989527,
+      "predict_cpu_s": 0.22184,
+      "predict_wall_s": 0.221799,
+      "rmse": 0.7659168252120603,
+      "spearman": 0.40527220158318855
+    },
+    {
+      "chromosomes": [
+        2,
+        4,
+        11
+      ],
+      "complexity": {
+        "features": 79,
+        "kernel_axes": 40,
+        "landmarks": 300,
+        "slopes": 379
+      },
+      "fit_cpu_s": 0.516979,
+      "fit_wall_s": 0.51903,
+      "model_bytes": 839688,
+      "n": 2647,
+      "pearson": 0.43685913973423973,
+      "predict_cpu_s": 0.179534,
+      "predict_wall_s": 0.179512,
+      "rmse": 0.7575357126875891,
+      "spearman": 0.42860955786392374
+    },
+    {
+      "chromosomes": [
+        9,
+        10,
+        12,
+        15
+      ],
+      "complexity": {
+        "features": 79,
+        "kernel_axes": 40,
+        "landmarks": 300,
+        "slopes": 379
+      },
+      "fit_cpu_s": 0.48557,
+      "fit_wall_s": 0.485596,
+      "model_bytes": 839688,
+      "n": 2855,
+      "pearson": 0.4151247949150666,
+      "predict_cpu_s": 0.193695,
+      "predict_wall_s": 0.19365,
+      "rmse": 0.7880036201634725,
+      "spearman": 0.42228379947492317
+    },
+    {
+      "chromosomes": [
+        1,
+        7,
+        14
+      ],
+      "complexity": {
+        "features": 79,
+        "kernel_axes": 40,
+        "landmarks": 300,
+        "slopes": 379
+      },
+      "fit_cpu_s": 0.725603,
+      "fit_wall_s": 0.729723,
+      "model_bytes": 839688,
+      "n": 1849,
+      "pearson": 0.47610181341836183,
+      "predict_cpu_s": 0.103957,
+      "predict_wall_s": 0.103936,
+      "rmse": 0.7594326294336666,
+      "spearman": 0.4833925897032442
+    }
+  ],
+  "finished": "2026-12-29T03:36:36+00:00",
+  "hypothesis": "Bounded sine transform on interpolated quantile knots",
+  "id": "25b",
+  "program_sha256": "4d623ffa086ab19bd9b5b3d3b3a0f8fdac57324bab3fd430f7853fcb8f700cec",
+  "rss_kib": 272460,
+  "score": 0.44027876521708925,
+  "source_bytes": 35091
+}

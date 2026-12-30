@@ -1,0 +1,32 @@
+{
+  "dev": {
+    "better_pairs": 36,
+    "better_references": 20,
+    "counts": {
+      "better": 6409,
+      "common_large": 3525,
+      "fixed": 54,
+      "new": 28,
+      "rows": 11110,
+      "worse": 4701
+    },
+    "delta": -0.05910438193558575,
+    "omit_one_max": -0.05144672726487883,
+    "omit_one_min": -0.0653655550442614
+  },
+  "fit": {
+    "better_pairs": 40,
+    "better_references": 29,
+    "counts": {
+      "better": 6845,
+      "common_large": 4140,
+      "fixed": 38,
+      "new": 35,
+      "rows": 10173,
+      "worse": 3328
+    },
+    "delta": -0.0771261016423495,
+    "omit_one_max": -0.07237382704805602,
+    "omit_one_min": -0.08182751155006811
+  }
+}

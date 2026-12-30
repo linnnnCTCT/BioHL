@@ -1,0 +1,95 @@
+{
+  "began": "2026-12-29T03:30:22+00:00",
+  "cv": 0.3990169549033471,
+  "dev": 0.46364528960837775,
+  "elapsed_s": 324.83,
+  "evaluations": [
+    {
+      "chromosomes": [
+        3,
+        5
+      ],
+      "complexity": {
+        "features": 51,
+        "slopes": 51
+      },
+      "fit_cpu_s": 0.111729,
+      "fit_wall_s": 0.112001,
+      "model_bytes": 1221,
+      "n": 2845,
+      "pearson": 0.37801450042561147,
+      "predict_cpu_s": 0.048299,
+      "predict_wall_s": 0.048282,
+      "rmse": 0.7806763759784885,
+      "spearman": 0.3828141498521941
+    },
+    {
+      "chromosomes": [
+        2,
+        4,
+        11
+      ],
+      "complexity": {
+        "features": 51,
+        "slopes": 51
+      },
+      "fit_cpu_s": 0.095595,
+      "fit_wall_s": 0.095586,
+      "model_bytes": 1221,
+      "n": 2647,
+      "pearson": 0.4138693678789724,
+      "predict_cpu_s": 0.043254,
+      "predict_wall_s": 0.043241,
+      "rmse": 0.7666361843187636,
+      "spearman": 0.41209305013516484
+    },
+    {
+      "chromosomes": [
+        9,
+        10,
+        12,
+        15
+      ],
+      "complexity": {
+        "features": 51,
+        "slopes": 51
+      },
+      "fit_cpu_s": 0.09534,
+      "fit_wall_s": 0.095605,
+      "model_bytes": 1221,
+      "n": 2855,
+      "pearson": 0.3929928501187802,
+      "predict_cpu_s": 0.045884,
+      "predict_wall_s": 0.045872,
+      "rmse": 0.7956526887432395,
+      "spearman": 0.4021436647226823
+    },
+    {
+      "chromosomes": [
+        1,
+        7,
+        14
+      ],
+      "complexity": {
+        "features": 51,
+        "slopes": 51
+      },
+      "fit_cpu_s": 0.173948,
+      "fit_wall_s": 0.174415,
+      "model_bytes": 1221,
+      "n": 1849,
+      "pearson": 0.4615930282905691,
+      "predict_cpu_s": 0.030491,
+      "predict_wall_s": 0.03048,
+      "rmse": 0.7668756814893484,
+      "spearman": 0.46364528960837775
+    }
+  ],
+  "finished": "2026-12-29T03:30:24+00:00",
+  "hypothesis": "Hinge bank over signed composition projections",
+  "id": "06a",
+  "program_sha256": "d7c5428c103d638a02bdf7e8b7ae68c57fc6c4f749229c4deccde471f4493fb4",
+  "rss_kib": 207944,
+  "score": 0.4205597331383573,
+  "source_bytes": 7630
+}

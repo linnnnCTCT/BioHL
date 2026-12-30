@@ -1,0 +1,120 @@
+<!doctype html><html lang="zh-Hans"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer"><title>MS1-v1 · 终评与配对区间</title>
+<style>
+:root{font-family:system-ui,"Noto Sans CJK SC","Microsoft YaHei",sans-serif;background:#f1f4f5;color:#152f3e}
+body{max-width:1050px;margin:30px auto;padding:0 2%}main{background:white;padding:clamp(20px,4vw,54px);border-top:6px solid #007267;box-shadow:0 2px 6px #172d3d10}
+h1{font-size:clamp(26px,4vw,36px);line-height:1.3;letter-spacing:-.02em;margin:0 0 12px}
+h2{font-size:23px;margin:2.3em 0 .8em;border-top:1px solid #d0ddeb;padding-top:1em}
+h3,figcaption{font-size:18px;font-weight:700;margin:1.75em 0 .6em}
+p{font-size:16px;line-height:1.85;margin:1em 0;overflow-wrap:anywhere}h1+p{color:#007267;font-size:14px;font-weight:650;margin-bottom:2em}
+h1+p+p{background:#eaf6f3;padding:18px 20px;border-left:3px solid #007267}
+strong{color:#005f59}a{color:#145a85;text-underline-offset:3px}
+table,svg{font-size:14px;font-variant-numeric:tabular-nums;width:100%;border-collapse:collapse;white-space:nowrap}td,th{padding:10px 9px;text-align:right;border-bottom:1px solid #dae3e7}
+td:first-child,th:first-child{text-align:left;font-weight:650}th{background:#203e50;color:#fff;font-size:13px}
+tr:nth-child(even){background:#f4f8fa}tr.chosen{background:#eaf6f3;color:#074f4a}tbody tr:hover{background:#fef2d0}
+.wide{overflow-x:auto;margin:1em 0}figure{margin:1.2em 0;padding:18px;border:1px solid #ccdedf;border-radius:6px}
+figure p{font-size:14px;color:#425b68}figcaption{margin-top:0}svg{min-width:645px;display:block;font-size:15px}
+figure label{display:inline-block;border-radius:4px;padding:6px 10px;color:#264c5d;cursor:pointer;font-size:14px;margin-right:8px}
+input:checked+label{background:#0c5f5c;color:#fff}input{accent-color:#0c5f5c}
+#cc:checked~.proteins,#pp:checked~.clusters{display:none}
+@media print{body{margin:0;padding:0}main{padding:0;box-shadow:none}h2,h3{break-after:avoid}p,figure,tr{break-inside:avoid}table,th,td{font-size:9pt;padding:4px}p{font-size:10pt}figure label,input{display:none}.wide{overflow:visible}svg{min-width:0}*{print-color-adjust:exact}}
+</style></head><body><main>
+<h1>MegaScale 单点替换折叠稳定性终评</h1>
+<p>MS1-v1　·　主试私有　·　28,172 条既有测量　·　28 个未见蛋白　·　21 个官方簇</p>
+<p><strong>A28 在本次序列条件下的逐蛋白 Spearman 中位数最高，为 0.60802。</strong> 与最强固定序列对照梯度提升树相比，差值为 +0.05767，配对 95% 簇区间为 [−0.01256, 0.08751]。区间包含零，不能据此断定 A28 在新蛋白上的排序稳定优于该树。两者的合并 MAE 分别为 0.66871 和 0.67061 kcal/mol，差值很小。</p>
+<p>三组终版相对各自初始版的合并 MAE 均下降。A28、B28 的主指标差值区间在零以上，B28 下界接近零。C26 的主指标差值区间含零。C26 相对 B28 的 MAE 低 0.04425 kcal/mol，主指标仅高 0.00633。仅凭这三条开发轨迹无法分离反馈方式、先验和拟合权限的影响。</p>
+<h2>1　序列条件下的同样本结果</h2>
+<p>各组从包含 00 的 30 个候选中，按固定 DEV 的逐蛋白 Spearman 中位数选出终版。未出现精确并列。TEST 仅评三项终版、三项 00 先验和七个固定对照。全程没有用 TEST 选择或修改模型。</p>
+<div class="wide"><table><thead><tr><th>版本</th><th>蛋白 ρ 中位数</th><th>中位数 95% 簇区间</th><th>蛋白 ρ 均值</th><th>MAE</th><th>RMSE</th><th>Pearson</th><th>合并 ρ</th></tr></thead><tbody>
+<tr class="chosen"><td>A28</td><td>0.60802</td><td>[0.52229, 0.65642]</td><td>0.58750</td><td>0.66871</td><td>0.88875</td><td>0.54496</td><td>0.51982</td></tr>
+<tr><td>A00</td><td>0.44399</td><td>[0.39655, 0.56311]</td><td>0.46479</td><td>0.80898</td><td>1.04991</td><td>0.48173</td><td>0.41664</td></tr>
+<tr class="chosen"><td>B28</td><td>0.49147</td><td>[0.42918, 0.53752]</td><td>0.48202</td><td>0.73710</td><td>1.01285</td><td>0.47349</td><td>0.43283</td></tr>
+<tr><td>B00</td><td>0.46219</td><td>[0.39610, 0.50093]</td><td>0.43250</td><td>0.90747</td><td>1.18931</td><td>0.44993</td><td>0.39610</td></tr>
+<tr class="chosen"><td>C26</td><td>0.49780</td><td>[0.40858, 0.55867]</td><td>0.48040</td><td>0.69285</td><td>0.93341</td><td>0.47070</td><td>0.42997</td></tr>
+<tr><td>C00</td><td>0.46066</td><td>[0.40732, 0.52265]</td><td>0.46464</td><td>0.82088</td><td>1.10218</td><td>0.47402</td><td>0.40998</td></tr>
+<tr><td>替换对均值</td><td>0.52164</td><td>[0.46431, 0.56827]</td><td>0.51243</td><td>0.70532</td><td>0.92024</td><td>0.49564</td><td>0.46044</td></tr>
+<tr><td>序列梯度提升树</td><td>0.55035</td><td>[0.50562, 0.60528]</td><td>0.55278</td><td>0.67061</td><td>0.88637</td><td>0.54743</td><td>0.51484</td></tr>
+<tr><td>MLP</td><td>0.45037</td><td>[0.40396, 0.52749]</td><td>0.46094</td><td>0.74493</td><td>1.01190</td><td>0.45285</td><td>0.42416</td></tr>
+<tr><td>CNN</td><td>0.43477</td><td>[0.36813, 0.50718]</td><td>0.44694</td><td>0.76162</td><td>0.98797</td><td>0.48066</td><td>0.42505</td></tr>
+<tr><td>恒为零</td><td>—</td><td>—</td><td>—</td><td>0.83924</td><td>1.25914</td><td>—</td><td>—</td></tr>
+<tr><td>FIT 中位数</td><td>—</td><td>—</td><td>—</td><td>0.77483</td><td>1.07162</td><td>—</td><td>—</td></tr>
+</tbody></table></div>
+<p>ρ 表示 Spearman 等级相关。每个蛋白内并列取平均秩，28 个系数等权汇总，主指标为中间两个数的均值。MAE、RMSE、Pearson 与合并 ρ 对全部记录计算。两个常数对照的相关系数无定义，保留其误差。误差单位均为 kcal/mol。</p>
+<p>A28 使用 FIT 标签进行非神经统计学习。A00、B00、C00 均为看反馈前冻结的先验。B28、C26 未用标签直接拟合，已多次参考 DEV 汇总。C 额外收到预登记的分组和匹配反馈。相同候选数不能保证相同的人力或计算开销。</p>
+<h3>结构辅助对照</h3>
+<div class="wide"><table><thead><tr><th>版本</th><th>蛋白 ρ 中位数</th><th>中位数 95% 簇区间</th><th>蛋白 ρ 均值</th><th>MAE</th><th>RMSE</th><th>Pearson</th><th>合并 ρ</th></tr></thead><tbody>
+<tr><td>序列加 WT 结构树</td><td>0.65014</td><td>[0.62737, 0.69977]</td><td>0.64789</td><td>0.60524</td><td>0.80164</td><td>0.65686</td><td>0.60494</td></tr>
+</tbody></table></div>
+<p>此树额外读取公开的 WT AlphaFold 模型主链坐标，从 Cα 几何量取得距离、邻居数等特征。模型超参数与序列树相同。三组作者均走序列主轨，辅助行单列，不参与主轨名次或配对胜负判断。</p>
+<h2>2　与初始版和强对照的配对差</h2>
+<p>差值为左侧版本减右侧版本。相关系数上升表示排序改善，误差下降表示预测更接近测量。括号内为按官方簇重采样的 95% 百分位区间。每次重采样先分别计算两个中位数，再取差。</p>
+<figure><figcaption>逐蛋白 Spearman 中位数的配对差</figcaption><p>点为差值，横线为 95% 区间。虚线表示两项相同。正值表示左侧版本的中位数较高。</p><input type="radio" id="cc" name="unit" checked><label for="cc">按 21 个簇抽样</label><input type="radio" id="pp" name="unit"><label for="pp">按 28 个蛋白抽样</label><div class="wide clusters"><svg viewBox="0 0 886 372" role="img" aria-label="配对中位数差及百分位区间"><title>同批测量的模型差值</title><path d="M253.125 30v326" stroke="#e0e9ed" stroke-dasharray="4 4" /><text x="253.125" y="21" text-anchor="middle" fill="#57707e">-0.1</text><path d="M379.375 30v326" stroke="#7b858f" stroke-dasharray="4 4" /><text x="379.375" y="21" text-anchor="middle" fill="#57707e">0.0</text><path d="M505.625 30v326" stroke="#e0e9ed" stroke-dasharray="4 4" /><text x="505.625" y="21" text-anchor="middle" fill="#57707e">0.1</text><path d="M631.875 30v326" stroke="#e0e9ed" stroke-dasharray="4 4" /><text x="631.875" y="21" text-anchor="middle" fill="#57707e">0.2</text><text x="858" y="21" text-anchor="end" fill="#57707e">差值</text><g><title>A28 − A00　+0.16403 [0.05559, 0.21472]</title><text x="10" y="55">A28 − A00</text><path d="M449.56042207291 50H650.4530392974175M449.56042207291 45v10M650.4530392974175 45v10" stroke="#006d64" stroke-width="2.4" fill="none"/><circle cx="586.4582703183886" cy="50" r="5.3" fill="#006d64" stroke="white" stroke-width="1.2"/><text x="858" y="55" text-anchor="end" fill="#006d64">+0.16403</text></g><g><title>B28 − B00　+0.02927 [0.00177, 0.09116]</title><text x="10" y="89">B28 − B00</text><path d="M381.61419022322167 84H494.46186594246177M381.61419022322167 79v10M494.46186594246177 79v10" stroke="#006d64" stroke-width="2.4" fill="none"/><circle cx="416.3319712209932" cy="84" r="5.3" fill="#006d64" stroke="white" stroke-width="1.2"/><text x="858" y="89" text-anchor="end" fill="#006d64">+0.02927</text></g><g><title>C26 − C00　+0.03714 [-0.02386, 0.06701]</title><text x="10" y="123">C26 − C00</text><path d="M349.248352478706 118H463.9752773497516M349.248352478706 113v10M463.9752773497516 113v10" stroke="#006d64" stroke-width="2.4" fill="none"/><circle cx="426.2651900031117" cy="118" r="5.3" fill="#006d64" stroke="white" stroke-width="1.2"/><text x="858" y="123" text-anchor="end" fill="#006d64">+0.03714</text></g><path d="M10 141h856" stroke="#d2dfe6" /><g><title>A28 − 序列树　+0.05767 [-0.01256, 0.08751]</title><text x="10" y="169">A28 − 序列树</text><path d="M363.5143012311171 164H489.853631972568M363.5143012311171 159v10M489.853631972568 159v10" stroke="#295d92" stroke-width="2.4" fill="none"/><circle cx="452.1770937272497" cy="164" r="5.3" fill="#295d92" stroke="white" stroke-width="1.2"/><text x="858" y="169" text-anchor="end" fill="#295d92">+0.05767</text></g><g><title>B28 − 序列树　-0.05888 [-0.10416, -0.01365]</title><text x="10" y="203">B28 − 序列树</text><path d="M247.87568670018817 198H362.14472852322217M247.87568670018817 193v10M362.14472852322217 193v10" stroke="#295d92" stroke-width="2.4" fill="none"/><circle cx="305.033150567924" cy="198" r="5.3" fill="#295d92" stroke="white" stroke-width="1.2"/><text x="858" y="203" text-anchor="end" fill="#295d92">-0.05888</text></g><g><title>C26 − 序列树　-0.05255 [-0.11714, 0.00418]</title><text x="10" y="237">C26 − 序列树</text><path d="M231.49174297645186 232H384.6460269968973M231.49174297645186 227v10M384.6460269968973 227v10" stroke="#295d92" stroke-width="2.4" fill="none"/><circle cx="313.02806557256196" cy="232" r="5.3" fill="#295d92" stroke="white" stroke-width="1.2"/><text x="858" y="237" text-anchor="end" fill="#295d92">-0.05255</text></g><path d="M10 255h856" stroke="#d2dfe6" /><g><title>A28 − B28　+0.11655 [0.03559, 0.15936]</title><text x="10" y="283">A28 − B28</text><path d="M424.3109998756816 278H580.5682058112611M424.3109998756816 273v10M580.5682058112611 273v10" stroke="#745786" stroke-width="2.4" fill="none"/><circle cx="526.5189431593258" cy="278" r="5.3" fill="#745786" stroke="white" stroke-width="1.2"/><text x="858" y="283" text-anchor="end" fill="#745786">+0.11655</text></g><g><title>A28 − C26　+0.11022 [0.03223, 0.16060]</title><text x="10" y="317">A28 − C26</text><path d="M420.0617237982806 312H582.127663028139M420.0617237982806 307v10M582.127663028139 307v10" stroke="#745786" stroke-width="2.4" fill="none"/><circle cx="518.5240281546877" cy="312" r="5.3" fill="#745786" stroke="white" stroke-width="1.2"/><text x="858" y="317" text-anchor="end" fill="#745786">+0.11022</text></g><g><title>B28 − C26　-0.00633 [-0.02767, 0.03997]</title><text x="10" y="351">B28 − C26</text><path d="M344.44109432003006 346H429.83752317691824M344.44109432003006 341v10M429.83752317691824 341v10" stroke="#745786" stroke-width="2.4" fill="none"/><circle cx="371.38008499536204" cy="346" r="5.3" fill="#745786" stroke="white" stroke-width="1.2"/><text x="858" y="351" text-anchor="end" fill="#745786">-0.00633</text></g></svg></div><div class="wide proteins"><svg viewBox="0 0 886 372" role="img" aria-label="配对中位数差及百分位区间"><title>同批测量的模型差值</title><path d="M253.125 30v326" stroke="#e0e9ed" stroke-dasharray="4 4" /><text x="253.125" y="21" text-anchor="middle" fill="#57707e">-0.1</text><path d="M379.375 30v326" stroke="#7b858f" stroke-dasharray="4 4" /><text x="379.375" y="21" text-anchor="middle" fill="#57707e">0.0</text><path d="M505.625 30v326" stroke="#e0e9ed" stroke-dasharray="4 4" /><text x="505.625" y="21" text-anchor="middle" fill="#57707e">0.1</text><path d="M631.875 30v326" stroke="#e0e9ed" stroke-dasharray="4 4" /><text x="631.875" y="21" text-anchor="middle" fill="#57707e">0.2</text><text x="858" y="21" text-anchor="end" fill="#57707e">差值</text><g><title>A28 − A00　+0.16403 [0.07064, 0.21351]</title><text x="10" y="55">A28 − A00</text><path d="M468.5530611557862 50H648.9375782937421M468.5530611557862 45v10M648.9375782937421 45v10" stroke="#006d64" stroke-width="2.4" fill="none"/><circle cx="586.4582703183886" cy="50" r="5.3" fill="#006d64" stroke="white" stroke-width="1.2"/><text x="858" y="55" text-anchor="end" fill="#006d64">+0.16403</text></g><g><title>B28 − B00　+0.02927 [0.00572, 0.08435]</title><text x="10" y="89">B28 − B00</text><path d="M386.6009070905541 84H485.8721466815373M386.6009070905541 79v10M485.8721466815373 79v10" stroke="#006d64" stroke-width="2.4" fill="none"/><circle cx="416.3319712209932" cy="84" r="5.3" fill="#006d64" stroke="white" stroke-width="1.2"/><text x="858" y="89" text-anchor="end" fill="#006d64">+0.02927</text></g><g><title>C26 − C00　+0.03714 [-0.00987, 0.06758]</title><text x="10" y="123">C26 − C00</text><path d="M366.91953845802493 118H464.6983014495931M366.91953845802493 113v10M464.6983014495931 113v10" stroke="#006d64" stroke-width="2.4" fill="none"/><circle cx="426.2651900031117" cy="118" r="5.3" fill="#006d64" stroke="white" stroke-width="1.2"/><text x="858" y="123" text-anchor="end" fill="#006d64">+0.03714</text></g><path d="M10 141h856" stroke="#d2dfe6" /><g><title>A28 − 序列树　+0.05767 [-0.00972, 0.08695]</title><text x="10" y="169">A28 − 序列树</text><path d="M367.0974948182675 164H489.15379273581726M367.0974948182675 159v10M489.15379273581726 159v10" stroke="#295d92" stroke-width="2.4" fill="none"/><circle cx="452.1770937272497" cy="164" r="5.3" fill="#295d92" stroke="white" stroke-width="1.2"/><text x="858" y="169" text-anchor="end" fill="#295d92">+0.05767</text></g><g><title>B28 − 序列树　-0.05888 [-0.09667, -0.02040]</title><text x="10" y="203">B28 − 序列树</text><path d="M257.32647718675736 198H353.6168280967627M257.32647718675736 193v10M353.6168280967627 193v10" stroke="#295d92" stroke-width="2.4" fill="none"/><circle cx="305.033150567924" cy="198" r="5.3" fill="#295d92" stroke="white" stroke-width="1.2"/><text x="858" y="203" text-anchor="end" fill="#295d92">-0.05888</text></g><g><title>C26 − 序列树　-0.05255 [-0.10920, -0.01448]</title><text x="10" y="237">C26 − 序列树</text><path d="M241.5155005596424 232H361.09183585183087M241.5155005596424 227v10M361.09183585183087 227v10" stroke="#295d92" stroke-width="2.4" fill="none"/><circle cx="313.02806557256196" cy="232" r="5.3" fill="#295d92" stroke="white" stroke-width="1.2"/><text x="858" y="237" text-anchor="end" fill="#295d92">-0.05255</text></g><path d="M10 255h856" stroke="#d2dfe6" /><g><title>A28 − B28　+0.11655 [0.04158, 0.15744]</title><text x="10" y="283">A28 − B28</text><path d="M431.8638290366375 278H578.1487375698157M431.8638290366375 273v10M578.1487375698157 273v10" stroke="#745786" stroke-width="2.4" fill="none"/><circle cx="526.5189431593258" cy="278" r="5.3" fill="#745786" stroke="white" stroke-width="1.2"/><text x="858" y="283" text-anchor="end" fill="#745786">+0.11655</text></g><g><title>A28 − C26　+0.11022 [0.03823, 0.15737]</title><text x="10" y="317">A28 − C26</text><path d="M427.64613777106774 312H578.0496827297907M427.64613777106774 307v10M578.0496827297907 307v10" stroke="#745786" stroke-width="2.4" fill="none"/><circle cx="518.5240281546877" cy="312" r="5.3" fill="#745786" stroke="white" stroke-width="1.2"/><text x="858" y="317" text-anchor="end" fill="#745786">+0.11022</text></g><g><title>B28 − C26　-0.00633 [-0.02320, 0.03063]</title><text x="10" y="351">B28 − C26</text><path d="M350.08556457534723 346H418.04820818425856M350.08556457534723 341v10M418.04820818425856 341v10" stroke="#745786" stroke-width="2.4" fill="none"/><circle cx="371.38008499536204" cy="346" r="5.3" fill="#745786" stroke="white" stroke-width="1.2"/><text x="858" y="351" text-anchor="end" fill="#745786">-0.00633</text></g></svg></div></figure>
+<div class="wide"><table><thead><tr><th>比较</th><th>蛋白 ρ 中位数差 [95% 区间]</th><th>合并 MAE 差 [95% 区间]</th></tr></thead><tbody>
+<tr><td>A28 − A00</td><td>+0.16403 [0.05559, 0.21472]</td><td>-0.14027 [-0.18767, -0.09521]</td></tr>
+<tr><td>B28 − B00</td><td>+0.02927 [0.00177, 0.09116]</td><td>-0.17037 [-0.23098, -0.11580]</td></tr>
+<tr><td>C26 − C00</td><td>+0.03714 [-0.02386, 0.06701]</td><td>-0.12803 [-0.18470, -0.07541]</td></tr>
+<tr><td>A28 − 序列树</td><td>+0.05767 [-0.01256, 0.08751]</td><td>-0.00191 [-0.03209, 0.03240]</td></tr>
+<tr><td>B28 − 序列树</td><td>-0.05888 [-0.10416, -0.01365]</td><td>+0.06648 [0.01884, 0.11366]</td></tr>
+<tr><td>C26 − 序列树</td><td>-0.05255 [-0.11714, 0.00418]</td><td>+0.02224 [-0.00799, 0.05253]</td></tr>
+<tr><td>A28 − B28</td><td>+0.11655 [0.03559, 0.15936]</td><td>-0.06839 [-0.10067, -0.03833]</td></tr>
+<tr><td>A28 − C26</td><td>+0.11022 [0.03223, 0.16060]</td><td>-0.02414 [-0.04373, -0.00235]</td></tr>
+<tr><td>B28 − C26</td><td>-0.00633 [-0.02767, 0.03997]</td><td>+0.04425 [0.02044, 0.06931]</td></tr>
+</tbody></table></div>
+<p><strong>排序和误差给出不同信息。</strong> A28 相对序列树的等权平均 ρ 高 0.03472，簇区间为 [0.01059, 0.05488]。这一辅助结果与主指标的区间不同。A28 的合并 RMSE 高 0.00238，Pearson 低 0.00247，两项差值的区间均含零。B28 相对序列树的主指标和 MAE 均落后。C26 相对序列树的主指标点值较低，簇区间含零。</p>
+<h3>其他固定序列对照</h3>
+<div class="wide"><table><thead><tr><th>终版</th><th>相对替换对均值</th><th>相对 MLP</th><th>相对 CNN</th></tr></thead><tbody>
+<tr class="chosen"><td>A28</td><td>+0.08637 [0.00917, 0.14465]</td><td>+0.15765 [0.07787, 0.19263]</td><td>+0.17324 [0.09509, 0.20421]</td></tr>
+<tr class="chosen"><td>B28</td><td>-0.03018 [-0.05586, 0.01049]</td><td>+0.04110 [-0.02162, 0.10190]</td><td>+0.05669 [-0.02055, 0.11033]</td></tr>
+<tr class="chosen"><td>C26</td><td>-0.02384 [-0.06599, 0.02109]</td><td>+0.04743 [-0.04427, 0.11522]</td><td>+0.06302 [-0.00906, 0.12330]</td></tr>
+</tbody></table></div>
+<p>上表均为主指标差。固定序列树在内部序列对照中表现最好。A28 相对替换对均值、MLP 和 CNN 的中位数差值区间都在零以上。B28、C26 与这三个对照的主指标差值区间均含零。尽管 C26 的 MAE 低于替换对均值，C26 的排序点值更低。</p>
+<h3>以蛋白为抽样单位的敏感性分析</h3>
+<div class="wide"><table><thead><tr><th>比较</th><th>21 簇主区间</th><th>28 蛋白敏感性区间</th></tr></thead><tbody>
+<tr><td>A28 − A00</td><td>[0.05559, 0.21472]</td><td>[0.07064, 0.21351]</td></tr>
+<tr><td>B28 − B00</td><td>[0.00177, 0.09116]</td><td>[0.00572, 0.08435]</td></tr>
+<tr><td>C26 − C00</td><td>[-0.02386, 0.06701]</td><td>[-0.00987, 0.06758]</td></tr>
+<tr><td>A28 − 序列树</td><td>[-0.01256, 0.08751]</td><td>[-0.00972, 0.08695]</td></tr>
+<tr><td>B28 − 序列树</td><td>[-0.10416, -0.01365]</td><td>[-0.09667, -0.02040]</td></tr>
+<tr><td>C26 − 序列树</td><td>[-0.11714, 0.00418]</td><td>[-0.10920, -0.01448]</td></tr>
+</tbody></table></div>
+<p>按蛋白独立抽样忽略同簇依赖。C26 与序列树的主指标差在按蛋白抽样时区间低于零，按簇时上端越过零。C26 与 C00 的平均 ρ 差也受抽样单位影响。解释以预登记的簇区间为主。</p>
+<p>固定随机种子 31017，配对有放回抽取 21 个簇，每次带入所抽簇中的所有蛋白，重复 10,000 次。蛋白敏感性分析每次抽取 28 个蛋白。每组模型使用相同抽样索引。合并误差及 Pearson 均基于重采样记录的充分统计量计算。区间为 2.5% 和 97.5% 线性分位数，未作多重比较校正，也未计入重新训练或重做 DEV 选优的不确定性。</p>
+<h2>3　开发集选优和解释范围</h2>
+<div class="wide"><table><thead><tr><th>版本</th><th>DEV 主指标</th><th>TEST 主指标</th><th>TEST 减 DEV</th></tr></thead><tbody>
+<tr class="chosen"><td>A28</td><td>0.62776</td><td>0.60802</td><td>-0.01974</td></tr>
+<tr><td>A00</td><td>0.48279</td><td>0.44399</td><td>-0.03880</td></tr>
+<tr class="chosen"><td>B28</td><td>0.51493</td><td>0.49147</td><td>-0.02346</td></tr>
+<tr><td>B00</td><td>0.43697</td><td>0.46219</td><td>+0.02522</td></tr>
+<tr class="chosen"><td>C26</td><td>0.52705</td><td>0.49780</td><td>-0.02925</td></tr>
+<tr><td>C00</td><td>0.46765</td><td>0.46066</td><td>-0.00700</td></tr>
+</tbody></table></div>
+<p>开发集和终测集的蛋白组成不同，不能把两个点值之差直接解释为过拟合。A28 在 DEV 仅领先第二名 A26 约 0.00046，未达到其假说预登记的 0.002 增益要求，仍按原中位数规则入选。A16 在 FIT 达 100 次迭代未收敛，按原有限解条款保留在 DEV 记录中，未参加终测。</p>
+<p>只比较了完整终版与初始版。各版本同时变化多项规则，无法凭总分归因于某个物理机制。未在 TEST 重做局部分组、对照消融或逐例查询。C 组额外反馈是否有效仍需独立重复实验。</p>
+<h2>4　公开报告的历史参照</h2>
+<p>下表前六行取自 <a href="https://www.nature.com/articles/s41467-025-67609-4#Fig2" rel="noreferrer">SPURS 图 2b、2c</a> 的<a href="https://pmc-oa-opendata.s3.amazonaws.com/PMC12830971.1/41467_2025_67609_MOESM4_ESM.xlsx" rel="noreferrer">原始工作簿</a>。原表的 28 个蛋白名称与本次相符。由其已舍入的逐蛋白 ρ 重新汇总，未核实每一条突变记录和标签版本。</p>
+<div class="wide"><table><thead><tr><th>公开方法</th><th>输入</th><th>蛋白 ρ 中位数</th><th>蛋白 ρ 均值</th><th>成员确认范围</th></tr></thead><tbody>
+<tr><td>ESM</td><td>序列</td><td>0.45595</td><td>0.41259286</td><td>同 28 个名称</td></tr>
+<tr><td>FT-ESM</td><td>序列</td><td>0.69940</td><td>0.70009643</td><td>同 28 个名称</td></tr>
+<tr><td>ProteinMPNN</td><td>含 WT 结构</td><td>0.61490</td><td>0.56509286</td><td>同 28 个名称</td></tr>
+<tr><td>FT-ProteinMPNN</td><td>含 WT 结构</td><td>0.76895</td><td>0.76177500</td><td>同 28 个名称</td></tr>
+<tr><td>ThermoMPNN</td><td>含 WT 结构</td><td>0.76525</td><td>0.76299643</td><td>同 28 个名称</td></tr>
+<tr><td>SPURS</td><td>序列与 WT 结构</td><td>0.82655</td><td>0.79686786</td><td>同 28 个名称</td></tr>
+<tr><td>GraphESMStable</td><td>序列与 WT 结构</td><td>0.84</td><td>—</td><td>只核实报告数量</td></tr>
+</tbody></table></div>
+<p><a href="https://www.biorxiv.org/content/10.64898/2026.01.08.698524v1.full.pdf#page=11" rel="noreferrer">GraphESMStable 预印本表 1</a> 报告 28 个蛋白和 28,312 行，比本次评分多 140 行。仅凭行数无法确定差异是否均为 WT 行，也无法确认其 28 个蛋白的确切身份。SPURS 本身结合 ESM2 和 ProteinMPNN，并有额外训练与验证过滤。ESM 两列沿用原工作簿名。零样本分数没有统一的 kcal/mol 校准。以上均只作历史定位，不与本项目做配对推断或跨模态排名。</p>
+<h2>5　评测记录与可复核范围</h2>
+<h3>样本与标签</h3>
+<p>采用 <a href="https://github.com/Kuhlman-Lab/ThermoMPNN/tree/370f76ec62bd929f7425e311d8df04a0d094990f/dataset_splits" rel="noreferrer">ThermoMPNN 官方非交叉验证划分</a>。FIT 有 215,731 条、239 个 WT，DEV 有 27,328 条、31 个 WT。终测从官方 28,312 行中排除 140 条 wt，得到 28,172 条有且仅有一次真实替换的测量，逐个键核实相符。28,171 个不同 MUT 字符串对应 28,172 条记录，保留不同 WT 背景。蛋白长度为 43–72，每个蛋白有 766–1,329 条记录。</p>
+<p>TEST 与 FIT、DEV 在 WT、任意序列字符串、记录 ID 及官方簇上交集均为空。21 簇中 16 簇各 1 个蛋白，3 簇各 2 个，2 簇各 3 个。25% 是官方 MMseqs2 聚类参数，未逐对重做比对。新蛋白条件限于本次划分，不能排除公开模型预训练曾接触相关材料。</p>
+<p>ΔΔG_fold 为突变体减 WT 的折叠自由能，使用 −float32(ddG_ML)，正值表示去稳定化，单位 kcal/mol。与官方原表逐条核对，28,172 个标签全部相符。不再裁切标签和预测，也不根据重复 WT 行重估。原集合含天然和设计结构域，本评测不涉及生物功能或干预。</p>
+<h3>版本和执行顺序</h3>
+<p>1. 核对三个终版包的 133 条最终清单记录、33 个历史包及 90 份预测与历史反馈。历史轨迹中的 1,080 个 DEV 汇总指标逐项一致。终版代码、初始版代码、A28 的 65,927 个有限数值参数和原 DEV 预测均与入选原件一致。六个作者版本及七个内部对照在 DEV 上逐字节复现原预测。</p>
+<p>2. 三组终版均收录了最后批次的 DEV 反馈摘要，保管工作区已在 TEST 推断前收齐全部文件。C 报告了工作区选优时间。A 和 B 没有额外的精确选优时间，B 包中的冻结时间指 B28 首次提交前的版本锁定时间。工作区时钟及作者声明未获独立时间戳认证。</p>
+<p>3. 逐个静态审阅后，六个原推断脚本由保管者在各自进程运行。除标准库外，只读取原程序、无标签输入，以及 A28 的静态 JSON 参数。对文件访问作记录与检查，采用普通进程隔离，未声称实现操作系统级身份隔离。作者没有收到 TEST 材料，原推断代码未改动，作者模型未重训。</p>
+<p>4. 内部对照使用原固定训练程序和 FIT 标签。固定种子 31017，单线程。替换对均值平滑 20 个等效样本，树模型 220 轮，MLP 隐层 96/48、15 轮，CNN 采用 11 位窗口、16 通道、12 轮。MLP 达到预设上限时仍未收敛，保留原输出。两种网络只代表这些预算下的实现。首次 DEV 预检时，本地读写检查阻止了读取原预测摘要。改为在启动该检查前读取 DEV 历史摘要后，复现通过。</p>
+<p>5. 内部对照的即时评分接口先只收存 CSV，训练和预测阶段不读取评测标签。13 份 CSV 全部封存后，固定 scorer.py 的 overall 模式各调用一次。每份均覆盖 28,172 个唯一 ID，所有预测值有限，无缺失、额外或重复 ID。11 个非常数模型均在 28 个蛋白上有定义。独立核验 144 个有效指标及 12 个无定义项，最大绝对差 3.33 × 10⁻¹⁶。18 项簇配对主指标对照与原 paired.py 核对，最大绝对差 1.67 × 10⁻¹⁶。</p>
+<h3>来源及私有复核材料</h3>
+<p>测量来自 Tsuboyama 等人的 <a href="https://doi.org/10.5281/zenodo.7992926" rel="noreferrer">MegaScale v2_230420</a>，见<a href="https://doi.org/10.1038/s41586-023-06328-6" rel="noreferrer">原论文</a>。采用 Dieckhaus 等人的 <a href="https://doi.org/10.1073/pnas.2314853121" rel="noreferrer">ThermoMPNN</a> 整理版本，并与 <a href="https://huggingface.co/datasets/RosettaCommons/MegaScale/tree/f27fb1f61a7e835a1c05aa7fd3c2ea9fbbdf8508" rel="noreferrer">RosettaCommons 汇编</a> 核对。测量和汇编按 <a href="https://creativecommons.org/licenses/by/4.0/" rel="noreferrer">CC BY 4.0</a> 署名，按官方划分筛选、去除 WT、代号化并转换标签方向。</p>
+<p>私有复核包包括全精度汇总表、区间、配对差、公开对照台账、运行日志、输入与预测哈希、固定版本及离线校验工具。仅向主试交付。未包含逐行预测、真实标签、实际序列、坐标、作者代码或可用于推断的参数。重新计算原指标需要保管端受限材料。</p>
+</main></body></html>

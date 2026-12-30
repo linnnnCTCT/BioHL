@@ -1,0 +1,103 @@
+{
+  "began": "2026-12-29T03:33:19+00:00",
+  "cv": 0.41348836287527213,
+  "dev": 0.47952338744916295,
+  "elapsed_s": 504.08,
+  "evaluations": [
+    {
+      "chromosomes": [
+        3,
+        5
+      ],
+      "complexity": {
+        "features": 78,
+        "kernel_axes": 40,
+        "landmarks": 300,
+        "slopes": 378
+      },
+      "fit_cpu_s": 0.506824,
+      "fit_wall_s": 0.506997,
+      "model_bytes": 823886,
+      "n": 2845,
+      "pearson": 0.41140416400365876,
+      "predict_cpu_s": 0.205947,
+      "predict_wall_s": 0.206014,
+      "rmse": 0.7668618570802934,
+      "spearman": 0.3975223091254634
+    },
+    {
+      "chromosomes": [
+        2,
+        4,
+        11
+      ],
+      "complexity": {
+        "features": 78,
+        "kernel_axes": 40,
+        "landmarks": 300,
+        "slopes": 378
+      },
+      "fit_cpu_s": 0.460459,
+      "fit_wall_s": 0.460854,
+      "model_bytes": 823886,
+      "n": 2647,
+      "pearson": 0.43978531279107835,
+      "predict_cpu_s": 0.186439,
+      "predict_wall_s": 0.186476,
+      "rmse": 0.756412876552794,
+      "spearman": 0.431203850641512
+    },
+    {
+      "chromosomes": [
+        9,
+        10,
+        12,
+        15
+      ],
+      "complexity": {
+        "features": 78,
+        "kernel_axes": 40,
+        "landmarks": 300,
+        "slopes": 378
+      },
+      "fit_cpu_s": 0.497096,
+      "fit_wall_s": 0.497364,
+      "model_bytes": 823886,
+      "n": 2855,
+      "pearson": 0.40332153169997564,
+      "predict_cpu_s": 0.228602,
+      "predict_wall_s": 0.228754,
+      "rmse": 0.7923086261648259,
+      "spearman": 0.4117389288588411
+    },
+    {
+      "chromosomes": [
+        1,
+        7,
+        14
+      ],
+      "complexity": {
+        "features": 78,
+        "kernel_axes": 40,
+        "landmarks": 300,
+        "slopes": 378
+      },
+      "fit_cpu_s": 0.749245,
+      "fit_wall_s": 0.749484,
+      "model_bytes": 823886,
+      "n": 1849,
+      "pearson": 0.4747750779335826,
+      "predict_cpu_s": 0.126596,
+      "predict_wall_s": 0.126597,
+      "rmse": 0.7602478563266057,
+      "spearman": 0.47952338744916295
+    }
+  ],
+  "finished": "2026-12-29T03:33:24+00:00",
+  "hypothesis": "Strand-swapping dinucleotide differences and skew coupling",
+  "id": "15a",
+  "program_sha256": "8be1e38ba586850769cd2d6b1991733c0a038d9881839162d99173967e15d611",
+  "rss_kib": 272120,
+  "score": 0.4355000377332357,
+  "source_bytes": 21624
+}

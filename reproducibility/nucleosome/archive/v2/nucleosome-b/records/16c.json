@@ -1,0 +1,95 @@
+{
+  "began": "2026-12-29T03:33:39+00:00",
+  "cv": 0.40546217863568623,
+  "dev": 0.46376898301064096,
+  "elapsed_s": 524.17,
+  "evaluations": [
+    {
+      "chromosomes": [
+        3,
+        5
+      ],
+      "complexity": {
+        "features": 40,
+        "nodes": 17340
+      },
+      "fit_cpu_s": 0.760642,
+      "fit_wall_s": 0.761268,
+      "model_bytes": 1269984,
+      "n": 2845,
+      "pearson": 0.3994046319824152,
+      "predict_cpu_s": 0.082749,
+      "predict_wall_s": 0.082713,
+      "rmse": 0.7720985655632071,
+      "spearman": 0.398750686377531
+    },
+    {
+      "chromosomes": [
+        2,
+        4,
+        11
+      ],
+      "complexity": {
+        "features": 40,
+        "nodes": 17982
+      },
+      "fit_cpu_s": 0.661111,
+      "fit_wall_s": 0.661644,
+      "model_bytes": 1316208,
+      "n": 2647,
+      "pearson": 0.4259338292726344,
+      "predict_cpu_s": 0.077499,
+      "predict_wall_s": 0.077534,
+      "rmse": 0.7659181872865745,
+      "spearman": 0.42171198563001283
+    },
+    {
+      "chromosomes": [
+        9,
+        10,
+        12,
+        15
+      ],
+      "complexity": {
+        "features": 40,
+        "nodes": 17348
+      },
+      "fit_cpu_s": 0.675812,
+      "fit_wall_s": 0.680327,
+      "model_bytes": 1270560,
+      "n": 2855,
+      "pearson": 0.3941640117322634,
+      "predict_cpu_s": 0.099605,
+      "predict_wall_s": 0.099672,
+      "rmse": 0.7949897290053851,
+      "spearman": 0.39592386389951495
+    },
+    {
+      "chromosomes": [
+        1,
+        7,
+        14
+      ],
+      "complexity": {
+        "features": 40,
+        "nodes": 26382
+      },
+      "fit_cpu_s": 1.110442,
+      "fit_wall_s": 1.111748,
+      "model_bytes": 1921350,
+      "n": 1849,
+      "pearson": 0.4638508149401596,
+      "predict_cpu_s": 0.068982,
+      "predict_wall_s": 0.06897,
+      "rmse": 0.7688571577710928,
+      "spearman": 0.46376898301064096
+    }
+  ],
+  "finished": "2026-12-29T03:33:44+00:00",
+  "hypothesis": "Randomized regression partitions over compact summaries",
+  "id": "16c",
+  "program_sha256": "1dd10533c505d39f56619f80a790a449ef1d3f2b243592c0ef500a10bde030e4",
+  "rss_kib": 210140,
+  "score": 0.4248977800940044,
+  "source_bytes": 23551
+}

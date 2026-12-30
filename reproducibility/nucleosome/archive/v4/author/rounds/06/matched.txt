@@ -1,0 +1,16 @@
+Equal GC pairs unequal in feature and observed outcome. Higher feature has higher rank
+feature n observed predicted
+water 45730 0.4719 0.166
+long_mono 37674 0.4634 0.2063
+methyl 46909 0.4546 0.2472
+ta 45213 0.5534 0.5993
+at 44968 0.5455 0.6424
+yr 46193 0.5666 0.7248
+hinge 45288 0.5345 0.6924
+n2_same 44812 0.5008 0.404
+n2_opp 44760 0.5134 0.4181
+wet_units 41465 0.4722 0.2944
+close_hinges 42201 0.5198 0.5609
+ww 45150 0.5126 0.3222
+inner_water 46043 0.5022 0.487
+inner_gc 47288 0.4972 0.4925

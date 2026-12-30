@@ -1,0 +1,95 @@
+{
+  "began": "2026-12-29T03:29:58+00:00",
+  "cv": 0.4039881770623241,
+  "dev": 0.4592712799584847,
+  "elapsed_s": 300.89,
+  "evaluations": [
+    {
+      "chromosomes": [
+        3,
+        5
+      ],
+      "complexity": {
+        "features": 31,
+        "slopes": 155
+      },
+      "fit_cpu_s": 0.131755,
+      "fit_wall_s": 0.131744,
+      "model_bytes": 7631,
+      "n": 2845,
+      "pearson": 0.38828405008313605,
+      "predict_cpu_s": 0.044729,
+      "predict_wall_s": 0.04471,
+      "rmse": 0.7752040002769464,
+      "spearman": 0.3875009871360217
+    },
+    {
+      "chromosomes": [
+        2,
+        4,
+        11
+      ],
+      "complexity": {
+        "features": 31,
+        "slopes": 155
+      },
+      "fit_cpu_s": 0.100921,
+      "fit_wall_s": 0.10094,
+      "model_bytes": 7631,
+      "n": 2647,
+      "pearson": 0.42441128399164363,
+      "predict_cpu_s": 0.042164,
+      "predict_wall_s": 0.042156,
+      "rmse": 0.7632377561646762,
+      "spearman": 0.41985779629306164
+    },
+    {
+      "chromosomes": [
+        9,
+        10,
+        12,
+        15
+      ],
+      "complexity": {
+        "features": 31,
+        "slopes": 155
+      },
+      "fit_cpu_s": 0.105653,
+      "fit_wall_s": 0.105646,
+      "model_bytes": 7631,
+      "n": 2855,
+      "pearson": 0.39346526771075035,
+      "predict_cpu_s": 0.058899,
+      "predict_wall_s": 0.058885,
+      "rmse": 0.7952916223938915,
+      "spearman": 0.40460574775788893
+    },
+    {
+      "chromosomes": [
+        1,
+        7,
+        14
+      ],
+      "complexity": {
+        "features": 31,
+        "slopes": 155
+      },
+      "fit_cpu_s": 0.197535,
+      "fit_wall_s": 0.197522,
+      "model_bytes": 7631,
+      "n": 1849,
+      "pearson": 0.45657812301742356,
+      "predict_cpu_s": 0.030633,
+      "predict_wall_s": 0.030619,
+      "rmse": 0.7688854836589225,
+      "spearman": 0.4592712799584847
+    }
+  ],
+  "finished": "2026-12-29T03:30:00+00:00",
+  "hypothesis": "Curved additive B-spline marginals",
+  "id": "05a",
+  "program_sha256": "3edd0340119c34378a971d89813ace345a55b63fb7d4938172dd3a2980494761",
+  "rss_kib": 206600,
+  "score": 0.42241587802771097,
+  "source_bytes": 6347
+}

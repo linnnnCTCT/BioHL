@@ -1,0 +1,57 @@
+candidate,batch,comparator,diagnostic,folds_improved,folds_total,minimum,status,evidence
+A02,b01,A01,P−A 绝对误差降低,3,3,2,达到,evidence/b01/FIT_AUDIT.md
+A02,b01,A02 删周期,逐蛋白 ρ 中位数提高,1,3,2,未达,evidence/b01/FIT_AUDIT.md
+A03,b01,A02,D−ILV 绝对误差降低,1,3,2,未达,evidence/b01/FIT_AUDIT.md
+A03,b01,A03 删周期,逐蛋白 ρ 中位数提高,2,3,2,达到,evidence/b01/FIT_AUDIT.md
+A04,b02,A02,逐蛋白 ρ 中位数提高,3,3,2,达到,evidence/b02/FIT_AUDIT.md
+A04,b02,A04 线性换算,合并 MAE 降低,3,3,2,达到,evidence/b02/FIT_AUDIT.md
+A05,b02,A02,P−A 绝对误差降低,3,3,2,达到,evidence/b02/FIT_AUDIT.md
+A05,b02,A05 无朝向耦合,逐蛋白 ρ 中位数提高,1,3,2,未达,evidence/b02/FIT_AUDIT.md
+A06,b02,A06 去共有项,逐蛋白 ρ 中位数提高,3,3,2,达到,evidence/b02/FIT_AUDIT.md
+A06,b02,A06 去差异项,D−ILV 绝对误差降低,2,3,2,达到,evidence/b02/FIT_AUDIT.md
+A07,b03,A04,同替换次序提高,3,3,2,达到,evidence/b03/FIT_AUDIT.md
+A07,b03,A07 去耦合,逐蛋白 ρ 中位数提高,3,3,2,达到,evidence/b03/FIT_AUDIT.md
+A08,b03,A04,电荷配对绝对误差降低,0,3,2,未达,evidence/b03/FIT_AUDIT.md
+A08,b03,A08 对称,逐蛋白 ρ 中位数提高,2,3,2,达到,evidence/b03/FIT_AUDIT.md
+A09,b03,A04,同替换次序提高,3,3,2,达到,evidence/b03/FIT_AUDIT.md
+A09,b03,A09 错位,逐蛋白 ρ 中位数提高,1,3,2,未达,evidence/b03/FIT_AUDIT.md
+A10,b04,A07,同替换次序提高,2,3,2,达到,evidence/b04/FIT_AUDIT.md
+A10,b04,A10 对称,逐蛋白 ρ 中位数提高,2,3,2,达到,evidence/b04/FIT_AUDIT.md
+A11,b04,A07,同替换次序提高,0,3,2,未达,evidence/b04/FIT_AUDIT.md
+A11,b04,A11 仅中心化,逐蛋白 ρ 中位数提高,1,3,2,未达,evidence/b04/FIT_AUDIT.md
+A12,b04,A07,P−A 配对绝对误差降低,1,3,2,未达,evidence/b04/FIT_AUDIT.md
+A12,b04,A12 仅端点,逐蛋白 ρ 中位数提高,1,3,2,未达,evidence/b04/FIT_AUDIT.md
+A13,b05,A12,同替换次序提高,3,3,2,达到,evidence/b05/FIT_AUDIT.md
+A13,b05,A13 秩差平方,逐蛋白 ρ 中位数提高,0,3,2,未达,evidence/b05/FIT_AUDIT.md
+A14,b05,A12,同替换次序提高,2,3,2,达到,evidence/b05/FIT_AUDIT.md
+A14,b05,A14 线性核,逐蛋白 ρ 中位数提高,1,3,2,未达,evidence/b05/FIT_AUDIT.md
+A15,b05,A12,同替换次序提高,2,3,2,达到,evidence/b05/FIT_AUDIT.md
+A15,b05,A15 错位,逐蛋白 ρ 中位数提高,0,3,2,未达,evidence/b05/FIT_AUDIT.md
+A16,b06,A16 逻辑,逐蛋白 ρ 中位数提高,3,3,2,达到,evidence/b06/FIT_AUDIT.md
+A17,b06,A17 中心平方,逐蛋白 ρ 中位数提高,0,3,2,未达,evidence/b06/FIT_AUDIT.md
+A17,b06,A17 中心平方,蛋白等权 ρ 均值提高,0,3,2,未达,evidence/b06/FIT_AUDIT.md
+A18,b06,A18 独立误差,逐蛋白 ρ 中位数提高,1,3,2,未达,evidence/b06/FIT_AUDIT.md
+A18,b06,A18 独立误差,簇等权 ρ 均值提高,1,3,2,未达,evidence/b06/FIT_AUDIT.md
+A19,b07,A12,同替换次序提高,1,3,2,未达,evidence/b07/FIT_AUDIT.md
+A19,b07,A19 仅螺旋约束,逐蛋白 ρ 中位数提高,1,3,2,未达,evidence/b07/FIT_AUDIT.md
+A20,b07,A12,簇等权 ρ 均值提高,0,3,2,未达,evidence/b07/FIT_AUDIT.md
+A20,b07,A20 恒定调节,逐蛋白 ρ 中位数提高,0,3,2,未达,evidence/b07/FIT_AUDIT.md
+A21,b07,A12,P−A 绝对误差降低,1,3,2,未达,evidence/b07/FIT_AUDIT.md
+A21,b07,A21 去朝向,逐蛋白 ρ 中位数提高,3,3,2,达到,evidence/b07/FIT_AUDIT.md
+A22,b08,A22 仅近邻,逐蛋白 ρ 中位数提高,1,3,2,未达,evidence/b08/FIT_AUDIT.md
+A22,b08,A21,P−A 绝对误差降低,2,3,2,达到,evidence/b08/FIT_AUDIT.md
+A23,b08,A23 合并期望,逐蛋白 ρ 中位数提高,2,3,2,达到,evidence/b08/FIT_AUDIT.md
+A23,b08,A21,同替换次序提高,3,3,2,达到,evidence/b08/FIT_AUDIT.md
+A24,b08,A24 公共斜率,逐蛋白 ρ 中位数提高,2,3,2,达到,evidence/b08/FIT_AUDIT.md
+A24,b08,A21,合并 MAE 降低,3,3,2,达到,evidence/b08/FIT_AUDIT.md
+A25,b09,A25 起止合并,逐蛋白 ρ 中位数提高,2,3,2,达到,evidence/b09/FIT_AUDIT.md
+A25,b09,A21,P−A 绝对误差降低,3,3,2,达到,evidence/b09/FIT_AUDIT.md
+A26,b09,A26 仅对角项,逐蛋白 ρ 中位数提高,1,3,2,未达,evidence/b09/FIT_AUDIT.md
+A26,b09,A21,D−ILV 绝对误差降低,1,3,2,未达,evidence/b09/FIT_AUDIT.md
+A27,b09,A27 双侧对称,逐蛋白 ρ 中位数提高,2,3,2,达到,evidence/b09/FIT_AUDIT.md
+A27,b09,A21,同替换次序提高,2,3,2,达到,evidence/b09/FIT_AUDIT.md
+A28,b10,A28 错位分组,逐蛋白 ρ 中位数提高,2,3,2,达到,evidence/b10/FIT_AUDIT.md
+A28,b10,A26,D−ILV 绝对误差降低,3,3,2,达到,evidence/b10/FIT_AUDIT.md
+A29,b10,A29 合并状态,逐蛋白 ρ 中位数提高,1,3,2,未达,evidence/b10/FIT_AUDIT.md
+A29,b10,A29 训练含自身,合并 MAE 降低,1,3,2,未达,evidence/b10/FIT_AUDIT.md
+A29,b10,A26,同替换次序提高,1,3,2,未达,evidence/b10/FIT_AUDIT.md

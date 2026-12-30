@@ -1,0 +1,103 @@
+{
+  "began": "2026-12-29T03:32:38+00:00",
+  "cv": 0.4153075751506376,
+  "dev": 0.47839122871282636,
+  "elapsed_s": 463.6,
+  "evaluations": [
+    {
+      "chromosomes": [
+        3,
+        5
+      ],
+      "complexity": {
+        "features": 67,
+        "kernel_axes": 40,
+        "landmarks": 300,
+        "slopes": 367
+      },
+      "fit_cpu_s": 0.530058,
+      "fit_wall_s": 0.530182,
+      "model_bytes": 823523,
+      "n": 2845,
+      "pearson": 0.41179602848924873,
+      "predict_cpu_s": 0.250365,
+      "predict_wall_s": 0.252447,
+      "rmse": 0.7666102254506457,
+      "spearman": 0.3993758725707063
+    },
+    {
+      "chromosomes": [
+        2,
+        4,
+        11
+      ],
+      "complexity": {
+        "features": 67,
+        "kernel_axes": 40,
+        "landmarks": 300,
+        "slopes": 367
+      },
+      "fit_cpu_s": 0.449496,
+      "fit_wall_s": 0.449564,
+      "model_bytes": 823523,
+      "n": 2647,
+      "pearson": 0.4379548149680826,
+      "predict_cpu_s": 0.198024,
+      "predict_wall_s": 0.198003,
+      "rmse": 0.757160384268227,
+      "spearman": 0.42954402856538776
+    },
+    {
+      "chromosomes": [
+        9,
+        10,
+        12,
+        15
+      ],
+      "complexity": {
+        "features": 67,
+        "kernel_axes": 40,
+        "landmarks": 300,
+        "slopes": 367
+      },
+      "fit_cpu_s": 0.550871,
+      "fit_wall_s": 0.551083,
+      "model_bytes": 823523,
+      "n": 2855,
+      "pearson": 0.40919821437431886,
+      "predict_cpu_s": 0.282565,
+      "predict_wall_s": 0.282592,
+      "rmse": 0.7897711101152297,
+      "spearman": 0.41700282431581864
+    },
+    {
+      "chromosomes": [
+        1,
+        7,
+        14
+      ],
+      "complexity": {
+        "features": 67,
+        "kernel_axes": 40,
+        "landmarks": 300,
+        "slopes": 367
+      },
+      "fit_cpu_s": 0.87609,
+      "fit_wall_s": 0.877145,
+      "model_bytes": 823523,
+      "n": 1849,
+      "pearson": 0.47429585192667634,
+      "predict_cpu_s": 0.123356,
+      "predict_wall_s": 0.123408,
+      "rmse": 0.7604407380326914,
+      "spearman": 0.47839122871282636
+    }
+  ],
+  "finished": "2026-12-29T03:32:43+00:00",
+  "hypothesis": "Triplet-phase dispersion and stop-word depletion by frame",
+  "id": "13c",
+  "program_sha256": "69503c7e6622bea3914186056487372a199a55bada1e0f2ad6780575551786ef",
+  "rss_kib": 271476,
+  "score": 0.43633545967136717,
+  "source_bytes": 18993
+}

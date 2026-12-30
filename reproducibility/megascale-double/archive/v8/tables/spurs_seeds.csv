@@ -1,0 +1,3 @@
+source,name,runs,mean,sd_sample,minimum,maximum
+Fig2f,ThermoMPNN,10,0.44919,0.00376842142,0.4417,0.4537
+Fig2f,SPURS,10,0.5882,0.001572683482,0.5856,0.5902

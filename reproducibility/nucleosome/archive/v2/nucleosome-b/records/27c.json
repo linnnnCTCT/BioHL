@@ -1,0 +1,103 @@
+{
+  "began": "2026-12-29T03:37:12+00:00",
+  "cv": 0.42041737867366963,
+  "dev": 0.4849358992491353,
+  "elapsed_s": 737.07,
+  "evaluations": [
+    {
+      "chromosomes": [
+        3,
+        5
+      ],
+      "complexity": {
+        "features": 271,
+        "kernel_axes": 40,
+        "landmarks": 300,
+        "slopes": 571
+      },
+      "fit_cpu_s": 0.65984,
+      "fit_wall_s": 0.660329,
+      "model_bytes": 2590805,
+      "n": 2845,
+      "pearson": 0.41623437588694207,
+      "predict_cpu_s": 0.20877,
+      "predict_wall_s": 0.208879,
+      "rmse": 0.7651439696412967,
+      "spearman": 0.4082430719346908
+    },
+    {
+      "chromosomes": [
+        2,
+        4,
+        11
+      ],
+      "complexity": {
+        "features": 271,
+        "kernel_axes": 40,
+        "landmarks": 300,
+        "slopes": 571
+      },
+      "fit_cpu_s": 0.600775,
+      "fit_wall_s": 0.601095,
+      "model_bytes": 2654165,
+      "n": 2647,
+      "pearson": 0.4386041988818728,
+      "predict_cpu_s": 0.198753,
+      "predict_wall_s": 0.198858,
+      "rmse": 0.7567993526542579,
+      "spearman": 0.4290971757759561
+    },
+    {
+      "chromosomes": [
+        9,
+        10,
+        12,
+        15
+      ],
+      "complexity": {
+        "features": 271,
+        "kernel_axes": 40,
+        "landmarks": 300,
+        "slopes": 571
+      },
+      "fit_cpu_s": 0.562301,
+      "fit_wall_s": 0.562953,
+      "model_bytes": 2587605,
+      "n": 2855,
+      "pearson": 0.41722022932020586,
+      "predict_cpu_s": 0.221017,
+      "predict_wall_s": 0.221226,
+      "rmse": 0.7873449508566464,
+      "spearman": 0.42391188831036203
+    },
+    {
+      "chromosomes": [
+        1,
+        7,
+        14
+      ],
+      "complexity": {
+        "features": 271,
+        "kernel_axes": 40,
+        "landmarks": 300,
+        "slopes": 571
+      },
+      "fit_cpu_s": 0.950229,
+      "fit_wall_s": 0.950892,
+      "model_bytes": 3501205,
+      "n": 1849,
+      "pearson": 0.47771205126814076,
+      "predict_cpu_s": 0.133749,
+      "predict_wall_s": 0.133868,
+      "rmse": 0.7586885979341583,
+      "spearman": 0.4849358992491353
+    }
+  ],
+  "finished": "2026-12-29T03:37:17+00:00",
+  "hypothesis": "Binary alphabet five-word spectrum and count stabilization",
+  "id": "27c",
+  "program_sha256": "361dd8d76067b4eaac774dfc63de326c7d2a52615ad7dc20bc0590380e9ff4ce",
+  "rss_kib": 292468,
+  "score": 0.4419235521988249,
+  "source_bytes": 37936
+}

@@ -1,0 +1,74 @@
+{
+  "S": 0.4136707407710313,
+  "code": {
+    "PROTOCOL.md": "dd4f6fce2992658f4b1064de656fe971ce94f6dd0868a69d4bbe94852128871f",
+    "data-lock.json": "bcf5e94dbbb75b189b9ceb9e6292b1409635096e8d39cfc963f906405fe816e3",
+    "features.py": "10e9247db6d984690345542cadedb2354bb41185946e1dbedd31163316a9d64c",
+    "learn.py": "fb03fdbace52db5fd69486c604d80dc8ace5525fd69ed6140bc61d347f47181d",
+    "metrics.py": "ce5a9ba6cdfc6a66be0a65918307de5a8ded41dbd04c686fc36281d2e41af3d8",
+    "rounds/r07.py": "5c13d783c4291f824efafc40bb65b2d8f4582587c6ab68537cc26b7c20858606",
+    "search.py": "1a73dbd8ed79f1aee3027c862e6afd655065342b10065b03b358cd62c406264d"
+  },
+  "cv": {
+    "pearson": 0.39044384726065934,
+    "rho": 0.3825426200975912,
+    "rmse": 0.7820663939894069
+  },
+  "dev": {
+    "pearson": 0.4383350208316898,
+    "rho": 0.4447988614444714,
+    "rmse": 0.7763301625795533
+  },
+  "finished": "2026-12-29T03:32:11+00:00",
+  "folds": [
+    {
+      "pearson": 0.3826297697112485,
+      "rho": 0.3724041086070858,
+      "rmse": 0.7769893788655278
+    },
+    {
+      "pearson": 0.40725569837194836,
+      "rho": 0.39163219926254567,
+      "rmse": 0.7692910945141289
+    },
+    {
+      "pearson": 0.3814460736987812,
+      "rho": 0.38359155242314213,
+      "rmse": 0.7999187085885641
+    }
+  ],
+  "id": "07c",
+  "nbytes": 1006,
+  "ncols": 103,
+  "peak_kib": 159828,
+  "resources": {
+    "cv_fit_predict": {
+      "cpu": 0.03366609500000006,
+      "wall": 0.03366365300001917
+    },
+    "dev_features": {
+      "cpu": 0.06535300500000041,
+      "wall": 0.08764877399994475
+    },
+    "fit": {
+      "cpu": 0.02216259700000034,
+      "wall": 0.022159114999965368
+    },
+    "predict": {
+      "cpu": 0.00010980700000029486,
+      "wall": 0.00010954800001172771
+    },
+    "train_features": {
+      "cpu": 0.3774874290000001,
+      "wall": 0.3778878350000241
+    }
+  },
+  "scalars": 104,
+  "spec": {
+    "alpha": 100,
+    "blocks": "word2 word3 patch5 gc_spline gc_tri:2200 gc_runs:500 run_position:850",
+    "fit": "ridge",
+    "idea": "Spatial distribution of tract burdens"
+  },
+  "started": "2026-12-29T03:32:10+00:00"
+}

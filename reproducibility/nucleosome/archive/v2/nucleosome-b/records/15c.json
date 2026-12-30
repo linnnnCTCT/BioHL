@@ -1,0 +1,103 @@
+{
+  "began": "2026-12-29T03:33:19+00:00",
+  "cv": 0.41659613505656473,
+  "dev": 0.4797337856399136,
+  "elapsed_s": 504.02,
+  "evaluations": [
+    {
+      "chromosomes": [
+        3,
+        5
+      ],
+      "complexity": {
+        "features": 79,
+        "kernel_axes": 40,
+        "landmarks": 300,
+        "slopes": 379
+      },
+      "fit_cpu_s": 0.481829,
+      "fit_wall_s": 0.483347,
+      "model_bytes": 823912,
+      "n": 2845,
+      "pearson": 0.4142484866196846,
+      "predict_cpu_s": 0.240065,
+      "predict_wall_s": 0.240488,
+      "rmse": 0.7656660348198909,
+      "spearman": 0.40148201035482595
+    },
+    {
+      "chromosomes": [
+        2,
+        4,
+        11
+      ],
+      "complexity": {
+        "features": 79,
+        "kernel_axes": 40,
+        "landmarks": 300,
+        "slopes": 379
+      },
+      "fit_cpu_s": 0.458214,
+      "fit_wall_s": 0.458865,
+      "model_bytes": 823912,
+      "n": 2647,
+      "pearson": 0.43978529111882514,
+      "predict_cpu_s": 0.202922,
+      "predict_wall_s": 0.203184,
+      "rmse": 0.7564362345812713,
+      "spearman": 0.4317045509466663
+    },
+    {
+      "chromosomes": [
+        9,
+        10,
+        12,
+        15
+      ],
+      "complexity": {
+        "features": 79,
+        "kernel_axes": 40,
+        "landmarks": 300,
+        "slopes": 379
+      },
+      "fit_cpu_s": 0.440374,
+      "fit_wall_s": 0.440676,
+      "model_bytes": 823912,
+      "n": 2855,
+      "pearson": 0.4087615496870628,
+      "predict_cpu_s": 0.216317,
+      "predict_wall_s": 0.216795,
+      "rmse": 0.7899277610925224,
+      "spearman": 0.41660184386820187
+    },
+    {
+      "chromosomes": [
+        1,
+        7,
+        14
+      ],
+      "complexity": {
+        "features": 79,
+        "kernel_axes": 40,
+        "landmarks": 300,
+        "slopes": 379
+      },
+      "fit_cpu_s": 0.74062,
+      "fit_wall_s": 0.741502,
+      "model_bytes": 823912,
+      "n": 1849,
+      "pearson": 0.47460760320202167,
+      "predict_cpu_s": 0.120911,
+      "predict_wall_s": 0.121088,
+      "rmse": 0.7603134367757486,
+      "spearman": 0.4797337856399136
+    }
+  ],
+  "finished": "2026-12-29T03:33:24+00:00",
+  "hypothesis": "Adjacent residuals against within-oligo independence",
+  "id": "15c",
+  "program_sha256": "8be1e38ba586850769cd2d6b1991733c0a038d9881839162d99173967e15d611",
+  "rss_kib": 272072,
+  "score": 0.4376420185843477,
+  "source_bytes": 21624
+}

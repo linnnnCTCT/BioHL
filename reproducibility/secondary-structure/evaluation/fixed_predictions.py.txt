@@ -1,0 +1,16 @@
+def fixed_predictions(ds):
+    df=rd(RUN/'D-freeze.json')
+    raw=open_reply((RUN/'D.encrypted').read_bytes(),(RUN/'D.session').read_bytes(),(root/'inputs.dat').read_bytes())
+    require(sha(raw)==df['plaintext_commitment'],'original D plaintext')
+    forecasts={'D':score.parse_direct(raw,ds['panel'])}
+    programs=admitted_programs()
+    for k in ('E0','E1'):
+        forecasts[k]={x['id']:predict_one(programs[k],x['seq']) for x in ds['test']}
+    base=baselines.predict_frozen(ds['dev']+ds['test'])
+    require(tuple(base)==NAMES,'baseline order')
+    forecasts.update(base)
+    for k,z in forecasts.items():
+        expected=ds['panel'] if k=='D' else ds['test']+(ds['dev'] if k in NAMES else [])
+        require(set(z)=={x['id'] for x in expected},'prediction population')
+        require(all(len(z[x['id']])==x['L'] and set(z[x['id']])<=set('HEC') for x in expected),'invalid forecast vs frozen output contract')
+    return forecasts

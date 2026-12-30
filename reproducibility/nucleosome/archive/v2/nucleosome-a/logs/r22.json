@@ -1,0 +1,12 @@
+{
+  "agent_seconds": 730.8182454109192,
+  "best": "22a",
+  "best_S": 0.45614780236152236,
+  "finished": "2026-12-29T03:37:05+00:00",
+  "leader": "22a",
+  "leader_S": 0.45614780236152236,
+  "plan": "Can a second stage on training residuals detect thresholds or local regimes?",
+  "round": 22,
+  "round_wall": 5.742934693999928,
+  "stale": 3
+}

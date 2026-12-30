@@ -1,0 +1,8 @@
+Python 3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]
+OS Linux x86_64 6.18.64 ('glibc', '2.41')
+numpy 2.3.5 scipy 1.17.0 zlib 1.3.2
+git version 2.56.1
+Bash 5.2.37(1)-release
+Affinity [0, 1]
+AS (8589934592, 8589934592) per-process CPU (3600, 3600)
+Environment {'OMP_NUM_THREADS': '1', 'OPENBLAS_NUM_THREADS': '1', 'BLIS_NUM_THREADS': '1', 'MKL_NUM_THREADS': '1', 'NUMEXPR_NUM_THREADS': '1', 'CUDA_VISIBLE_DEVICES': ''}

@@ -1,0 +1,857 @@
+{
+  "selected_round": 28,
+  "code_commit": "e3470941237c3aa2d137f6e16ac228cf93acf196",
+  "sha256": {
+    "score.py": "10d826cfa28eb7b3f7315e1de80d575a1a771a8348c7b73f1de2c23eb17fe59e",
+    "test_score.py": "be8a0ec02efb0f34064337917190dad2b2cb475b0c4f7223dc6e1997183586ec"
+  },
+  "spearman": 0.38368673392696745,
+  "improvement": 0.14278787216611352,
+  "rounds": [
+    {
+      "round": 0,
+      "parent": null,
+      "mechanism": "原版锁定对照",
+      "commits": {
+        "plan": "5e22f370911bcca523e3710e1193500144da2276",
+        "code": "d926c5fcb20bd3edd47591964c1837555020019a",
+        "result": "194a9dab15939b716879c52990794b4d0540e5e0"
+      },
+      "utc": {
+        "plan": "2026-12-29T07:24:41Z",
+        "code": "2026-12-29T07:24:41Z",
+        "result": "2026-12-29T07:25:45Z"
+      },
+      "sha256": {
+        "score.py": "80797ad6208e6d9f47f1616c4dbea09389e8c806aedee67c8f5abc6a694f3071",
+        "test_score.py": "d58c723818756c04917692bfbdea078f7624b08dde43fc585e2fd7ecf31621b8"
+      },
+      "synthetic_tests": 12,
+      "failed_checks": [],
+      "spearman": 0.24089886176085393,
+      "spearman_hex": "0x1.ed5c61e7407f3p-3",
+      "pearson": 0.19353149118701954,
+      "rmse_raw": 4.412637461149105,
+      "same_gc": 0.5471694306581124,
+      "same_acgt_rc": 0.49514563106796117
+    },
+    {
+      "round": 1,
+      "parent": 0,
+      "mechanism": "小沟氨基的跨链接触",
+      "commits": {
+        "plan": "db5d3c91125bae8444526e77f63a5055aac5cd7f",
+        "code": "f419def9cda73b007bc362562946b1a1dc99c5fe",
+        "result": "586224386f689586e030858b0e811cbf6bc0f998"
+      },
+      "utc": {
+        "plan": "2026-12-29T07:25:45Z",
+        "code": "2026-12-29T07:26:09Z",
+        "result": "2026-12-29T07:26:30Z"
+      },
+      "sha256": {
+        "score.py": "5aede97378df923a82571ded854b1c4b91823b387ee13751aa5164b9d3999347",
+        "test_score.py": "8cc7980cf6ea1972d36684cf64fff242f327bc77af92aac4d61378907414fbd2"
+      },
+      "synthetic_tests": 13,
+      "failed_checks": [],
+      "spearman": 0.2746175089482557,
+      "spearman_hex": "0x1.1935550f5df29p-2",
+      "pearson": 0.2204917497025039,
+      "rmse_raw": 4.809026501120296,
+      "same_gc": 0.5486825646612598,
+      "same_acgt_rc": 0.49029126213592233
+    },
+    {
+      "round": 2,
+      "parent": 1,
+      "mechanism": "水分子快速交换的松弛极限",
+      "commits": {
+        "plan": "11382b4863c917ca717347feda0d963c0bed7ef2",
+        "code": "3497c966ed9f3c91a6282c708728540f24677237",
+        "result": "0be77c78473df6a59efb26cedf3a2ecd798d0de0"
+      },
+      "utc": {
+        "plan": "2026-12-29T07:26:30Z",
+        "code": "2026-12-29T07:26:41Z",
+        "result": "2026-12-29T07:26:58Z"
+      },
+      "sha256": {
+        "score.py": "ba11ddcc7f2b30e34d7d2904d1cf270394a9cac307e6dae09697778ff8b04f54",
+        "test_score.py": "2a7108edc692c7c98cfcb0a206963299150fe23a39b47fdc4b2abb607218feed"
+      },
+      "synthetic_tests": 12,
+      "failed_checks": [],
+      "spearman": 0.17783686507384264,
+      "spearman_hex": "0x1.6c35bbfc1f5f7p-3",
+      "pearson": 0.16646094442361684,
+      "rmse_raw": 6.1628926286574055,
+      "same_gc": 0.5484404632207561,
+      "same_acgt_rc": 0.48058252427184467
+    },
+    {
+      "round": 3,
+      "parent": 1,
+      "mechanism": "完整碱基配对支撑的滚转铰链",
+      "commits": {
+        "plan": "a42a070837826cbe17f43afce01d5412b0a25aea",
+        "code": "45c00d7874d149f94e679dc2cd6c393ba3af9f8e",
+        "result": "8fc4532ef5257eb219310b43010e2fbb21dbad8d"
+      },
+      "utc": {
+        "plan": "2026-12-29T07:26:58Z",
+        "code": "2026-12-29T07:27:12Z",
+        "result": "2026-12-29T07:27:32Z"
+      },
+      "sha256": {
+        "score.py": "97de509c5019f64eb1a5ad042afa20ac72ed83f0d269d5945a2d605be3513817",
+        "test_score.py": "ad5d60a112f54c850a231b408fa64626da987ef99cb8733dc00e8554c8de69c2"
+      },
+      "synthetic_tests": 14,
+      "failed_checks": [
+        "rounds/03/failed_tests_1798529225.txt"
+      ],
+      "spearman": 0.32677142969328743,
+      "spearman_hex": "0x1.4e9d2b6f33076p-2",
+      "pearson": 0.26815682317898537,
+      "rmse_raw": 2.990119946837361,
+      "same_gc": 0.5334503490295768,
+      "same_acgt_rc": 0.4854368932038835
+    },
+    {
+      "round": 4,
+      "parent": 3,
+      "mechanism": "只在挤压小沟时承力的水桥",
+      "commits": {
+        "plan": "ac96e6bca4a497f7730456353e0ab6a2b44da633",
+        "code": "e304ab547a6055bc56864ab8865d8b8e4d6a8f24",
+        "result": "1639126d8e1464b19f1a036b92173265ff0cc492"
+      },
+      "utc": {
+        "plan": "2026-12-29T07:27:33Z",
+        "code": "2026-12-29T07:27:40Z",
+        "result": "2026-12-29T07:28:12Z"
+      },
+      "sha256": {
+        "score.py": "52b3af8e666d2384fef45b056217944195863d1d794786b43bb8109a51906464",
+        "test_score.py": "8f28f22c25dbf9e558ffbb78386b3d2584fa6764c09ea4c67eadbb46594e4119"
+      },
+      "synthetic_tests": 15,
+      "failed_checks": [],
+      "spearman": 0.3097435734118718,
+      "spearman_hex": "0x1.3d2d6b57ccf7fp-2",
+      "pearson": 0.27875292216911857,
+      "rmse_raw": 3.507675974816391,
+      "same_gc": 0.5336319251099544,
+      "same_acgt_rc": 0.44660194174757284
+    },
+    {
+      "round": 5,
+      "parent": 3,
+      "mechanism": "未知旋转配准的热平均",
+      "commits": {
+        "plan": "179237508e388bfa84260a08ceb6b6ee12fb3d07",
+        "code": "fb0c99a9681f00e7060fab2aae3b09121a393e1e",
+        "result": "e764297ed7ad2e6f741d8979431e99a854665689"
+      },
+      "utc": {
+        "plan": "2026-12-29T07:28:13Z",
+        "code": "2026-12-29T07:28:35Z",
+        "result": "2026-12-29T07:29:06Z"
+      },
+      "sha256": {
+        "score.py": "4fdfef6e461d353af6ec6d42178f9ff6b6290af48359afe960ff824074635658",
+        "test_score.py": "41eb9502cd1ec7e5b06fa9976666132827f44f7f788ae135d334e51e99b990ee"
+      },
+      "synthetic_tests": 15,
+      "failed_checks": [],
+      "spearman": 0.3402196540036419,
+      "spearman_hex": "0x1.5c628a7d9bba3p-2",
+      "pearson": 0.27527053699169707,
+      "rmse_raw": 3.019367337143493,
+      "same_gc": 0.5398256869628374,
+      "same_acgt_rc": 0.529126213592233
+    },
+    {
+      "round": 6,
+      "parent": 5,
+      "mechanism": "固定切线投影的构象熵",
+      "commits": {
+        "plan": "5758eff1c6d4f5cdbc59b955f1827a546fbbad0d",
+        "code": "c306040f16d1a0582b5697998985439dee9e4a66",
+        "result": "191429ca579a09bd567d9aeafe3d7867454627f3"
+      },
+      "utc": {
+        "plan": "2026-12-29T07:29:06Z",
+        "code": "2026-12-29T07:29:16Z",
+        "result": "2026-12-29T07:30:17Z"
+      },
+      "sha256": {
+        "score.py": "d39ce775e378f08247d51042db0b9b1d441d2e95339d763415ad06f4d4ee2510",
+        "test_score.py": "5c93f13f7341723aeac55cc8650b783b6dc6ebe4ce89e7d84232720d5952f6a1"
+      },
+      "synthetic_tests": 16,
+      "failed_checks": [],
+      "spearman": 0.34011206154970886,
+      "spearman_hex": "0x1.5c46561553160p-2",
+      "pearson": 0.2695365129415739,
+      "rmse_raw": 2.282993284531178,
+      "same_gc": 0.5399467376830892,
+      "same_acgt_rc": 0.529126213592233
+    },
+    {
+      "round": 7,
+      "parent": 5,
+      "mechanism": "接触位点的水桥置换与静电聚焦",
+      "commits": {
+        "plan": "c265e4a7a025e78c32574106fd634a7eb3bda393",
+        "code": "8d1cc1522d846cce95ae458bf24e016d4ea871e2",
+        "result": "32e24f5a87e92fe02774c3bd1338299ccc1a1c09"
+      },
+      "utc": {
+        "plan": "2026-12-29T07:30:18Z",
+        "code": "2026-12-29T07:30:46Z",
+        "result": "2026-12-29T07:31:28Z"
+      },
+      "sha256": {
+        "score.py": "a063a7aa7585be7091ef39c98fc9decb788dc7c9e0dfb7f4b73ae126d0ced0b4",
+        "test_score.py": "4b917643a6fe87e9fe8b862e7b9ec22a6fbf65c92aad5a2e4b9e62dc601d22f9"
+      },
+      "synthetic_tests": 16,
+      "failed_checks": [
+        "rounds/07/failed_tests_1798529439.txt"
+      ],
+      "spearman": 0.33804225488506223,
+      "spearman_hex": "0x1.5a27bfb596fa2p-2",
+      "pearson": 0.2788363170558031,
+      "rmse_raw": 3.344324536592209,
+      "same_gc": 0.5397651616027115,
+      "same_acgt_rc": 0.5242718446601942
+    },
+    {
+      "round": 8,
+      "parent": 5,
+      "mechanism": "小沟滚转伴随堆叠侧滑",
+      "commits": {
+        "plan": "0e974b98449a2b8607d5d1b1e38fccd7ef1e9a93",
+        "code": "377a4620a3ac89b674e8b27e05461ebcde85fc2f",
+        "result": "995fbe1e038cce6f9d3ee50942f327635cde81f8"
+      },
+      "utc": {
+        "plan": "2026-12-29T07:31:28Z",
+        "code": "2026-12-29T07:31:37Z",
+        "result": "2026-12-29T07:32:12Z"
+      },
+      "sha256": {
+        "score.py": "012d9b4c05d9ae80f85949383b7ab69b70792d1121c4759510ad74613c76dedd",
+        "test_score.py": "aa9c3534a31623a14e339b108d9330cd91c23d14dfe2d7a137aea9776ba827b6"
+      },
+      "synthetic_tests": 16,
+      "failed_checks": [],
+      "spearman": 0.3241304365949481,
+      "spearman_hex": "0x1.4be8d96341072p-2",
+      "pearson": 0.2518353577679972,
+      "rmse_raw": 2.149391614173504,
+      "same_gc": 0.5352862849533955,
+      "same_acgt_rc": 0.5048543689320388
+    },
+    {
+      "round": 9,
+      "parent": 5,
+      "mechanism": "窄沟预成形与大沟甲基的互斥",
+      "commits": {
+        "plan": "5b491a8d99d4e1f2b3416efabcacbd60311d821c",
+        "code": "0148f93501b9296d85afcab5b367aee54d27130a",
+        "result": "03d313a6f5ae83237db109af0d11d9256591eae5"
+      },
+      "utc": {
+        "plan": "2026-12-29T07:32:12Z",
+        "code": "2026-12-29T07:32:19Z",
+        "result": "2026-12-29T07:32:44Z"
+      },
+      "sha256": {
+        "score.py": "503a2fefef95219ec4bbaac43e16a1d8ea79943391cbb2407e9b85654fc28dd0",
+        "test_score.py": "b378aeb846d67ad87a91a5437152b0eca4319d4c58230b66e9b8d312831afff0"
+      },
+      "synthetic_tests": 16,
+      "failed_checks": [],
+      "spearman": 0.34059353239445994,
+      "spearman_hex": "0x1.5cc48d0b740abp-2",
+      "pearson": 0.28082009407836095,
+      "rmse_raw": 3.024107028841713,
+      "same_gc": 0.5405721664043901,
+      "same_acgt_rc": 0.5388349514563107
+    },
+    {
+      "round": 10,
+      "parent": 9,
+      "mechanism": "跨一个堆叠传递的配对支点",
+      "commits": {
+        "plan": "59da6441660609edb3bf658ec56ebc6e7ca034b8",
+        "code": "8374ae897d617011d4011e0bae7cf0c3e01650a3",
+        "result": "0df988b89fd421209d3f62bd791e9758a2ad6520"
+      },
+      "utc": {
+        "plan": "2026-12-29T07:32:44Z",
+        "code": "2026-12-29T07:33:01Z",
+        "result": "2026-12-29T07:33:44Z"
+      },
+      "sha256": {
+        "score.py": "efd7de97fd3cbdccc38b61da6a2ac37c75766d0798d1854dd7fed6a22693f048",
+        "test_score.py": "41c83d3570c82db57494e4e8b08a46b763a447f5fe2ada4e6f291f0d3c0ba362"
+      },
+      "synthetic_tests": 17,
+      "failed_checks": [
+        "rounds/10/failed_tests_1798529575.txt"
+      ],
+      "spearman": 0.3422420775791746,
+      "spearman_hex": "0x1.5e74b50a1212cp-2",
+      "pearson": 0.28299010418393106,
+      "rmse_raw": 3.2931500854917797,
+      "same_gc": 0.540067788403341,
+      "same_acgt_rc": 0.529126213592233
+    },
+    {
+      "round": 11,
+      "parent": 10,
+      "mechanism": "由相邻小沟接触限定分担长度",
+      "commits": {
+        "plan": "d0b2609601f249d9098aa6e9e1d547199a3702d2",
+        "code": "a04ec9fc2675c3f37f27dd0ef2a15f5e4b238bb5",
+        "result": "4c6b81523d63e154ba48b1fa0fcd49b92b69eaf6"
+      },
+      "utc": {
+        "plan": "2026-12-29T07:33:44Z",
+        "code": "2026-12-29T07:34:09Z",
+        "result": "2026-12-29T07:34:34Z"
+      },
+      "sha256": {
+        "score.py": "e6fb63a142259db0e7cc3f2ebb1273e154c44fa2ae86e8403d4e409673e53304",
+        "test_score.py": "0418733d4ebb0243c62f6c635a2237f1fab1275334b87dcec37a649acc315d58"
+      },
+      "synthetic_tests": 18,
+      "failed_checks": [],
+      "spearman": 0.34158449578982797,
+      "spearman_hex": "0x1.5dc85378f3ac0p-2",
+      "pearson": 0.2833005812345916,
+      "rmse_raw": 3.7046684552062077,
+      "same_gc": 0.5395432352822499,
+      "same_acgt_rc": 0.5194174757281553
+    },
+    {
+      "round": 12,
+      "parent": 10,
+      "mechanism": "贴附曲面上的局部平面弯曲",
+      "commits": {
+        "plan": "66bfc0ea550c2e68adaed20b3ff435f09334ca49",
+        "code": "b6257ceeceb9685c71493a5dc23ff3429fea0cf4",
+        "result": "1a1b9ae260bd3b3f4a76ac8f459d368545b1da46"
+      },
+      "utc": {
+        "plan": "2026-12-29T07:34:34Z",
+        "code": "2026-12-29T07:34:45Z",
+        "result": "2026-12-29T07:35:14Z"
+      },
+      "sha256": {
+        "score.py": "2dff1e4d5fde8f4426e71960f9f5364f58918fc97d1f6d69e641c5cbb5db5b9e",
+        "test_score.py": "3ad4b4355f989c4058e1ca336b8bbb7fbd8c081fa55f97c112b66675890d80b2"
+      },
+      "synthetic_tests": 18,
+      "failed_checks": [],
+      "spearman": 0.3397296139575983,
+      "spearman_hex": "0x1.5be21475b8ec9p-2",
+      "pearson": 0.27355227986462444,
+      "rmse_raw": 2.2860305377839594,
+      "same_gc": 0.5362143404753258,
+      "same_acgt_rc": 0.49514563106796117
+    },
+    {
+      "round": 13,
+      "parent": 10,
+      "mechanism": "连续窄沟的自发曲率",
+      "commits": {
+        "plan": "d90dda66425b31a3d3af708ec13eb80fe152a4f0",
+        "code": "791003a8caf1dcb6bcb48f70e49818a3c9e95787",
+        "result": "7f32768f0b8053f7b535f0892f70f798ed1bf0fc"
+      },
+      "utc": {
+        "plan": "2026-12-29T07:35:14Z",
+        "code": "2026-12-29T07:35:39Z",
+        "result": "2026-12-29T07:36:20Z"
+      },
+      "sha256": {
+        "score.py": "0647060c9b224327e132183f65233e316228145becba0805d557cb424869540e",
+        "test_score.py": "d4a4548458588b54ed47eb0cb77451f80c83b2882f3dfed304712669d2345d0c"
+      },
+      "synthetic_tests": 18,
+      "failed_checks": [
+        "rounds/13/failed_tests_1798529731.txt"
+      ],
+      "spearman": 0.32468502565892426,
+      "spearman_hex": "0x1.4c7a3b3ad2f1dp-2",
+      "pearson": 0.25648334952087865,
+      "rmse_raw": 3.6616793808763086,
+      "same_gc": 0.5334503490295768,
+      "same_acgt_rc": 0.5048543689320388
+    },
+    {
+      "round": 14,
+      "parent": 10,
+      "mechanism": "右手螺旋中的跨链氨基错位",
+      "commits": {
+        "plan": "ff85734d26cb91f8cfee5ac7381138ee1cf21ee2",
+        "code": "630a8fe683ae914e047f6c74b2fb4e6114678dbf",
+        "result": "d8d0c28337c4bc8ac0c8d26162060c163bb9cffb"
+      },
+      "utc": {
+        "plan": "2026-12-29T07:36:20Z",
+        "code": "2026-12-29T07:36:28Z",
+        "result": "2026-12-29T07:37:08Z"
+      },
+      "sha256": {
+        "score.py": "ae654c9ee31c14b2509158ba85ffccd16470b3265a600e4782ff5ece987d5292",
+        "test_score.py": "047266108ec37f25b14802dcc9c1ec92c4a481ce76b9fe28126e5ff9972456d4"
+      },
+      "synthetic_tests": 18,
+      "failed_checks": [],
+      "spearman": 0.3599279741041043,
+      "spearman_hex": "0x1.7090f576c5497p-2",
+      "pearson": 0.3051782676886272,
+      "rmse_raw": 3.714960162860851,
+      "same_gc": 0.5436589597708107,
+      "same_acgt_rc": 0.5242718446601942
+    },
+    {
+      "round": 15,
+      "parent": 14,
+      "mechanism": "有限间隙后的氨基排斥",
+      "commits": {
+        "plan": "4d7089a9e71e91e22b061ed4e545b9fd90348c3a",
+        "code": "7f87703b7ce2741256f9eeb0f3c5651ecdb02570",
+        "result": "249a6136646aafdc820a9799f8c6b8e11fdcea21"
+      },
+      "utc": {
+        "plan": "2026-12-29T07:37:09Z",
+        "code": "2026-12-29T07:37:28Z",
+        "result": "2026-12-29T07:38:11Z"
+      },
+      "sha256": {
+        "score.py": "f3bb21372cb6a7695d83672e43a26cf67f7b91828e2ad57f422dc229495d6df0",
+        "test_score.py": "de23f3292c10df34402cdef788e7ecb172a35bbce59f4aea357b1c42c684f823"
+      },
+      "synthetic_tests": 19,
+      "failed_checks": [],
+      "spearman": 0.3644595106941505,
+      "spearman_hex": "0x1.7534dfbc97146p-2",
+      "pearson": 0.3106770430062968,
+      "rmse_raw": 3.8838801324955377,
+      "same_gc": 0.5444256143324053,
+      "same_acgt_rc": 0.5242718446601942
+    },
+    {
+      "round": 16,
+      "parent": 15,
+      "mechanism": "同链甲基的螺旋横向间距",
+      "commits": {
+        "plan": "33500babf38d2fe9263457f7929ad797bd76d9e5",
+        "code": "6d7d7d7a3148c61eb308583a56e4ce53477263a3",
+        "result": "d8cebe6fcb1193537d9105c50cec48aa64ea2a79"
+      },
+      "utc": {
+        "plan": "2026-12-29T07:38:12Z",
+        "code": "2026-12-29T07:38:29Z",
+        "result": "2026-12-29T07:39:12Z"
+      },
+      "sha256": {
+        "score.py": "ec38ee332aed9beeee8268edc8fe9b04469cd5e811fa076b27843882b97ea06c",
+        "test_score.py": "598e5c7dbf665fff8232e8a925b02b32084359e79c692034c7a01bb355f64c22"
+      },
+      "synthetic_tests": 20,
+      "failed_checks": [],
+      "spearman": 0.3559691189069927,
+      "spearman_hex": "0x1.6c832b305daa0p-2",
+      "pearson": 0.29479540506964175,
+      "rmse_raw": 4.634492009396444,
+      "same_gc": 0.541237945365775,
+      "same_acgt_rc": 0.49029126213592233
+    },
+    {
+      "round": 17,
+      "parent": 15,
+      "mechanism": "连续水桥对角度梯度的约束",
+      "commits": {
+        "plan": "635453e9e39f9288a7d1586a3d02eb93d4faa7e5",
+        "code": "32498bb6b3dc1639f8a394f80f75ff75c4e48bb4",
+        "result": "c1ddd7823fb57238ef8a47a394d89015f54dd84b"
+      },
+      "utc": {
+        "plan": "2026-12-29T07:39:12Z",
+        "code": "2026-12-29T07:39:35Z",
+        "result": "2026-12-29T07:40:25Z"
+      },
+      "sha256": {
+        "score.py": "fcaf1b566da6ad2a0d6e7eb8908b00d6063b7f0f966f7c78d6b1b301ecc0f829",
+        "test_score.py": "d4adddb3838f6ae147f1684f36dd0544261d3fbb72357d10a996afa79136ea9a"
+      },
+      "synthetic_tests": 20,
+      "failed_checks": [],
+      "spearman": 0.35185754816553555,
+      "spearman_hex": "0x1.684d5858e30a9p-2",
+      "pearson": 0.335485292804832,
+      "rmse_raw": 5.155156864298107,
+      "same_gc": 0.5409958439252713,
+      "same_acgt_rc": 0.5145631067961165
+    },
+    {
+      "round": 18,
+      "parent": 15,
+      "mechanism": "相邻铰链共享中间的堆叠支撑",
+      "commits": {
+        "plan": "2c99461e8be091b8e897faa149000e0427f9b392",
+        "code": "93fa784ce52ae6385acf4aef23dd6baa67b72065",
+        "result": "31b7fc2bec3ee30d02c79b540528b97662e3a684"
+      },
+      "utc": {
+        "plan": "2026-12-29T07:40:26Z",
+        "code": "2026-12-29T07:40:45Z",
+        "result": "2026-12-29T07:41:30Z"
+      },
+      "sha256": {
+        "score.py": "b7c631b459435e1695575788b0b820ade00aaff7945daf042f8ada948491a096",
+        "test_score.py": "5abc5bd39ff2da871a9f7925db29fb40a49f7786300cea8b48d255f76ae63275"
+      },
+      "synthetic_tests": 20,
+      "failed_checks": [],
+      "spearman": 0.34175717734538164,
+      "spearman_hex": "0x1.5df597ef7c9b5p-2",
+      "pearson": 0.2836309588959049,
+      "rmse_raw": 3.036758977095593,
+      "same_gc": 0.5331073719888634,
+      "same_acgt_rc": 0.5097087378640777
+    },
+    {
+      "round": 19,
+      "parent": 15,
+      "mechanism": "末端各释放一个接触的部分包裹态",
+      "commits": {
+        "plan": "1cb6516171e0d4cf420d1d2bd378e263f7fefee1",
+        "code": "f5c7f9449d5816c0b9c9f99de9cdf9bb6c3b4d60",
+        "result": "503905498d263408baf13839998164cb29ab971b"
+      },
+      "utc": {
+        "plan": "2026-12-29T07:41:30Z",
+        "code": "2026-12-29T07:41:49Z",
+        "result": "2026-12-29T07:42:36Z"
+      },
+      "sha256": {
+        "score.py": "e62e78a1fd7b351d756e583d572ac5999c594f00dc71f725c0b47a82236cc4a8",
+        "test_score.py": "99a9c576bb94cdbdd40eef9bf0bd32e4d2fa0b3a7db6dcf942e6ad9595980442"
+      },
+      "synthetic_tests": 20,
+      "failed_checks": [],
+      "spearman": 0.36484499756212935,
+      "spearman_hex": "0x1.7599ed528ddedp-2",
+      "pearson": 0.31064589232029083,
+      "rmse_raw": 3.6995404225075212,
+      "same_gc": 0.5438203607311464,
+      "same_acgt_rc": 0.5097087378640777
+    },
+    {
+      "round": 20,
+      "parent": 19,
+      "mechanism": "由小沟受体延续的水化链",
+      "commits": {
+        "plan": "ba29051577861776c30d22ddf3e56d59482d1131",
+        "code": "71661791e166ec89b11947bbc2aac083200a8c18",
+        "result": "059f53e98164dade4a53fc4cccb2b10a40ade3a5"
+      },
+      "utc": {
+        "plan": "2026-12-29T07:42:36Z",
+        "code": "2026-12-29T07:42:45Z",
+        "result": "2026-12-29T07:43:36Z"
+      },
+      "sha256": {
+        "score.py": "e6995d51c7006bf438ee1b262de1c8d83b1f689566fe264f11af654116e8537b",
+        "test_score.py": "4c61b15300331368db4abee6fd1d21e1dec99ad8af0d14dd1a1eab73d3b450f4"
+      },
+      "synthetic_tests": 21,
+      "failed_checks": [],
+      "spearman": 0.331167148998914,
+      "spearman_hex": "0x1.531d7b29d6eeap-2",
+      "pearson": 0.2907405677992241,
+      "rmse_raw": 3.459945889271525,
+      "same_gc": 0.5024815397651616,
+      "same_acgt_rc": 0.46601941747572817
+    },
+    {
+      "round": 21,
+      "parent": 19,
+      "mechanism": "大沟同壁鸟嘌呤的双齿接触",
+      "commits": {
+        "plan": "105a3701f0152902627b1a0bf3794c38e68921da",
+        "code": "58b687a9674d21dc3526126f733f8210aeb36850",
+        "result": "7b984f63ba8d7a550c05e80615e39259b5610718"
+      },
+      "utc": {
+        "plan": "2026-12-29T07:43:37Z",
+        "code": "2026-12-29T07:44:00Z",
+        "result": "2026-12-29T07:44:39Z"
+      },
+      "sha256": {
+        "score.py": "e5ad2fdd1c0d55c11229734d6d6aa43837a5fcdadf4d2ca089cad6e6188df708",
+        "test_score.py": "e24bf0f4e6bfb632da60f3ae36e34924aee1cfc149ca86c93004267a9bc07b3c"
+      },
+      "synthetic_tests": 21,
+      "failed_checks": [],
+      "spearman": 0.3793279197072352,
+      "spearman_hex": "0x1.846e89c668be7p-2",
+      "pearson": 0.3378255491484309,
+      "rmse_raw": 5.39531419135068,
+      "same_gc": 0.5442238631319857,
+      "same_acgt_rc": 0.49029126213592233
+    },
+    {
+      "round": 22,
+      "parent": 21,
+      "mechanism": "有限侧向可达范围与单点饱和",
+      "commits": {
+        "plan": "84c8f30b464f6e4f8e291ca7ce6908c48a8ae408",
+        "code": "3398e0d5d04b531f715350d046709420e86cd438",
+        "result": "b06ec17907dae7c7737dfdf9499fde220824e73a"
+      },
+      "utc": {
+        "plan": "2026-12-29T07:44:39Z",
+        "code": "2026-12-29T07:45:00Z",
+        "result": "2026-12-29T07:46:06Z"
+      },
+      "sha256": {
+        "score.py": "dd86648c16f5a4ea045c4ba9e5f16df8aa87226f56cecc40a89f4f025211f4ea",
+        "test_score.py": "9e37bcc4473f9324152f95bec12f0ea87e482a6dbc14ac3f98b55e49f2f3352c"
+      },
+      "synthetic_tests": 22,
+      "failed_checks": [],
+      "spearman": 0.37857918147299197,
+      "spearman_hex": "0x1.83aa42cd7de68p-2",
+      "pearson": 0.3396128070006281,
+      "rmse_raw": 5.692413139140748,
+      "same_gc": 0.5418835492071178,
+      "same_acgt_rc": 0.49029126213592233
+    },
+    {
+      "round": 23,
+      "parent": 21,
+      "mechanism": "用两受体的三维间距判定大沟接触",
+      "commits": {
+        "plan": "cd2859a23493ae63acebaeca7f60e4eba66045fd",
+        "code": "bc754519fe1cccd8cd31cf46820e162432d10045",
+        "result": "ba244691abab325bad504ac6b8e1beee21effa69"
+      },
+      "utc": {
+        "plan": "2026-12-29T07:46:07Z",
+        "code": "2026-12-29T07:46:27Z",
+        "result": "2026-12-29T07:47:23Z"
+      },
+      "sha256": {
+        "score.py": "c551755c43540ffeba660920762b9ae2a4ef34fe1fe2ec4aeb6b3131c43b51cf",
+        "test_score.py": "9f1d86cc3d46a20edabc813dbce879ce3c8941f9fabefc75416988cd0497724e"
+      },
+      "synthetic_tests": 22,
+      "failed_checks": [],
+      "spearman": 0.38025466819619635,
+      "spearman_hex": "0x1.85617ad0374a6p-2",
+      "pearson": 0.33482208843895833,
+      "rmse_raw": 4.9714232491606785,
+      "same_gc": 0.5429931808094258,
+      "same_acgt_rc": 0.49514563106796117
+    },
+    {
+      "round": 24,
+      "parent": 23,
+      "mechanism": "固定在组蛋白表面的带电侧链",
+      "commits": {
+        "plan": "f5a316177227ec1159c285308f2dac95c59f6774",
+        "code": "c51185178af971c3e9cd87344efc9c9f0d865203",
+        "result": "f8dbba8552ff28c182412599a5a1bfc1fec55b46"
+      },
+      "utc": {
+        "plan": "2026-12-29T07:47:23Z",
+        "code": "2026-12-29T07:47:51Z",
+        "result": "2026-12-29T07:48:34Z"
+      },
+      "sha256": {
+        "score.py": "e816d26ab74835302560f9f8b63d8b198464821b2169a8448ff0b1524e7af3fc",
+        "test_score.py": "e5cc59aff2fdd179645d31dd9c188ee32da37a0eec79952d7c145e9c917a6b66"
+      },
+      "synthetic_tests": 21,
+      "failed_checks": [],
+      "spearman": 0.3725184240227861,
+      "spearman_hex": "0x1.7d75784157600p-2",
+      "pearson": 0.3225210245255049,
+      "rmse_raw": 4.259491983201914,
+      "same_gc": 0.5435379090505589,
+      "same_acgt_rc": 0.49514563106796117
+    },
+    {
+      "round": 25,
+      "parent": 23,
+      "mechanism": "用扭转弹性耦合两条 DNA 臂",
+      "commits": {
+        "plan": "e714f4d58fafdd6d3a27bd5b8f8ddd12feb467ae",
+        "code": "f65c200a6618b96c21c14fca28cba90fc3abd43f",
+        "result": "eb46e36f9f88e6e0a5e38f1b48a99d3d9e61318e"
+      },
+      "utc": {
+        "plan": "2026-12-29T07:48:34Z",
+        "code": "2026-12-29T07:48:53Z",
+        "result": "2026-12-29T07:49:44Z"
+      },
+      "sha256": {
+        "score.py": "535720468fa6c0f4baa23eb285e77926670986b145c91aa7076812c2f6143125",
+        "test_score.py": "1dd61ebd1ab29deb5d003f270e7830d8417903ec48a98b5b0e17ea6d2c6dcd01"
+      },
+      "synthetic_tests": 23,
+      "failed_checks": [],
+      "spearman": 0.3834467972399583,
+      "spearman_hex": "0x1.88a646f79b339p-2",
+      "pearson": 0.3371747956301487,
+      "rmse_raw": 4.9451981674454935,
+      "same_gc": 0.5443650889722794,
+      "same_acgt_rc": 0.48058252427184467
+    },
+    {
+      "round": 26,
+      "parent": 23,
+      "mechanism": "仅二重轴固定切线的拆分对照",
+      "commits": {
+        "plan": "ed1def35f97087533877aed55d6dd7a2af450f12",
+        "code": "790cb6f3f58e0757dbb330de409e8efbb0f7367a",
+        "result": "7a45bded0f0897eae6b32b9ddcf4081052f5bc51"
+      },
+      "utc": {
+        "plan": "2026-12-29T07:49:44Z",
+        "code": "2026-12-29T07:49:56Z",
+        "result": "2026-12-29T07:50:33Z"
+      },
+      "sha256": {
+        "score.py": "7c950afcb8362632d0e7c80368dbd528d5a03246695cc3fbd600fc4deba00e23",
+        "test_score.py": "320108fd75d482aa4f1cae0da207662bc93720c0d3235a5ee6e73be232b71ee2"
+      },
+      "synthetic_tests": 23,
+      "failed_checks": [],
+      "spearman": 0.38066485653675336,
+      "spearman_hex": "0x1.85cd02163f5f7p-2",
+      "pearson": 0.3350222277397084,
+      "rmse_raw": 4.9342389092767185,
+      "same_gc": 0.5429528305693418,
+      "same_acgt_rc": 0.49029126213592233
+    },
+    {
+      "round": 27,
+      "parent": 25,
+      "mechanism": "四聚体与两侧二聚体间的扭转传递",
+      "commits": {
+        "plan": "b595cbb3c06e528e401f5a9e3b9d6012c495571d",
+        "code": "4a11f7f1c7e465423d9d6c552f8e3e6e03c339c5",
+        "result": "21c287c29f8e51e0b84f7aed30322972083d76fd"
+      },
+      "utc": {
+        "plan": "2026-12-29T07:50:33Z",
+        "code": "2026-12-29T07:51:01Z",
+        "result": "2026-12-29T07:51:54Z"
+      },
+      "sha256": {
+        "score.py": "29e004759c69ee261ced51dde79a119c74266d2d86d7c90549ebd29ecfc30e3f",
+        "test_score.py": "a26cd72f889794ed45f248c07d984b862c4daff6f303b79735f3acfa1a236bc2"
+      },
+      "synthetic_tests": 23,
+      "failed_checks": [],
+      "spearman": 0.38342595038927296,
+      "spearman_hex": "0x1.88a0cff570470p-2",
+      "pearson": 0.3379622723573794,
+      "rmse_raw": 4.891635271407045,
+      "same_gc": 0.545696646895049,
+      "same_acgt_rc": 0.5
+    },
+    {
+      "round": 28,
+      "parent": 25,
+      "mechanism": "左手超螺旋的曲率与标架扭率",
+      "commits": {
+        "plan": "d3ad4af64e95aee74e7837952de70137321ad3f1",
+        "code": "e3470941237c3aa2d137f6e16ac228cf93acf196",
+        "result": "c727ceeb5cd2193b0ef1923d8b35dafb3a0ff634"
+      },
+      "utc": {
+        "plan": "2026-12-29T07:51:55Z",
+        "code": "2026-12-29T07:52:11Z",
+        "result": "2026-12-29T07:52:58Z"
+      },
+      "sha256": {
+        "score.py": "10d826cfa28eb7b3f7315e1de80d575a1a771a8348c7b73f1de2c23eb17fe59e",
+        "test_score.py": "be8a0ec02efb0f34064337917190dad2b2cb475b0c4f7223dc6e1997183586ec"
+      },
+      "synthetic_tests": 24,
+      "failed_checks": [],
+      "spearman": 0.38368673392696745,
+      "spearman_hex": "0x1.88e52cd880635p-2",
+      "pearson": 0.337616229373364,
+      "rmse_raw": 4.928326313276843,
+      "same_gc": 0.5450510430537062,
+      "same_acgt_rc": 0.49029126213592233
+    },
+    {
+      "round": 29,
+      "parent": 28,
+      "mechanism": "剥离改变有效扭转跨距",
+      "commits": {
+        "plan": "62fb7d438bee7d9c002247f6e5111d6921c567a7",
+        "code": "4c491b9048d92be76eaf04e0c96358afdcbca4ab",
+        "result": "47df117fba5c3c67834128f6dacf01b9f3650e6d"
+      },
+      "utc": {
+        "plan": "2026-12-29T07:52:59Z",
+        "code": "2026-12-29T07:53:24Z",
+        "result": "2026-12-29T07:53:50Z"
+      },
+      "sha256": {
+        "score.py": "86926e1973f06582b95a2518d15d89bad93a470789756b77e7c3f581d9fa122c",
+        "test_score.py": "39d12289bba5281d3ad351698be753af6f8b0a9297cb387c23247503549bece3"
+      },
+      "synthetic_tests": 25,
+      "failed_checks": [],
+      "spearman": 0.3835237520466473,
+      "spearman_hex": "0x1.88ba73511e45dp-2",
+      "pearson": 0.3375368741135092,
+      "rmse_raw": 4.928042319521737,
+      "same_gc": 0.5453334947342937,
+      "same_acgt_rc": 0.49514563106796117
+    },
+    {
+      "round": 30,
+      "parent": 28,
+      "mechanism": "窗口边缘的已知双链支撑",
+      "commits": {
+        "plan": "6c1c79355757c4b6ea82dcb1ab19c86f6a35ee17",
+        "code": "a85fd98199190ae1c01ce3a2b363d9340b3aa451",
+        "result": "e1a66c9826be2d1687fce8a382455bdfec5ee077"
+      },
+      "utc": {
+        "plan": "2026-12-29T07:53:51Z",
+        "code": "2026-12-29T07:54:08Z",
+        "result": "2026-12-29T07:54:31Z"
+      },
+      "sha256": {
+        "score.py": "e1fd61e3e67c8b137a43b7e43f7ae6297df9a8077f3c068150a8b5bcaecb66c2",
+        "test_score.py": "2fd51853f8ff876d1b5a2f24b626efe240a7085e95cbbdd035a5fc27c7677118"
+      },
+      "synthetic_tests": 25,
+      "failed_checks": [],
+      "spearman": 0.38365139783639185,
+      "spearman_hex": "0x1.88dbe97b16841p-2",
+      "pearson": 0.33755851857388364,
+      "rmse_raw": 4.92115965979425,
+      "same_gc": 0.5450308679336642,
+      "same_acgt_rc": 0.49029126213592233
+    }
+  ]
+}

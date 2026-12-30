@@ -1,0 +1,74 @@
+{
+  "S": 0.42823015046729557,
+  "code": {
+    "PROTOCOL.md": "dd4f6fce2992658f4b1064de656fe971ce94f6dd0868a69d4bbe94852128871f",
+    "data-lock.json": "bcf5e94dbbb75b189b9ceb9e6292b1409635096e8d39cfc963f906405fe816e3",
+    "features.py": "3729a7e46c49a18079d4e1974b6e0daefa8e9bd1bc84e94830f18ac2c3c56c8a",
+    "learn.py": "fb03fdbace52db5fd69486c604d80dc8ace5525fd69ed6140bc61d347f47181d",
+    "metrics.py": "ce5a9ba6cdfc6a66be0a65918307de5a8ded41dbd04c686fc36281d2e41af3d8",
+    "rounds/r10.py": "9507c35072b0205220d48c976d117a2ee2802cd59affc28d0ba30d4833f47b35",
+    "search.py": "1a73dbd8ed79f1aee3027c862e6afd655065342b10065b03b358cd62c406264d"
+  },
+  "cv": {
+    "pearson": 0.40617044008459874,
+    "rho": 0.39948842870161316,
+    "rmse": 0.7763130385987288
+  },
+  "dev": {
+    "pearson": 0.4556791887959025,
+    "rho": 0.45697187223297797,
+    "rmse": 0.7687977948866801
+  },
+  "finished": "2026-12-29T03:33:04+00:00",
+  "folds": [
+    {
+      "pearson": 0.3966595694604256,
+      "rho": 0.38515656350285604,
+      "rmse": 0.771963557190596
+    },
+    {
+      "pearson": 0.4261363345863135,
+      "rho": 0.41344892446011394,
+      "rmse": 0.7621096346124863
+    },
+    {
+      "pearson": 0.39571541620705714,
+      "rho": 0.3998597981418694,
+      "rmse": 0.7948659239931045
+    }
+  ],
+  "id": "10a",
+  "nbytes": 1054,
+  "ncols": 109,
+  "peak_kib": 207676,
+  "resources": {
+    "cv_fit_predict": {
+      "cpu": 0.032015773000000136,
+      "wall": 0.03201370699991912
+    },
+    "dev_features": {
+      "cpu": 0.057363916999999987,
+      "wall": 0.05735562400002436
+    },
+    "fit": {
+      "cpu": 0.01966746400000008,
+      "wall": 0.019663760999947044
+    },
+    "predict": {
+      "cpu": 0.00017677700000007235,
+      "wall": 0.00017604799995751819
+    },
+    "train_features": {
+      "cpu": 0.49091193600000005,
+      "wall": 0.491508635999935
+    }
+  },
+  "scalars": 110,
+  "spec": {
+    "alpha": 100,
+    "blocks": "word2 word3 patch5 gc_spline gc_tri:2200 gc_runs:500 base_skew:700",
+    "fit": "ridge",
+    "idea": "Monomer diversity and strand imbalance"
+  },
+  "started": "2026-12-29T03:33:03+00:00"
+}

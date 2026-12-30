@@ -1,0 +1,81 @@
+{
+  "by_split": {
+    "DEV": {
+      "af_matches": 31,
+      "clusters": 18,
+      "fireprot_overlap_ids": 0,
+      "keys_sha256": "0092b71e4f8079e6d2954aba0993b6258a6a32a183a29da9cd07c0b020acd697",
+      "labels_sha256": "696688dd91c2f6f56e4ccb37bc96dffce3da0d0c1babc114bb0306b4736a2920",
+      "official_rows": 27481,
+      "protein_sha256": "1c7ba41092a3b38a487c47d9aeef03dc43a4c2f61b14443a8572a6a8cd7f1149",
+      "proteins": 31,
+      "repeated_keys": 0,
+      "substitutions": 27328,
+      "unique_mutant_sequences": 27328,
+      "wt_excluded": 153,
+      "wt_length": [
+        32,
+        69
+      ]
+    },
+    "FIT": {
+      "af_matches": 239,
+      "clusters": 123,
+      "fireprot_overlap_ids": 32,
+      "keys_sha256": "328f37b2b99b1bd4ca291bab38152f87077e4e5f5f580bf2e9cff5efdfa6a6ea",
+      "labels_sha256": "5139b09b1a6b4d798a23ab69b8ad1cbc62d1b0911b45bd640b3f2cd07b2efdbb",
+      "official_rows": 216919,
+      "protein_sha256": "3cac499deb114534a35189b81e8d4e6f65e56cfa422260d8edc0ac2cd019e6b5",
+      "proteins": 239,
+      "repeated_keys": 0,
+      "substitutions": 215731,
+      "unique_mutant_sequences": 215729,
+      "wt_excluded": 1188,
+      "wt_length": [
+        35,
+        72
+      ]
+    },
+    "TEST": {
+      "af_matches": 28,
+      "clusters": 21,
+      "fireprot_overlap_ids": 0,
+      "keys_sha256": "54382ef1eb8c64484357b053df7203453a8df35b7423c147cc0d67c6548a5531",
+      "labels_sha256": "fc3df021a2e7895af35e152b607810b1aee373d200d96181c378e082186e9970",
+      "official_rows": 28312,
+      "protein_sha256": "4a606f351c51d074ac3f71ff801b9fd01d099ff14324fd665d6f85a3697c4183",
+      "proteins": 28,
+      "repeated_keys": 0,
+      "substitutions": 28172,
+      "unique_mutant_sequences": 28171,
+      "wt_excluded": 140,
+      "wt_length": [
+        43,
+        72
+      ]
+    }
+  },
+  "cluster_sha256": "6a6bb3a3dbb75f3609cd63252784784752fd1c1f20b8554f81248852bcc51e56",
+  "combined_keys_sha256": "41823b0d5524487715faddd45f76685742b98c3fbb94e3c2e26eef55ddc2939a",
+  "intersections": {
+    "DEV_TEST": {
+      "clusters": 0,
+      "ids": 0,
+      "proteins": 0,
+      "sequences": 0
+    },
+    "FIT_DEV": {
+      "clusters": 0,
+      "ids": 0,
+      "proteins": 0,
+      "sequences": 0
+    },
+    "FIT_TEST": {
+      "clusters": 0,
+      "ids": 0,
+      "proteins": 0,
+      "sequences": 0
+    }
+  },
+  "split_sha256": "9e06230fe8febd8f07f8fab374f153328d4bdde20b78de15ead93b39e61ca1eb"
+}

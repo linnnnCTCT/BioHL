@@ -1,0 +1,74 @@
+{
+  "S": 0.4557366130882582,
+  "code": {
+    "PROTOCOL.md": "dd4f6fce2992658f4b1064de656fe971ce94f6dd0868a69d4bbe94852128871f",
+    "data-lock.json": "bcf5e94dbbb75b189b9ceb9e6292b1409635096e8d39cfc963f906405fe816e3",
+    "features.py": "5e9b8ed586532bcdb57200de156729f17c098aaffbf29a459613b4500f650cd9",
+    "learn.py": "964f4a48ba37098121dfd784e9897426559aeb01c5ba7052581eaef81f574a15",
+    "metrics.py": "ce5a9ba6cdfc6a66be0a65918307de5a8ded41dbd04c686fc36281d2e41af3d8",
+    "rounds/r25.py": "e9ba7bede4b8a7268f5e120d5a2784ef9bf0a8a6aad5aa29590441eddbd1fb82",
+    "search.py": "1a73dbd8ed79f1aee3027c862e6afd655065342b10065b03b358cd62c406264d"
+  },
+  "cv": {
+    "pearson": 0.42318558846039567,
+    "rho": 0.42062061330873735,
+    "rmse": 0.7699606543661609
+  },
+  "dev": {
+    "pearson": 0.4810086945549317,
+    "rho": 0.490852612867779,
+    "rmse": 0.7573132662187179
+  },
+  "finished": "2026-12-29T03:38:17+00:00",
+  "folds": [
+    {
+      "pearson": 0.410944209855541,
+      "rho": 0.40347936597852596,
+      "rmse": 0.7678847292462053
+    },
+    {
+      "pearson": 0.44100815510477304,
+      "rho": 0.43748712820061225,
+      "rmse": 0.7558503729142992
+    },
+    {
+      "pearson": 0.41760440042087293,
+      "rho": 0.42089534574707393,
+      "rmse": 0.786146860937978
+    }
+  ],
+  "id": "25c",
+  "nbytes": 2279,
+  "ncols": 203,
+  "peak_kib": 199304,
+  "resources": {
+    "cv_fit_predict": {
+      "cpu": 1.1077077949999996,
+      "wall": 1.1100306229999433
+    },
+    "dev_features": {
+      "cpu": 0.10465772900000037,
+      "wall": 0.10465254600001117
+    },
+    "fit": {
+      "cpu": 0.7156808420000003,
+      "wall": 0.7159077229999866
+    },
+    "predict": {
+      "cpu": 0.0019238950000000088,
+      "wall": 0.0019203339999194213
+    },
+    "train_features": {
+      "cpu": 0.6650466380000002,
+      "wall": 0.6662469320000355
+    }
+  },
+  "scalars": 256,
+  "spec": {
+    "alpha": 100,
+    "blocks": "g ramp patch5 word2 word3 gc_spline gc_tri:2200 gc_runs:500 entropy:700 simplex:1400 end_contrast:950 ramp_tensor:1200 sat_ramp:1250",
+    "fit": "mixture",
+    "idea": "Two-variance Gaussian contamination EM"
+  },
+  "started": "2026-12-29T03:38:14+00:00"
+}

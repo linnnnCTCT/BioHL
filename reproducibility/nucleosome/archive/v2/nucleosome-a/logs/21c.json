@@ -1,0 +1,74 @@
+{
+  "S": 0.4546813951415966,
+  "code": {
+    "PROTOCOL.md": "dd4f6fce2992658f4b1064de656fe971ce94f6dd0868a69d4bbe94852128871f",
+    "data-lock.json": "bcf5e94dbbb75b189b9ceb9e6292b1409635096e8d39cfc963f906405fe816e3",
+    "features.py": "95b9e430ca8d4ef0cb9b3feafac781474bc1920821f57e1434214011865f1e5d",
+    "learn.py": "59efb9755ac159f6acbcbd6048fd9bf50dee2aca89ccb4487b03a048fa4e8cee",
+    "metrics.py": "ce5a9ba6cdfc6a66be0a65918307de5a8ded41dbd04c686fc36281d2e41af3d8",
+    "rounds/r21.py": "12d531a7059db3e1f5633471c504c69784b5f748a97c3c7f54a02a0996d6a2b4",
+    "search.py": "1a73dbd8ed79f1aee3027c862e6afd655065342b10065b03b358cd62c406264d"
+  },
+  "cv": {
+    "pearson": 0.4231576611676451,
+    "rho": 0.4203731348750914,
+    "rmse": 0.7702048273631111
+  },
+  "dev": {
+    "pearson": 0.47948890304772956,
+    "rho": 0.4889896554081018,
+    "rmse": 0.7582724240836852
+  },
+  "finished": "2026-12-29T03:36:40+00:00",
+  "folds": [
+    {
+      "pearson": 0.4132568413600408,
+      "rho": 0.4059606583723233,
+      "rmse": 0.7672502475545865
+    },
+    {
+      "pearson": 0.43749635978066737,
+      "rho": 0.43292900736260825,
+      "rmse": 0.7576272240922995
+    },
+    {
+      "pearson": 0.41871978236222707,
+      "rho": 0.4222297388903426,
+      "rmse": 0.7857370104424475
+    }
+  ],
+  "id": "21c",
+  "nbytes": 2664,
+  "ncols": 251,
+  "peak_kib": 231816,
+  "resources": {
+    "cv_fit_predict": {
+      "cpu": 1.4531849619999995,
+      "wall": 1.4532351320000316
+    },
+    "dev_features": {
+      "cpu": 0.149607928,
+      "wall": 0.14960116199995355
+    },
+    "fit": {
+      "cpu": 0.9040225949999998,
+      "wall": 0.90401849400007
+    },
+    "predict": {
+      "cpu": 0.0026596919999999358,
+      "wall": 0.0026560180000387845
+    },
+    "train_features": {
+      "cpu": 0.890432262,
+      "wall": 0.8905140320000555
+    }
+  },
+  "scalars": 304,
+  "spec": {
+    "alpha": 100,
+    "blocks": "g ramp patch5 word2 word3 gc_spline gc_tri:2200 gc_runs:500 entropy:700 simplex:1400 end_contrast:950 ramp_tensor:1200 sat_ramp:1250 energy_gate:1400",
+    "fit": "qrobust",
+    "idea": "Local bend proxies modulated by composition"
+  },
+  "started": "2026-12-29T03:36:37+00:00"
+}

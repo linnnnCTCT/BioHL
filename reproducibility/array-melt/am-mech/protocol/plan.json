@@ -1,0 +1,25 @@
+{
+  "experiment":"AM-MECH-v1",
+  "phase":"Locked before baseline scoring",
+  "target":"signed corrected dg37, kcal/mol",
+  "development_criterion":"raw unweighted MAE on all 1315 DEV records",
+  "auxiliary_metrics":["rmse","pearson","spearman","r2"],
+  "version":"ViennaRNA 2.8.0, DNA Mathews 2004, specified structure only",
+  "models":{
+    "V88":"native 0.088 M at 37 C, primary nearest-neighbor reference",
+    "V75":"native 0.075 M at 37 C, measured buffer sensitivity only",
+    "K88":"1 M Mathews 0 C and 50 C secant with Ke Eq. 10 to 0.088 M at 37 C",
+    "V88_ref":"V88 plus one FIT reference free energy shift",
+    "V75_ref":"V75 plus one FIT reference free energy shift",
+    "K88_ref":"K88 plus one FIT reference free energy shift",
+    "Compact88":"K88 with FIT-only additive corrections for terminal, stack, closing mismatch, central loop, bulge length and interior local interactions",
+    "Rich88":"K88 with FIT-only additive corrections for terminal, stack, closing mismatch, full short loop and sequence-specific internal loops and bulges"
+  },
+  "reference_shift":"median of FIT observed minus predicted dg37, including all observations",
+  "motif_estimation":"FIT-only least squares residual free energies referenced to K88. One fixed L2 penalty unit per motif coefficient, no search. Intercept excluded. No correction for unknown terms. Two fully unpaired records retained at zero in unshifted and motif models.",
+  "motif_lambda":1,
+  "no_dev_fit":true,
+  "no_secondary_structure_prediction":true,
+  "no_published_trained_parameters":true,
+  "frozen_test_closed":true
+}

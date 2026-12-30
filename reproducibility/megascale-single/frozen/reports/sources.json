@@ -1,0 +1,122 @@
+{
+  "af.parquet": {
+    "bytes": 22129369,
+    "sha256": "ac9aa702ef30cb3767c8204f82455d4522ca56b9973e6c133e119ceafb05d33c",
+    "url": "https://huggingface.co/datasets/RosettaCommons/MegaScale/resolve/f27fb1f61a7e835a1c05aa7fd3c2ea9fbbdf8508/AlphaFold_model_PDBs/data/train-00000-of-00001.parquet"
+  },
+  "hf_assemble.R": {
+    "bytes": 4762,
+    "sha256": "26c6580ba746fd7e0c2037d05c74bb8b24390bd35776ddd0c37eaaab6682060c",
+    "url": "https://huggingface.co/datasets/RosettaCommons/MegaScale/resolve/f27fb1f61a7e835a1c05aa7fd3c2ea9fbbdf8508/src/02.2_assemble_K50_dG_dataset.R"
+  },
+  "hf_split.py": {
+    "bytes": 1869,
+    "sha256": "42142d4079e9c5fdb7ea1910cbd3a7954b111d318f421af801f3972fac14085f",
+    "url": "https://huggingface.co/datasets/RosettaCommons/MegaScale/resolve/f27fb1f61a7e835a1c05aa7fd3c2ea9fbbdf8508/src/02.1_gather_ThermoMPNN_splits.py"
+  },
+  "mega_test.csv": {
+    "bytes": 27435336,
+    "sha256": "3adaa13aae93a575704e50cbb9bec4b84516789558204124dacf43925fb9b68f",
+    "url": "https://raw.githubusercontent.com/Kuhlman-Lab/ThermoMPNN/370f76ec62bd929f7425e311d8df04a0d094990f/data_all/testing/mega_test.csv"
+  },
+  "mega_train.csv": {
+    "bytes": 36428319,
+    "sha256": "f6cc76b43d8c9d253eae6d72a469733dec57341dfe3ba0c57c66d6a203660527",
+    "url": "https://raw.githubusercontent.com/Kuhlman-Lab/ThermoMPNN/370f76ec62bd929f7425e311d8df04a0d094990f/data_all/training/mega_train.csv"
+  },
+  "mega_val.csv": {
+    "bytes": 26070840,
+    "sha256": "03b39ea276de5f4727818f6d89112986a9b25a8e8ba61071605eb2363afd73f1",
+    "url": "https://raw.githubusercontent.com/Kuhlman-Lab/ThermoMPNN/370f76ec62bd929f7425e311d8df04a0d094990f/data_all/training/mega_val.csv"
+  },
+  "sp_README.md": {
+    "bytes": 10041,
+    "sha256": "a5fcca4621f7b7bbb24bbace8694d339c206cc40567e52cb6ae0cf610ac2146c",
+    "url": "https://raw.githubusercontent.com/luo-group/SPURS/45cf3d40431f32ee503e2956df08fd3eb0517250/README.md"
+  },
+  "sp_megascale.py": {
+    "bytes": 18065,
+    "sha256": "a1f635c13c624a32c87a27de7926d1fa2ffb41ece2a9d30ab1930d5bee18a239",
+    "url": "https://raw.githubusercontent.com/luo-group/SPURS/45cf3d40431f32ee503e2956df08fd3eb0517250/spurs/datamodules/datasets/megascale.py"
+  },
+  "sp_metrics.py": {
+    "bytes": 2032,
+    "sha256": "4599ad5973de47c90002c239cdab85d67a652d9b7403cf191dc0ddd78f3856b4",
+    "url": "https://raw.githubusercontent.com/luo-group/SPURS/45cf3d40431f32ee503e2956df08fd3eb0517250/spurs/modules/metrics.py"
+  },
+  "sp_rho.py": {
+    "bytes": 3054,
+    "sha256": "fd7ebef7d31b727f22d3833bc0415d7a3b7367f3db23492da7bf9ff5ddea34a7",
+    "url": "https://raw.githubusercontent.com/luo-group/SPURS/45cf3d40431f32ee503e2956df08fd3eb0517250/spurs/modules/rho.py"
+  },
+  "sp_tasks_megascale.py": {
+    "bytes": 12615,
+    "sha256": "4f72f8a83940e6ac978c301c6b7478377ace771fc1bbb9a73837e1dc06f2fcb7",
+    "url": "https://raw.githubusercontent.com/luo-group/SPURS/45cf3d40431f32ee503e2956df08fd3eb0517250/spurs/tasks/stability/megascale.py"
+  },
+  "test-00000-of-00001.parquet": {
+    "bytes": 15536868,
+    "sha256": "3563237017dd58e5227baf640ce2f86ae8939e8ef48036afcd403241b0236dea",
+    "url": "https://huggingface.co/datasets/RosettaCommons/MegaScale/resolve/f27fb1f61a7e835a1c05aa7fd3c2ea9fbbdf8508/dataset3_single/data/test-00000-of-00001.parquet"
+  },
+  "tm_LICENSE": {
+    "bytes": 1068,
+    "sha256": "038bd3438019e6dfe2c02efaea630ef46e60f07aad542d4a8440c40a67d61aab",
+    "url": "https://raw.githubusercontent.com/Kuhlman-Lab/ThermoMPNN/370f76ec62bd929f7425e311d8df04a0d094990f/LICENSE"
+  },
+  "tm_datasets.py": {
+    "bytes": 11143,
+    "sha256": "425cd8103f936a841048c0c7e7f444a4929b918836135655cfe1154b17d4f825",
+    "url": "https://raw.githubusercontent.com/Kuhlman-Lab/ThermoMPNN/370f76ec62bd929f7425e311d8df04a0d094990f/datasets.py"
+  },
+  "tm_local.yaml": {
+    "bytes": 991,
+    "sha256": "36d380e1af6e298288588a8a6933089afb1a8e3106a709f0a5f29996c00fb1b1",
+    "url": "https://raw.githubusercontent.com/Kuhlman-Lab/ThermoMPNN/370f76ec62bd929f7425e311d8df04a0d094990f/local.yaml"
+  },
+  "tm_mega_splits.pkl": {
+    "bytes": 16046,
+    "sha256": "9e06230fe8febd8f07f8fab374f153328d4bdde20b78de15ead93b39e61ca1eb",
+    "url": "https://raw.githubusercontent.com/Kuhlman-Lab/ThermoMPNN/370f76ec62bd929f7425e311d8df04a0d094990f/dataset_splits/mega_splits.pkl"
+  },
+  "tm_megascale_clusters.tsv": {
+    "bytes": 7583,
+    "sha256": "6a6bb3a3dbb75f3609cd63252784784752fd1c1f20b8554f81248852bcc51e56",
+    "url": "https://raw.githubusercontent.com/Kuhlman-Lab/ThermoMPNN/370f76ec62bd929f7425e311d8df04a0d094990f/dataset_splits/megascale_clusters.tsv"
+  },
+  "tm_megascale_vs_fireprot_homologues.m8": {
+    "bytes": 2092,
+    "sha256": "a2d960a62be70e105e7c02e357960dc497d73e85591fb2136096be01f37d0adf",
+    "url": "https://raw.githubusercontent.com/Kuhlman-Lab/ThermoMPNN/370f76ec62bd929f7425e311d8df04a0d094990f/dataset_splits/megascale_vs_fireprot_homologues.m8"
+  },
+  "tm_split_megascale.ipynb": {
+    "bytes": 13873,
+    "sha256": "b5b7c97d403c036aaaba440fea67c3dd9a9110d0b6793512a4d53646cecce5f9",
+    "url": "https://raw.githubusercontent.com/Kuhlman-Lab/ThermoMPNN/370f76ec62bd929f7425e311d8df04a0d094990f/preprocessing/split_megascale.ipynb"
+  },
+  "tm_thermompnn_benchmarking.py": {
+    "bytes": 10654,
+    "sha256": "921b64a000def3ccbfd5ce6171ba5295b9fc41de6000ac56a93f15a0556bdb0c",
+    "url": "https://raw.githubusercontent.com/Kuhlman-Lab/ThermoMPNN/370f76ec62bd929f7425e311d8df04a0d094990f/analysis/thermompnn_benchmarking.py"
+  },
+  "train-00000-of-00003.parquet": {
+    "bytes": 39774719,
+    "sha256": "7813eb2d9267403c126760d6197991a700fe994f0cb66275bbb7938d491895bf",
+    "url": "https://huggingface.co/datasets/RosettaCommons/MegaScale/resolve/f27fb1f61a7e835a1c05aa7fd3c2ea9fbbdf8508/dataset3_single/data/train-00000-of-00003.parquet"
+  },
+  "train-00001-of-00003.parquet": {
+    "bytes": 41244133,
+    "sha256": "a353fcb69c74a46b5a80e3c34df6a6ee69d9d5f916b02c0cd4a1fa0ce8506f7e",
+    "url": "https://huggingface.co/datasets/RosettaCommons/MegaScale/resolve/f27fb1f61a7e835a1c05aa7fd3c2ea9fbbdf8508/dataset3_single/data/train-00001-of-00003.parquet"
+  },
+  "train-00002-of-00003.parquet": {
+    "bytes": 39979841,
+    "sha256": "e92364102ba5554ac1fd7e87a564694a340e89c4de371042eec89036e049c073",
+    "url": "https://huggingface.co/datasets/RosettaCommons/MegaScale/resolve/f27fb1f61a7e835a1c05aa7fd3c2ea9fbbdf8508/dataset3_single/data/train-00002-of-00003.parquet"
+  },
+  "val-00000-of-00001.parquet": {
+    "bytes": 14913421,
+    "sha256": "c51cff015dd7e59245c688c5e5742789d5173acd7b7a069d5e043ad5bf032022",
+    "url": "https://huggingface.co/datasets/RosettaCommons/MegaScale/resolve/f27fb1f61a7e835a1c05aa7fd3c2ea9fbbdf8508/dataset3_single/data/val-00000-of-00001.parquet"
+  }
+}

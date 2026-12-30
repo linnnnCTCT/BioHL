@@ -1,0 +1,12 @@
+{
+  "agent_seconds": 840.1842038631439,
+  "best": "26c",
+  "best_S": 0.45561830738644843,
+  "finished": "2026-12-29T03:38:55+00:00",
+  "leader": "22a",
+  "leader_S": 0.45614780236152236,
+  "plan": "Post-plateau challenge 1. Can learned regions with their own slopes help beyond constant residual leaves?",
+  "round": 26,
+  "round_wall": 7.2675438069999245,
+  "stale": 7
+}

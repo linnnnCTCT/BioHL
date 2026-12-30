@@ -1,0 +1,74 @@
+{
+  "S": 0.4303236828003571,
+  "code": {
+    "PROTOCOL.md": "dd4f6fce2992658f4b1064de656fe971ce94f6dd0868a69d4bbe94852128871f",
+    "data-lock.json": "bcf5e94dbbb75b189b9ceb9e6292b1409635096e8d39cfc963f906405fe816e3",
+    "features.py": "5176daac595f5f7b516a8cc93b16da693bca450968ca09a41916c6fc1a984198",
+    "learn.py": "fb03fdbace52db5fd69486c604d80dc8ace5525fd69ed6140bc61d347f47181d",
+    "metrics.py": "ce5a9ba6cdfc6a66be0a65918307de5a8ded41dbd04c686fc36281d2e41af3d8",
+    "rounds/r11.py": "1900c8559e76d7fba2ae96442f29203c7144ca5772d1edf84d6702543e5503ff",
+    "search.py": "1a73dbd8ed79f1aee3027c862e6afd655065342b10065b03b358cd62c406264d"
+  },
+  "cv": {
+    "pearson": 0.4022234693109797,
+    "rho": 0.40026855718993576,
+    "rmse": 0.7785349935594498
+  },
+  "dev": {
+    "pearson": 0.45986677703654694,
+    "rho": 0.46037880841077844,
+    "rmse": 0.767010808650218
+  },
+  "finished": "2026-12-29T03:33:22+00:00",
+  "folds": [
+    {
+      "pearson": 0.38098825206326137,
+      "rho": 0.3866200525045918,
+      "rmse": 0.7802679586441589
+    },
+    {
+      "pearson": 0.4289807431147632,
+      "rho": 0.4145012677241876,
+      "rmse": 0.7609966801101663
+    },
+    {
+      "pearson": 0.3967014127549145,
+      "rho": 0.3996843513410278,
+      "rmse": 0.7943403419240238
+    }
+  ],
+  "id": "11b",
+  "nbytes": 1238,
+  "ncols": 132,
+  "peak_kib": 207728,
+  "resources": {
+    "cv_fit_predict": {
+      "cpu": 0.05624507299999992,
+      "wall": 0.05624281500001871
+    },
+    "dev_features": {
+      "cpu": 0.08600220699999994,
+      "wall": 0.08599755900002037
+    },
+    "fit": {
+      "cpu": 0.025593018999999995,
+      "wall": 0.025588273000039408
+    },
+    "predict": {
+      "cpu": 0.00014293399999987244,
+      "wall": 0.00014199400004599738
+    },
+    "train_features": {
+      "cpu": 0.5276956499999998,
+      "wall": 0.5278364490000058
+    }
+  },
+  "scalars": 133,
+  "spec": {
+    "alpha": 100,
+    "blocks": "word2 word3 patch5 gc_spline gc_tri:2200 gc_runs:500 entropy:700 skew_polynomial:800",
+    "fit": "ridge",
+    "idea": "GC-conditional skew invariants"
+  },
+  "started": "2026-12-29T03:33:21+00:00"
+}

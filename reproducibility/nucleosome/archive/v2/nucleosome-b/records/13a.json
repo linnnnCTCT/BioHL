@@ -1,0 +1,103 @@
+{
+  "began": "2026-12-29T03:32:38+00:00",
+  "cv": 0.4150279105263937,
+  "dev": 0.47937759712553424,
+  "elapsed_s": 463.65,
+  "evaluations": [
+    {
+      "chromosomes": [
+        3,
+        5
+      ],
+      "complexity": {
+        "features": 76,
+        "kernel_axes": 40,
+        "landmarks": 300,
+        "slopes": 376
+      },
+      "fit_cpu_s": 0.558943,
+      "fit_wall_s": 0.55913,
+      "model_bytes": 823815,
+      "n": 2845,
+      "pearson": 0.4105392832932333,
+      "predict_cpu_s": 0.237023,
+      "predict_wall_s": 0.236997,
+      "rmse": 0.7671468185997428,
+      "spearman": 0.3999670979544626
+    },
+    {
+      "chromosomes": [
+        2,
+        4,
+        11
+      ],
+      "complexity": {
+        "features": 76,
+        "kernel_axes": 40,
+        "landmarks": 300,
+        "slopes": 376
+      },
+      "fit_cpu_s": 0.470486,
+      "fit_wall_s": 0.470602,
+      "model_bytes": 823815,
+      "n": 2647,
+      "pearson": 0.4382023886538433,
+      "predict_cpu_s": 0.225398,
+      "predict_wall_s": 0.225377,
+      "rmse": 0.7570676756286034,
+      "spearman": 0.42961727353219126
+    },
+    {
+      "chromosomes": [
+        9,
+        10,
+        12,
+        15
+      ],
+      "complexity": {
+        "features": 76,
+        "kernel_axes": 40,
+        "landmarks": 300,
+        "slopes": 376
+      },
+      "fit_cpu_s": 0.5752,
+      "fit_wall_s": 0.575208,
+      "model_bytes": 823815,
+      "n": 2855,
+      "pearson": 0.40710482148633276,
+      "predict_cpu_s": 0.286234,
+      "predict_wall_s": 0.286371,
+      "rmse": 0.7906066025082442,
+      "spearman": 0.4154993600925273
+    },
+    {
+      "chromosomes": [
+        1,
+        7,
+        14
+      ],
+      "complexity": {
+        "features": 76,
+        "kernel_axes": 40,
+        "landmarks": 300,
+        "slopes": 376
+      },
+      "fit_cpu_s": 0.894453,
+      "fit_wall_s": 0.894578,
+      "model_bytes": 823815,
+      "n": 1849,
+      "pearson": 0.4746312303196723,
+      "predict_cpu_s": 0.139749,
+      "predict_wall_s": 0.139872,
+      "rmse": 0.7603245626776024,
+      "spearman": 0.47937759712553424
+    }
+  ],
+  "finished": "2026-12-29T03:32:43+00:00",
+  "hypothesis": "Vocabulary occupancy and concentration by word length",
+  "id": "13a",
+  "program_sha256": "69503c7e6622bea3914186056487372a199a55bada1e0f2ad6780575551786ef",
+  "rss_kib": 346828,
+  "score": 0.43647780605944053,
+  "source_bytes": 18993
+}

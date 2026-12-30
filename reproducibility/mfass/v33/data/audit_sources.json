@@ -1,0 +1,37 @@
+{
+  "CleaningScript": {
+    "bytes": 13294,
+    "sha256": "a2992699d516ce18ff23ecdcd7dbe40819cacee9b9dd268bd39f10b3a0c3433c",
+    "url": "https://raw.githubusercontent.com/KosuriLab/MFASS/9a8e4f27106be52aeb11acad27f95f5cded663a8/scripts/snv/snv_data_clean.R"
+  },
+  "CountsCurrent": {
+    "bytes": 6505049,
+    "sha256": "18e2150c7f001a3fc4b90418ce08da83d762e9975d944040fb1a8516b5a0b099",
+    "url": "https://raw.githubusercontent.com/KosuriLab/MFASS/9a8e4f27106be52aeb11acad27f95f5cded663a8/processed_data/snv/snv_v2_all_alignments.csv"
+  },
+  "CountsOld": {
+    "bytes": 6573389,
+    "sha256": "13906118b79d95f075e2056a161f209351942eb3fb08ba62b1bc6b9e6a5a17a7",
+    "url": "https://raw.githubusercontent.com/KosuriLab/MFASS/3b1b2bdaea828283508ba22cdd8d0c431ea70dea/processed_data/snv/snv_v2_all_alignments.csv"
+  },
+  "Notebook": {
+    "bytes": 21527,
+    "sha256": "64b6bf022e749a2580fb8d9c663908281d20f461ce60f30564ad301fd8566fed",
+    "url": "https://raw.githubusercontent.com/google-deepmind/alphagenome_research/9c85e520a8482fcf66a43170c72cd40b8de00c68/colabs/variant_eval_examples.ipynb"
+  },
+  "SDV": {
+    "bytes": 39546,
+    "sha256": "0d615ec87603dfb362afcadaa22767e7a4d263e9615b87f673e21a27b8a720ea",
+    "url": "https://raw.githubusercontent.com/KosuriLab/MFASS/9a8e4f27106be52aeb11acad27f95f5cded663a8/processed_data/snv/sdv_simple_list.txt"
+  },
+  "SupplementMethods": {
+    "bytes": 11222678,
+    "sha256": "86b2e6a07543e3c201e2e157a3e9c6eb5235ff13eb8a5224f6fcb6fe1808d4c0",
+    "url": "https://media.springernature.com/original/springer-static/esm/art%3A10.1038%2Fs41586-025-10014-0/MediaObjects/41586_2025_10014_MOESM1_ESM.pdf"
+  },
+  "SupplementTable4": {
+    "bytes": 1475352,
+    "sha256": "833cb78b6ae6fe39415cfff296ac00c48d800326139f13eb307531a1cc133154",
+    "url": "https://media.springernature.com/original/springer-static/esm/art%3A10.1038%2Fs41586-025-10014-0/MediaObjects/41586_2025_10014_MOESM3_ESM.xlsx"
+  }
+}

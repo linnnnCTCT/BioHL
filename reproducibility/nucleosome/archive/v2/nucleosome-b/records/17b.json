@@ -1,0 +1,103 @@
+{
+  "began": "2026-12-29T03:33:58+00:00",
+  "cv": 0.41755386844778947,
+  "dev": 0.4807991552924059,
+  "elapsed_s": 542.81,
+  "evaluations": [
+    {
+      "chromosomes": [
+        3,
+        5
+      ],
+      "complexity": {
+        "features": 79,
+        "kernel_axes": 40,
+        "landmarks": 300,
+        "slopes": 379
+      },
+      "fit_cpu_s": 0.579001,
+      "fit_wall_s": 0.579724,
+      "model_bytes": 823928,
+      "n": 2845,
+      "pearson": 0.41559771536610074,
+      "predict_cpu_s": 0.221382,
+      "predict_wall_s": 0.221538,
+      "rmse": 0.765133182988144,
+      "spearman": 0.40314526566535835
+    },
+    {
+      "chromosomes": [
+        2,
+        4,
+        11
+      ],
+      "complexity": {
+        "features": 79,
+        "kernel_axes": 40,
+        "landmarks": 300,
+        "slopes": 379
+      },
+      "fit_cpu_s": 0.487116,
+      "fit_wall_s": 0.487533,
+      "model_bytes": 823928,
+      "n": 2647,
+      "pearson": 0.43884325040226607,
+      "predict_cpu_s": 0.184653,
+      "predict_wall_s": 0.184793,
+      "rmse": 0.7568004173141141,
+      "spearman": 0.4306340573907552
+    },
+    {
+      "chromosomes": [
+        9,
+        10,
+        12,
+        15
+      ],
+      "complexity": {
+        "features": 79,
+        "kernel_axes": 40,
+        "landmarks": 300,
+        "slopes": 379
+      },
+      "fit_cpu_s": 0.458873,
+      "fit_wall_s": 0.459203,
+      "model_bytes": 823928,
+      "n": 2855,
+      "pearson": 0.4101698283143521,
+      "predict_cpu_s": 0.22625,
+      "predict_wall_s": 0.226241,
+      "rmse": 0.7893550323141256,
+      "spearman": 0.4188822822872547
+    },
+    {
+      "chromosomes": [
+        1,
+        7,
+        14
+      ],
+      "complexity": {
+        "features": 79,
+        "kernel_axes": 40,
+        "landmarks": 300,
+        "slopes": 379
+      },
+      "fit_cpu_s": 0.719739,
+      "fit_wall_s": 0.720301,
+      "model_bytes": 823928,
+      "n": 1849,
+      "pearson": 0.4755684785638244,
+      "predict_cpu_s": 0.123885,
+      "predict_wall_s": 0.124024,
+      "rmse": 0.759887380125292,
+      "spearman": 0.4807991552924059
+    }
+  ],
+  "finished": "2026-12-29T03:34:02+00:00",
+  "hypothesis": "Rank-distance kernel using within-fit landmark CDFs",
+  "id": "17b",
+  "program_sha256": "e552c3907a6fb7aca1011829934250bb1af0334dc5cd7f0eefd3b43bc3c26221",
+  "rss_kib": 272344,
+  "score": 0.43863563072932826,
+  "source_bytes": 24986
+}

@@ -1,0 +1,110 @@
+{
+  "matching_wt": 28,
+  "seed_source": "https://raw.githubusercontent.com/StatPhysBio/hermes/998123e0b861f6af28dfbb58eb07d74d04066a1e/trained_models/hermes_py_050_ft_mega_thermompnn_ddg_st/so3_convnet_noise=0.5_seed={seed}/test_results.txt",
+  "seeds": [
+    {
+      "overall_pcc": 0.684,
+      "overall_rho": 0.615,
+      "protein_mean_rho": 0.6771428571428574,
+      "protein_median_rho": 0.675,
+      "seed": 10000
+    },
+    {
+      "overall_pcc": 0.686,
+      "overall_rho": 0.623,
+      "protein_mean_rho": 0.6839999999999999,
+      "protein_median_rho": 0.678,
+      "seed": 10001
+    },
+    {
+      "overall_pcc": 0.683,
+      "overall_rho": 0.618,
+      "protein_mean_rho": 0.6808571428571427,
+      "protein_median_rho": 0.701,
+      "seed": 10002
+    },
+    {
+      "overall_pcc": 0.7,
+      "overall_rho": 0.636,
+      "protein_mean_rho": 0.6954285714285716,
+      "protein_median_rho": 0.697,
+      "seed": 10003
+    },
+    {
+      "overall_pcc": 0.677,
+      "overall_rho": 0.613,
+      "protein_mean_rho": 0.67325,
+      "protein_median_rho": 0.6845,
+      "seed": 10004
+    },
+    {
+      "overall_pcc": 0.666,
+      "overall_rho": 0.605,
+      "protein_mean_rho": 0.6662499999999999,
+      "protein_median_rho": 0.6655,
+      "seed": 10005
+    },
+    {
+      "overall_pcc": 0.67,
+      "overall_rho": 0.605,
+      "protein_mean_rho": 0.6593928571428572,
+      "protein_median_rho": 0.6615,
+      "seed": 10006
+    },
+    {
+      "overall_pcc": 0.674,
+      "overall_rho": 0.606,
+      "protein_mean_rho": 0.6707142857142857,
+      "protein_median_rho": 0.697,
+      "seed": 10007
+    },
+    {
+      "overall_pcc": 0.672,
+      "overall_rho": 0.613,
+      "protein_mean_rho": 0.6707857142857142,
+      "protein_median_rho": 0.674,
+      "seed": 10008
+    },
+    {
+      "overall_pcc": 0.681,
+      "overall_rho": 0.615,
+      "protein_mean_rho": 0.6786785714285715,
+      "protein_median_rho": 0.6845000000000001,
+      "seed": 10009
+    }
+  ],
+  "sha256": {
+    "10000": "c4af81c0abbbe20d86eca350f0361c8e6d51afe4a8a6932d87d19bd99b9b3d03",
+    "10001": "ce5422dbf4e40d4786e8691afff386c2bd7de3724bef09cd50724e89c63a1bff",
+    "10002": "51a4fb819e8f47cfef541a16f20f38ff8ff709b0a84714cabc7ed3b415d27973",
+    "10003": "b1f63c9e9e9a33f2835ecb2e5ffff29a133cd0dd86033581f2c309a766bd28df",
+    "10004": "31ad6bda32eca5ce3ae46df92f1dc8c3cc796e4a1a205c13a29606650a518272",
+    "10005": "750de89f55614bd78bbfe5786bb14d0ee1584d1cd0acdf0494996e96bf169f8a",
+    "10006": "2724b1659de175a7c6f4f58f8a8ff62429ecc55168fd14a7c25ccc247caba88f",
+    "10007": "f7c5def80039b814ac86989c5b0b98eab9d25b07b10a230d6ba441e295620af2",
+    "10008": "2ec31407ad43ebc8d9daf85fd09832a05af36b420da9cc138ad71151f7f89c65",
+    "10009": "6adee95e518f2ba83214151af23c192e1b583c8cf5194f2c59062e33d78328ba"
+  },
+  "summary": {
+    "overall_pcc": {
+      "max": 0.7,
+      "mean": 0.6793,
+      "min": 0.666
+    },
+    "overall_rho": {
+      "max": 0.636,
+      "mean": 0.6149,
+      "min": 0.605
+    },
+    "protein_mean_rho": {
+      "max": 0.69542857,
+      "mean": 0.67565,
+      "min": 0.65939286
+    },
+    "protein_median_rho": {
+      "max": 0.701,
+      "mean": 0.6818,
+      "min": 0.6615
+    }
+  }
+}

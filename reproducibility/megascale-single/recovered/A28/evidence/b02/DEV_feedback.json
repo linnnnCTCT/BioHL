@@ -1,0 +1,153 @@
+{
+  "batch": "A04-A06",
+  "candidates": {
+    "A04": {
+      "prediction_sha256": "0e02cbe1bf48b78c017c75ce3936e39bf4c0978eb1a7bfc313d450418fb340fc",
+      "preregistered_checks": {
+        "assessment": "主、辅判据均达到。排序中位数提高，合并 MAE 和 RMSE 比 A02 高。FIT 表中排序相对 A02、指数换算相对线性换算的 MAE 均有 3/3 折改善，两种换算的中位数在表列精度下一致。",
+        "auxiliary": {
+          "passed": true,
+          "rule": "pooled MAE ≤ 0.60",
+          "threshold": 0.6,
+          "value": 0.5742122871384964
+        },
+        "primary_delta": 0.008970364373182216,
+        "primary_pass": true,
+        "reference": "A02",
+        "required_minimum_delta": 0.005
+      },
+      "scores": {
+        "clusters": 18,
+        "defined_proteins": {
+          "mae": 31,
+          "pearson": 31,
+          "rmse": 31,
+          "spearman": 31
+        },
+        "n": 27328,
+        "pooled": {
+          "mae": 0.5742122871384964,
+          "pearson": 0.5977551763269939,
+          "rmse": 0.7495048139725639,
+          "spearman": 0.5847400895396027
+        },
+        "primary": 0.5997223893437715,
+        "protein_mean": {
+          "mae": 0.5699892516515143,
+          "pearson": 0.6192945774765823,
+          "rmse": 0.7335578716331735,
+          "spearman": 0.59403659116819
+        },
+        "protein_median": {
+          "mae": 0.5657105804741799,
+          "pearson": 0.6287562476229783,
+          "rmse": 0.7101732843132371,
+          "spearman": 0.5997223893437715
+        },
+        "proteins": 31
+      }
+    },
+    "A05": {
+      "prediction_sha256": "6b367ae6a829ce5d850dfb34c0dee30fe46ac0fc7d26a50282794e68811d3b8b",
+      "preregistered_checks": {
+        "assessment": "主、辅判据均达到。FIT 表中 P−A 配对误差有 3/3 折降低。相对去朝向耦合的对照，仅折 1 排序提高，未达到至少两折，无法将排序改善单独归因于朝向耦合。",
+        "auxiliary": {
+          "passed": true,
+          "rule": "蛋白等权 Spearman 均值高于 A02",
+          "threshold": 0.5779770098999143,
+          "value": 0.5856120481373458
+        },
+        "primary_delta": 0.0082530619565514,
+        "primary_pass": true,
+        "reference": "A02",
+        "required_minimum_delta": 0.008
+      },
+      "scores": {
+        "clusters": 18,
+        "defined_proteins": {
+          "mae": 31,
+          "pearson": 31,
+          "rmse": 31,
+          "spearman": 31
+        },
+        "n": 27328,
+        "pooled": {
+          "mae": 0.5671311181485433,
+          "pearson": 0.615963267955275,
+          "rmse": 0.7378081024457434,
+          "spearman": 0.593805471398864
+        },
+        "primary": 0.5990050869271407,
+        "protein_mean": {
+          "mae": 0.5676328934249708,
+          "pearson": 0.6180148435138445,
+          "rmse": 0.7241964451688687,
+          "spearman": 0.5856120481373458
+        },
+        "protein_median": {
+          "mae": 0.580160687795771,
+          "pearson": 0.6428550881599349,
+          "rmse": 0.7467992216931068,
+          "spearman": 0.5990050869271407
+        },
+        "proteins": 31
+      }
+    },
+    "A06": {
+      "prediction_sha256": "d23983640c0ad6562d7210647d06fa21536e4eebff06070fdc3ec97c9fbe6e20",
+      "preregistered_checks": {
+        "assessment": "主判据未达到，RMSE 辅助判据达到。FIT 表中加入共有项有 3/3 折提高排序，加入差异项有 2/3 折降低 D−ILV 配对误差。完整模型相对 A02 的三折排序均下降。",
+        "auxiliary": {
+          "passed": true,
+          "rule": "pooled RMSE 低于 A02",
+          "threshold": 0.7440277360439679,
+          "value": 0.7400166643106642
+        },
+        "primary_delta": -0.006433734893976029,
+        "primary_pass": false,
+        "reference": "A02",
+        "required_minimum_delta": 0.003
+      },
+      "scores": {
+        "clusters": 18,
+        "defined_proteins": {
+          "mae": 31,
+          "pearson": 31,
+          "rmse": 31,
+          "spearman": 31
+        },
+        "n": 27328,
+        "pooled": {
+          "mae": 0.5726654061812338,
+          "pearson": 0.6101164139415329,
+          "rmse": 0.7400166643106642,
+          "spearman": 0.5760686724023129
+        },
+        "primary": 0.5843182900766133,
+        "protein_mean": {
+          "mae": 0.5706517578438153,
+          "pearson": 0.617709755475752,
+          "rmse": 0.7238446803310391,
+          "spearman": 0.5762703978007183
+        },
+        "protein_median": {
+          "mae": 0.5820866674077378,
+          "pearson": 0.6490989047755902,
+          "rmse": 0.7470732896555681,
+          "spearman": 0.5843182900766133
+        },
+        "proteins": 31
+      }
+    }
+  },
+  "group": "A",
+  "primary_metric": "median of per-protein Spearman",
+  "scope": "同一 DEV 的重复比较只提供探索性证据。达到预定阈值不证明机制或统计显著性。FIT 结论仅核对作者三折汇总，未重新拟合。表列精度不能验证 1e−12 的等价性。",
+  "split": "DEV",
+  "track": "MS1-v1 sequence",
+  "units": "kcal/mol",
+  "within_group_through_06": {
+    "highest_primary": "A04",
+    "lowest_pooled_mae": "A03"
+  }
+}

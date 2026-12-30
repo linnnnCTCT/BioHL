@@ -1,0 +1,103 @@
+{
+  "began": "2026-12-29T03:36:52+00:00",
+  "cv": 0.42066930691822474,
+  "dev": 0.4859129125391206,
+  "elapsed_s": 717.07,
+  "evaluations": [
+    {
+      "chromosomes": [
+        3,
+        5
+      ],
+      "complexity": {
+        "features": 91,
+        "kernel_axes": 40,
+        "landmarks": 300,
+        "slopes": 391
+      },
+      "fit_cpu_s": 0.580257,
+      "fit_wall_s": 0.580261,
+      "model_bytes": 2585037,
+      "n": 2845,
+      "pearson": 0.4150496311185846,
+      "predict_cpu_s": 0.219477,
+      "predict_wall_s": 0.219444,
+      "rmse": 0.765592218888821,
+      "spearman": 0.40654963483736184
+    },
+    {
+      "chromosomes": [
+        2,
+        4,
+        11
+      ],
+      "complexity": {
+        "features": 91,
+        "kernel_axes": 40,
+        "landmarks": 300,
+        "slopes": 391
+      },
+      "fit_cpu_s": 0.606773,
+      "fit_wall_s": 0.608466,
+      "model_bytes": 2648397,
+      "n": 2647,
+      "pearson": 0.4397993243387425,
+      "predict_cpu_s": 0.199207,
+      "predict_wall_s": 0.199189,
+      "rmse": 0.7562684868876179,
+      "spearman": 0.4315760521343785
+    },
+    {
+      "chromosomes": [
+        9,
+        10,
+        12,
+        15
+      ],
+      "complexity": {
+        "features": 91,
+        "kernel_axes": 40,
+        "landmarks": 300,
+        "slopes": 391
+      },
+      "fit_cpu_s": 0.551027,
+      "fit_wall_s": 0.551005,
+      "model_bytes": 2581837,
+      "n": 2855,
+      "pearson": 0.41679379167239866,
+      "predict_cpu_s": 0.219779,
+      "predict_wall_s": 0.219817,
+      "rmse": 0.7873270362637903,
+      "spearman": 0.4238822337829337
+    },
+    {
+      "chromosomes": [
+        1,
+        7,
+        14
+      ],
+      "complexity": {
+        "features": 91,
+        "kernel_axes": 40,
+        "landmarks": 300,
+        "slopes": 391
+      },
+      "fit_cpu_s": 0.888671,
+      "fit_wall_s": 0.888669,
+      "model_bytes": 3495437,
+      "n": 1849,
+      "pearson": 0.47947871322369445,
+      "predict_cpu_s": 0.128394,
+      "predict_wall_s": 0.128376,
+      "rmse": 0.757866505749633,
+      "spearman": 0.4859129125391206
+    }
+  ],
+  "finished": "2026-12-29T03:36:57+00:00",
+  "hypothesis": "Edge strength between adjacent local composition windows",
+  "id": "26c",
+  "program_sha256": "80165f74c724180f32b49d52aeb233b97a3707fd1d653000ba4da5856ec22af8",
+  "rss_kib": 276488,
+  "score": 0.4424171754585234,
+  "source_bytes": 36534
+}

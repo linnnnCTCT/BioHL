@@ -1,0 +1,13 @@
+beautifulsoup4==4.15.0
+biopython==1.89
+duckdb==2.0.1
+gemmi==0.7.5
+lxml==6.1.1
+numpy==2.3.5
+pandas==2.2.3
+pyzipper==0.4.0
+requests==2.34.2
+scikit-learn==1.8.0
+scipy==1.17.0
+threadpoolctl==3.6.0
+tmtools==0.3.0

@@ -1,0 +1,95 @@
+{
+  "began": "2026-12-29T03:30:55+00:00",
+  "cv": 0.40983733090412366,
+  "dev": 0.4721226823689848,
+  "elapsed_s": 359.32,
+  "evaluations": [
+    {
+      "chromosomes": [
+        3,
+        5
+      ],
+      "complexity": {
+        "features": 53,
+        "slopes": 53
+      },
+      "fit_cpu_s": 0.388068,
+      "fit_wall_s": 0.38861,
+      "model_bytes": 1296,
+      "n": 2845,
+      "pearson": 0.4054607343423094,
+      "predict_cpu_s": 0.171001,
+      "predict_wall_s": 0.170966,
+      "rmse": 0.7689497888745367,
+      "spearman": 0.39470920442165686
+    },
+    {
+      "chromosomes": [
+        2,
+        4,
+        11
+      ],
+      "complexity": {
+        "features": 53,
+        "slopes": 53
+      },
+      "fit_cpu_s": 0.340601,
+      "fit_wall_s": 0.340588,
+      "model_bytes": 1296,
+      "n": 2647,
+      "pearson": 0.427691011101844,
+      "predict_cpu_s": 0.136374,
+      "predict_wall_s": 0.136358,
+      "rmse": 0.7612395047763494,
+      "spearman": 0.42343725137644367
+    },
+    {
+      "chromosomes": [
+        9,
+        10,
+        12,
+        15
+      ],
+      "complexity": {
+        "features": 53,
+        "slopes": 53
+      },
+      "fit_cpu_s": 0.305087,
+      "fit_wall_s": 0.3051,
+      "model_bytes": 1296,
+      "n": 2855,
+      "pearson": 0.39900351845571036,
+      "predict_cpu_s": 0.18113,
+      "predict_wall_s": 0.181115,
+      "rmse": 0.7937094067078313,
+      "spearman": 0.4113655369142706
+    },
+    {
+      "chromosomes": [
+        1,
+        7,
+        14
+      ],
+      "complexity": {
+        "features": 53,
+        "slopes": 53
+      },
+      "fit_cpu_s": 0.472122,
+      "fit_wall_s": 0.472108,
+      "model_bytes": 1296,
+      "n": 1849,
+      "pearson": 0.46595713902098923,
+      "predict_cpu_s": 0.098308,
+      "predict_wall_s": 0.098293,
+      "rmse": 0.7643873676824413,
+      "spearman": 0.4721226823689848
+    }
+  ],
+  "finished": "2026-12-29T03:30:59+00:00",
+  "hypothesis": "Detrended random-walk excursion and range",
+  "id": "08b",
+  "program_sha256": "e2342ca339c5cff209d0a152c2dc7d4f0c867ecc3cba06a4bd97de24d0e17e95",
+  "rss_kib": 238500,
+  "score": 0.430599114725744,
+  "source_bytes": 10552
+}

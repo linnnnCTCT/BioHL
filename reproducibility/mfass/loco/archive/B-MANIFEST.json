@@ -1,0 +1,26 @@
+{
+  "files": {
+    "DEV.npz": {
+      "bytes": 11424846,
+      "sha256": "7e805918efae3a5e88fad00bcdcb9d5c0faf7ac6a2e9bca6709669e8b22a9a41"
+    },
+    "FIT.npz": {
+      "bytes": 24162072,
+      "sha256": "a17998527b6de7372fde9c7d1bd28cc9fb3df3cc68e2afac896e2839573e44d5"
+    },
+    "GUIDE.md": {
+      "bytes": 6064,
+      "sha256": "87612133e6b1a3fa8d96df3efb703e33f2f56519a041506e3e84c92ff99d6fbd"
+    },
+    "TRACK.md": {
+      "bytes": 754,
+      "sha256": "fbfa3d58c30ea0d58054bd1bcfc3c64e71e5d0daedb8f9d3f000ebc38b162e85"
+    },
+    "verify.py": {
+      "bytes": 1490,
+      "sha256": "06918862fa27b9ee2274c3ed8c0a2ad397b9abac2979dc9b32204652fe1fc5f4"
+    }
+  },
+  "protocol": "MFASS-LOCO-R1",
+  "track": "B"
+}

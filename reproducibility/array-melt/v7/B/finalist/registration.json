@@ -1,0 +1,26 @@
+{
+  "edits": [
+    [
+      "Track B candidate 28.",
+      "Track B candidate 29."
+    ],
+    [
+      "        return 2.9 + _extension(size, 2) + _END * ends",
+      "        near = seq[i+1] if left else seq[j-1]\n        far = seq[k-1] if left else seq[l+1]\n        # The bend can sit on either edge. Only one adjacent residue stacks.\n        contact = _combine(_ledge(a, b, near), _ledge(c, d, far)) + _RT * log(2)\n        return 2.9 + _extension(size, 2) + _END * ends + contact"
+    ]
+  ],
+  "expect": "Predict lower MAE than 28 and 27 if the two topology-specific descriptions are complementary. Check RMSE and note any loss of rank agreement.",
+  "failure": "Prefer the better simpler parent if the joint calculation fails to beat both on MAE. Even if it wins, test whether retaining only the best-supported local states is sufficient.",
+  "hypothesis": "The allowed states depend on the number of opposed arms. Two-sided cavities allow compact versus exposed contacts. A one-sided bend only chooses between adjacent ledges.",
+  "index": 29,
+  "mechanism": "Use the explicit local state sums of 28 at opposing gaps and the two-orientation ledge law of 27 at longer one-sided gaps. Leave uninterrupted stems, single extrusions and the occupancy-dependent cap and ionic work fixed.",
+  "model_sha256": "c7e127127c2b65cf10e151e815b7a6cd1f90276743b25235139fee25de3f6ad5",
+  "name": "Local state accounting by interruption topology",
+  "origin": "The two state counts are inherited without modification. The double-bulge orientation normalization refers to its already flexible initiation state. The compact and open opposing states have distinct preexisting free energies. No prediction files are combined.",
+  "parent": 28,
+  "parent_model_sha256": "5e199a979af11dc130cde7d634af3d4f6ca6b6d4b1bcfc9ebddb44a54757e831",
+  "reason": "Both 27 and 28 improved the fixed control 24. This is an opportunity to check coexistence of the two local mechanisms under one physical rule, with the nonadditivity in 09 as a caution.",
+  "registered_utc": "2026-12-29T14:16:15.209290+00:00",
+  "track": "B",
+  "witness": "Line 13 gains the single-ledge competition absent from 28. Line 22 keeps the narrow-defect competition absent from 27. Line 7 is unchanged."
+}

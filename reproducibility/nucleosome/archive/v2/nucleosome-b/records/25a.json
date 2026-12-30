@@ -1,0 +1,103 @@
+{
+  "began": "2026-12-29T03:36:31+00:00",
+  "cv": 0.41984572837126793,
+  "dev": 0.4864211217977406,
+  "elapsed_s": 696.32,
+  "evaluations": [
+    {
+      "chromosomes": [
+        3,
+        5
+      ],
+      "complexity": {
+        "features": 79,
+        "kernel_axes": 40,
+        "landmarks": 300,
+        "slopes": 379
+      },
+      "fit_cpu_s": 0.527652,
+      "fit_wall_s": 0.528134,
+      "model_bytes": 839694,
+      "n": 2845,
+      "pearson": 0.4150285602965444,
+      "predict_cpu_s": 0.224251,
+      "predict_wall_s": 0.224222,
+      "rmse": 0.7655592414832744,
+      "spearman": 0.4061226401889188
+    },
+    {
+      "chromosomes": [
+        2,
+        4,
+        11
+      ],
+      "complexity": {
+        "features": 79,
+        "kernel_axes": 40,
+        "landmarks": 300,
+        "slopes": 379
+      },
+      "fit_cpu_s": 0.527073,
+      "fit_wall_s": 0.527541,
+      "model_bytes": 839694,
+      "n": 2647,
+      "pearson": 0.43918217684134403,
+      "predict_cpu_s": 0.184763,
+      "predict_wall_s": 0.184742,
+      "rmse": 0.7565326786139258,
+      "spearman": 0.43045297342730193
+    },
+    {
+      "chromosomes": [
+        9,
+        10,
+        12,
+        15
+      ],
+      "complexity": {
+        "features": 79,
+        "kernel_axes": 40,
+        "landmarks": 300,
+        "slopes": 379
+      },
+      "fit_cpu_s": 0.468053,
+      "fit_wall_s": 0.468292,
+      "model_bytes": 839694,
+      "n": 2855,
+      "pearson": 0.41580666836640867,
+      "predict_cpu_s": 0.198582,
+      "predict_wall_s": 0.198651,
+      "rmse": 0.7877720437795821,
+      "spearman": 0.42296157149758307
+    },
+    {
+      "chromosomes": [
+        1,
+        7,
+        14
+      ],
+      "complexity": {
+        "features": 79,
+        "kernel_axes": 40,
+        "landmarks": 300,
+        "slopes": 379
+      },
+      "fit_cpu_s": 0.720654,
+      "fit_wall_s": 0.721009,
+      "model_bytes": 839694,
+      "n": 1849,
+      "pearson": 0.47890496212992484,
+      "predict_cpu_s": 0.134448,
+      "predict_wall_s": 0.135719,
+      "rmse": 0.7581394223399791,
+      "spearman": 0.4864211217977406
+    }
+  ],
+  "finished": "2026-12-29T03:36:36+00:00",
+  "hypothesis": "Piecewise quantile compression before normal projection",
+  "id": "25a",
+  "program_sha256": "4d623ffa086ab19bd9b5b3d3b3a0f8fdac57324bab3fd430f7853fcb8f700cec",
+  "rss_kib": 272288,
+  "score": 0.4420375261800922,
+  "source_bytes": 35091
+}

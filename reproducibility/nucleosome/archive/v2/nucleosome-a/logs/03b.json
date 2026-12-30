@@ -1,0 +1,74 @@
+{
+  "S": 0.4089170291651686,
+  "code": {
+    "PROTOCOL.md": "dd4f6fce2992658f4b1064de656fe971ce94f6dd0868a69d4bbe94852128871f",
+    "data-lock.json": "bcf5e94dbbb75b189b9ceb9e6292b1409635096e8d39cfc963f906405fe816e3",
+    "features.py": "7acbfbb892f6847cd92cffe7a45ea9f509586ba656051b0b2ec774ec9f23163b",
+    "learn.py": "467fcaf734acf926418f3b7338c17facebcd13dc0452c8b2c6aeac87849ff05a",
+    "metrics.py": "ce5a9ba6cdfc6a66be0a65918307de5a8ded41dbd04c686fc36281d2e41af3d8",
+    "rounds/r03.py": "edefe9c00002721745372cbdf406e65621b2776141b25b0e714216caa99074ce",
+    "search.py": "1a73dbd8ed79f1aee3027c862e6afd655065342b10065b03b358cd62c406264d"
+  },
+  "cv": {
+    "pearson": 0.3880856499984293,
+    "rho": 0.3792956970268544,
+    "rmse": 0.7829317718267553
+  },
+  "dev": {
+    "pearson": 0.43256430418189185,
+    "rho": 0.4385383613034827,
+    "rmse": 0.7786797346520855
+  },
+  "finished": "2026-12-29T03:30:57+00:00",
+  "folds": [
+    {
+      "pearson": 0.3784573858630836,
+      "rho": 0.3671875703209835,
+      "rmse": 0.7784228359992327
+    },
+    {
+      "pearson": 0.40855307484518766,
+      "rho": 0.39030893548279394,
+      "rmse": 0.7688815790040228
+    },
+    {
+      "pearson": 0.3772464892870167,
+      "rho": 0.38039058527678565,
+      "rmse": 0.8014909004770107
+    }
+  ],
+  "id": "03b",
+  "nbytes": 782,
+  "ncols": 75,
+  "peak_kib": 158036,
+  "resources": {
+    "cv_fit_predict": {
+      "cpu": 0.034157259999999745,
+      "wall": 0.034155556000030174
+    },
+    "dev_features": {
+      "cpu": 0.06608831300000029,
+      "wall": 0.06608413100002508
+    },
+    "fit": {
+      "cpu": 0.01816743700000023,
+      "wall": 0.018164125999987846
+    },
+    "predict": {
+      "cpu": 0.00026736200000021526,
+      "wall": 0.00026489999999057545
+    },
+    "train_features": {
+      "cpu": 0.49221289999999995,
+      "wall": 0.4923462130000189
+    }
+  },
+  "scalars": 76,
+  "spec": {
+    "alpha": 100,
+    "blocks": "word2 word3 patch5 gc_spline dyad:850",
+    "fit": "ridge",
+    "idea": "Symmetric dyad-locked projections"
+  },
+  "started": "2026-12-29T03:30:56+00:00"
+}

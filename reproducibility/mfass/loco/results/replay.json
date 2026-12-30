@@ -1,0 +1,37 @@
+{
+  "status": "NEW_FIXED_SEED_REPLAY",
+  "original_row_arrays_available": false,
+  "original_fitted_weights_available": false,
+  "originally_registered_environment": "AMD EPYC 7763, Haswell OpenBLAS, AVX2",
+  "replay_environment": "AMD EPYC 9V74, Haswell OpenBLAS 0.3.30, AVX2 dispatch target",
+  "hardware_identical": false,
+  "python": "3.12.14",
+  "zlib": "1.3.2",
+  "seed": 261100241,
+  "threads_per_numeric_library": 1,
+  "max_concurrent_jobs": 4,
+  "job_order": "Both H runs then lock H then 48 LOCO jobs. H-LOCO is the H subset of LOCO.",
+  "total_comparison_cells": 112,
+  "equal_numeric_cells": 112,
+  "maximum_absolute_discrepancy": 0.0,
+  "max_abs_pooled_AP_discrepancy_across_both_methods_and_readouts": 0.0,
+  "input_array_sha256": {
+    "FIT": "a17998527b6de7372fde9c7d1bd28cc9fb3df3cc68e2afac896e2839573e44d5",
+    "DEV": "7e805918efae3a5e88fad00bcdcb9d5c0faf7ac6a2e9bca6709669e8b22a9a41",
+    "H": "9787953ad83783771200d5b2023deb0a1f0774c2160d074ecc99d88beb688d23"
+  },
+  "derived_outputs_sha256": {
+    "H-replay.csv": "0257407ed082d27fd8616cb96b0294d43f99b609cfa90792ab3b586d60d1e78d",
+    "LOCO-replay.csv": "32edb0a1afc1f9c94bad53f7fa5573cdd1c6fec0f2107a1fd0f73ea1e3bf1096",
+    "H.lock": "2feb080d1162e07956ad62b9f3ff7bbeac93d30cbda4731dd0f73c89d35e0a35",
+    "comparison.csv": "bbfac1019af74bd128784eb741166126a8b025aa622e053c9bc02cc45ec9bb5a"
+  },
+  "derived_tools_sha256": {
+    "rebuild.py": "3bfdfa18cfe2283bda34d8c5b255e7cf6613edb5f4c22ec48af2c7617eb1e36c",
+    "download.py": "5d13bd0282c9537b259f2ea3c367e57e1c4cbb0811343635903ddfb5fcb15ad1",
+    "verify_counts.py": "4748ea6af7d689000cdf9e3d268c3c35465386908e13c05b86e504955398f583",
+    "replay.py": "a44d37dfdc85385e5ce1728ac676efb1cbecee39827361825d35dbe2f2369a7d",
+    "score.py": "0034e28a92411e834346f3f3a75b02d14d796021c069b3f11be4ff89c09ce372",
+    "check.py": "cb16c669dfed4fed919794c3f53585b48e0dc48bb8b218b59cf8914b9d8618c1"
+  }
+}

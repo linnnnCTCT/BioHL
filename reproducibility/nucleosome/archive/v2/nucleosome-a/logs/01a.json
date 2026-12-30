@@ -1,0 +1,74 @@
+{
+  "S": 0.40915639545856297,
+  "code": {
+    "PROTOCOL.md": "dd4f6fce2992658f4b1064de656fe971ce94f6dd0868a69d4bbe94852128871f",
+    "data-lock.json": "bcf5e94dbbb75b189b9ceb9e6292b1409635096e8d39cfc963f906405fe816e3",
+    "features.py": "8b4f1dd3f83cbff1bbfebc31271f3592885a6badfc849e92bec273a376aac8ee",
+    "learn.py": "467fcaf734acf926418f3b7338c17facebcd13dc0452c8b2c6aeac87849ff05a",
+    "metrics.py": "ce5a9ba6cdfc6a66be0a65918307de5a8ded41dbd04c686fc36281d2e41af3d8",
+    "rounds/r01.py": "becf3350695ac564d2b72afe812b941b57d5e9be8705d73fd886ef52901b1f90",
+    "search.py": "0c74c1f64dbbc3cec176db29cc802abb5134af6cf70730cfbd3dfbc0d354f687"
+  },
+  "cv": {
+    "pearson": 0.3893503977396542,
+    "rho": 0.38084999061685304,
+    "rmse": 0.7824464972717191
+  },
+  "dev": {
+    "pearson": 0.4321809065511837,
+    "rho": 0.4374628003002729,
+    "rmse": 0.7788484354037792
+  },
+  "finished": "2026-12-29T03:29:50+00:00",
+  "folds": [
+    {
+      "pearson": 0.3795466564174836,
+      "rho": 0.3685293355222955,
+      "rmse": 0.7780111600310735
+    },
+    {
+      "pearson": 0.40918229729887323,
+      "rho": 0.39167819533658776,
+      "rmse": 0.7686800471062191
+    },
+    {
+      "pearson": 0.37932223950260563,
+      "rho": 0.38234244099167597,
+      "rmse": 0.8006482846778646
+    }
+  ],
+  "id": "01a",
+  "nbytes": 638,
+  "ncols": 57,
+  "peak_kib": 157976,
+  "resources": {
+    "cv_fit_predict": {
+      "cpu": 0.017560554000000117,
+      "wall": 0.017558640999993713
+    },
+    "dev_features": {
+      "cpu": 0.04625712400000004,
+      "wall": 0.04625288800002636
+    },
+    "fit": {
+      "cpu": 0.00797842999999987,
+      "wall": 0.007975047999991602
+    },
+    "predict": {
+      "cpu": 0.0002354419999999191,
+      "wall": 0.0002344979999975294
+    },
+    "train_features": {
+      "cpu": 0.23461116199999998,
+      "wall": 0.23463763900002732
+    }
+  },
+  "scalars": 58,
+  "spec": {
+    "alpha": 100,
+    "blocks": "word2 word3 patch5 gc_spline",
+    "fit": "ridge",
+    "idea": "Piecewise GC susceptibility"
+  },
+  "started": "2026-12-29T03:29:50+00:00"
+}

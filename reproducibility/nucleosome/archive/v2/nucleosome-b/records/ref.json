@@ -1,0 +1,95 @@
+{
+  "began": "2026-12-29T03:28:42+00:00",
+  "cv": 0.35371047478093093,
+  "dev": 0.40792312705793726,
+  "elapsed_s": 223.62,
+  "evaluations": [
+    {
+      "chromosomes": [
+        3,
+        5
+      ],
+      "complexity": {
+        "features": 692,
+        "slopes": 692
+      },
+      "fit_cpu_s": 0.119443,
+      "fit_wall_s": 0.119467,
+      "model_bytes": 11445,
+      "n": 2845,
+      "pearson": 0.3460762121088001,
+      "predict_cpu_s": 0.016517,
+      "predict_wall_s": 0.016467,
+      "rmse": 0.7913650166320579,
+      "spearman": 0.3436131932243171
+    },
+    {
+      "chromosomes": [
+        2,
+        4,
+        11
+      ],
+      "complexity": {
+        "features": 692,
+        "slopes": 692
+      },
+      "fit_cpu_s": 0.110123,
+      "fit_wall_s": 0.110258,
+      "model_bytes": 11445,
+      "n": 2647,
+      "pearson": 0.3835451375087946,
+      "predict_cpu_s": 0.016768,
+      "predict_wall_s": 0.016748,
+      "rmse": 0.777990047039531,
+      "spearman": 0.36497574499332763
+    },
+    {
+      "chromosomes": [
+        9,
+        10,
+        12,
+        15
+      ],
+      "complexity": {
+        "features": 692,
+        "slopes": 692
+      },
+      "fit_cpu_s": 0.098245,
+      "fit_wall_s": 0.098229,
+      "model_bytes": 11445,
+      "n": 2855,
+      "pearson": 0.34876578304202166,
+      "predict_cpu_s": 0.020466,
+      "predict_wall_s": 0.020448,
+      "rmse": 0.8133846371576309,
+      "spearman": 0.352542486125148
+    },
+    {
+      "chromosomes": [
+        1,
+        7,
+        14
+      ],
+      "complexity": {
+        "features": 692,
+        "slopes": 692
+      },
+      "fit_cpu_s": 0.144333,
+      "fit_wall_s": 0.144433,
+      "model_bytes": 11445,
+      "n": 1849,
+      "pearson": 0.40485128844761303,
+      "predict_cpu_s": 0.009513,
+      "predict_wall_s": 0.009496,
+      "rmse": 0.7901226406781102,
+      "spearman": 0.40792312705793726
+    }
+  ],
+  "finished": "2026-12-29T03:28:43+00:00",
+  "hypothesis": "Fixed canonical spectrum ridge",
+  "id": "ref",
+  "program_sha256": "2f8a7c3d685fa4170af78577975f36ff8698ab6b9a94d3fa03d8cf35294f6d94",
+  "rss_kib": 219800,
+  "score": 0.37178135887326635,
+  "source_bytes": 424
+}

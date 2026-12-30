@@ -1,0 +1,74 @@
+{
+  "S": 0.45806975008105044,
+  "code": {
+    "PROTOCOL.md": "dd4f6fce2992658f4b1064de656fe971ce94f6dd0868a69d4bbe94852128871f",
+    "data-lock.json": "bcf5e94dbbb75b189b9ceb9e6292b1409635096e8d39cfc963f906405fe816e3",
+    "features.py": "2e6d57daf6ec38476638ac99f6e2a233aaf5a104ab1883637c37a53c8043a819",
+    "learn.py": "9ee9a08682ae45b0bfb9ce024095fb147f3ac4b10a95edf761a23554fdb4eac7",
+    "metrics.py": "ce5a9ba6cdfc6a66be0a65918307de5a8ded41dbd04c686fc36281d2e41af3d8",
+    "rounds/r30.py": "7491c6d974c781040af6308a811f9956ea29e45ae66fccbf44573387727175ea",
+    "search.py": "1a73dbd8ed79f1aee3027c862e6afd655065342b10065b03b358cd62c406264d"
+  },
+  "cv": {
+    "pearson": 0.4264495573020353,
+    "rho": 0.4218766128488048,
+    "rmse": 0.7682130355228639
+  },
+  "dev": {
+    "pearson": 0.48705822456181275,
+    "rho": 0.4942628873132961,
+    "rmse": 0.7544479753258353
+  },
+  "finished": "2026-12-29T03:40:49+00:00",
+  "folds": [
+    {
+      "pearson": 0.41260259751089917,
+      "rho": 0.4037145443539734,
+      "rmse": 0.7662550496139293
+    },
+    {
+      "pearson": 0.44581921078540193,
+      "rho": 0.4403931308802776,
+      "rmse": 0.7538200481752093
+    },
+    {
+      "pearson": 0.4209268636098048,
+      "rho": 0.42152216331216336,
+      "rmse": 0.7845640087794529
+    }
+  ],
+  "id": "30b",
+  "nbytes": 254117,
+  "ncols": 219,
+  "peak_kib": 318172,
+  "resources": {
+    "cv_fit_predict": {
+      "cpu": 5.405040423000001,
+      "wall": 5.440573083999993
+    },
+    "dev_features": {
+      "cpu": 0.1427188949999998,
+      "wall": 0.14271329399991828
+    },
+    "fit": {
+      "cpu": 4.236798189,
+      "wall": 4.2373027959999945
+    },
+    "predict": {
+      "cpu": 0.03953271199999975,
+      "wall": 0.03952728499996283
+    },
+    "train_features": {
+      "cpu": 1.2265022730000001,
+      "wall": 1.2268843379999907
+    }
+  },
+  "scalars": 8991,
+  "spec": {
+    "alpha": 100,
+    "blocks": "g ramp patch5 word2 word3 gc_spline gc_tri:2200 gc_runs:500 entropy:700 simplex:1400 end_contrast:950 ramp_tensor:1200 sat_ramp:1250 inverse_geometry:1800",
+    "fit": "dual_slope",
+    "idea": "Local slopes blended with residual rules"
+  },
+  "started": "2026-12-29T03:40:38+00:00"
+}

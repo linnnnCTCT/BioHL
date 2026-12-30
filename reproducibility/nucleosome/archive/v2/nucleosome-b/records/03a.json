@@ -1,0 +1,95 @@
+{
+  "began": "2026-12-29T03:29:26+00:00",
+  "cv": 0.40030723698347587,
+  "dev": 0.45693234551062273,
+  "elapsed_s": 267.94,
+  "evaluations": [
+    {
+      "chromosomes": [
+        3,
+        5
+      ],
+      "complexity": {
+        "features": 39,
+        "slopes": 39
+      },
+      "fit_cpu_s": 0.058098,
+      "fit_wall_s": 0.058087,
+      "model_bytes": 1005,
+      "n": 2845,
+      "pearson": 0.386252870554017,
+      "predict_cpu_s": 0.025811,
+      "predict_wall_s": 0.025791,
+      "rmse": 0.7761398669521019,
+      "spearman": 0.37778845072807
+    },
+    {
+      "chromosomes": [
+        2,
+        4,
+        11
+      ],
+      "complexity": {
+        "features": 39,
+        "slopes": 39
+      },
+      "fit_cpu_s": 0.050336,
+      "fit_wall_s": 0.050321,
+      "model_bytes": 1005,
+      "n": 2647,
+      "pearson": 0.4159270884954356,
+      "predict_cpu_s": 0.021597,
+      "predict_wall_s": 0.021603,
+      "rmse": 0.76594275268512,
+      "spearman": 0.4182507605958719
+    },
+    {
+      "chromosomes": [
+        9,
+        10,
+        12,
+        15
+      ],
+      "complexity": {
+        "features": 39,
+        "slopes": 39
+      },
+      "fit_cpu_s": 0.047864,
+      "fit_wall_s": 0.047853,
+      "model_bytes": 1005,
+      "n": 2855,
+      "pearson": 0.391109087273538,
+      "predict_cpu_s": 0.024535,
+      "predict_wall_s": 0.024598,
+      "rmse": 0.7963681101497584,
+      "spearman": 0.40488249962648565
+    },
+    {
+      "chromosomes": [
+        1,
+        7,
+        14
+      ],
+      "complexity": {
+        "features": 39,
+        "slopes": 39
+      },
+      "fit_cpu_s": 0.078037,
+      "fit_wall_s": 0.078025,
+      "model_bytes": 1005,
+      "n": 1849,
+      "pearson": 0.45604089106474455,
+      "predict_cpu_s": 0.014654,
+      "predict_wall_s": 0.01464,
+      "rmse": 0.7693556758060112,
+      "spearman": 0.45693234551062273
+    }
+  ],
+  "finished": "2026-12-29T03:29:27+00:00",
+  "hypothesis": "Ten-base ends and terminal base identity",
+  "id": "03a",
+  "program_sha256": "2d9f39df59c126ace149d277ec5cf3a38accfe62d003bf05008627a31d93eb95",
+  "rss_kib": 157088,
+  "score": 0.4191822731591915,
+  "source_bytes": 3192
+}

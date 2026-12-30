@@ -1,0 +1,94 @@
+{
+  "WT_repeat_n": 326,
+  "both": {
+    "all_four_unique_cells": 41986,
+    "blocks": 202,
+    "complete": 37225,
+    "graph": {
+      "dual_bound": 23,
+      "edge_count": 271,
+      "family_only": 31,
+      "family_structure": 23,
+      "max_nonadjacent_exact": 23,
+      "n": 66,
+      "sequence_only": 2,
+      "sizes": [
+        66
+      ]
+    },
+    "refs": 66,
+    "singles": 58405,
+    "wt_pass": 73
+  },
+  "cell_duplication_n": 2040,
+  "cells_numeric": 147408,
+  "combined": {
+    "all_four_unique_cells": 64151,
+    "blocks": 232,
+    "complete": 57978,
+    "graph": {
+      "dual_bound": 24,
+      "edge_count": 396,
+      "family_only": 33,
+      "family_structure": 22,
+      "max_nonadjacent_exact": 24,
+      "n": 79,
+      "sequence_only": 2,
+      "sizes": [
+        79
+      ]
+    },
+    "refs": 79,
+    "singles": 74846,
+    "wt_pass": 79
+  },
+  "distinct_cells": 167046,
+  "inner": {
+    "all_four_unique_cells": 38584,
+    "blocks": 189,
+    "complete": 34200,
+    "graph": {
+      "dual_bound": 21,
+      "edge_count": 230,
+      "family_only": 29,
+      "family_structure": 21,
+      "max_nonadjacent_exact": 21,
+      "n": 60,
+      "sequence_only": 2,
+      "sizes": [
+        60
+      ]
+    },
+    "refs": 60,
+    "singles": 52343,
+    "wt_pass": 68
+  },
+  "nominal_double_valid": 83985,
+  "post_validation": 169891,
+  "raw": {
+    "excluded": {
+      "no_change_or_other_background": 9233
+    },
+    "initial": 179124
+  },
+  "repeat_deltaG": {
+    "median_abs_deviation": 0.02597049072404989,
+    "median_range": 0.15250450556406459,
+    "p95_abs_deviation": 0.1749353123292111
+  },
+  "repeat_deltaG_c": {
+    "median_abs_deviation": 0.039140965347789436,
+    "median_range": 0.19063484696150557,
+    "p95_abs_deviation": 0.17971676237244083
+  },
+  "repeat_deltaG_t": {
+    "median_abs_deviation": 0.03382188479909709,
+    "median_range": 0.209913177556176,
+    "p95_abs_deviation": 0.3043422559925298
+  },
+  "wt_offset_original_vs_canonical_abs_q50_q95_max": [
+    0.0070019508261766495,
+    0.036163868222110526,
+    0.06943562451620715
+  ]
+}

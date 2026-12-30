@@ -1,0 +1,74 @@
+{
+  "S": 0.45661788837604333,
+  "code": {
+    "PROTOCOL.md": "dd4f6fce2992658f4b1064de656fe971ce94f6dd0868a69d4bbe94852128871f",
+    "data-lock.json": "bcf5e94dbbb75b189b9ceb9e6292b1409635096e8d39cfc963f906405fe816e3",
+    "features.py": "2e6d57daf6ec38476638ac99f6e2a233aaf5a104ab1883637c37a53c8043a819",
+    "learn.py": "85198ea6fb6f9be8f0a326b07bc0838a6988204ac787cfec4d6b703a46a2eee7",
+    "metrics.py": "ce5a9ba6cdfc6a66be0a65918307de5a8ded41dbd04c686fc36281d2e41af3d8",
+    "rounds/r29.py": "c069361542521912771f9e79eeb6a578acc3d0bf46ecdbdf35a006277b1da6ad",
+    "search.py": "1a73dbd8ed79f1aee3027c862e6afd655065342b10065b03b358cd62c406264d"
+  },
+  "cv": {
+    "pearson": 0.42480851486789356,
+    "rho": 0.4219609332911147,
+    "rmse": 0.7689882441836984
+  },
+  "dev": {
+    "pearson": 0.48152432239065734,
+    "rho": 0.491274843460972,
+    "rmse": 0.7569007565804386
+  },
+  "finished": "2026-12-29T03:40:11+00:00",
+  "folds": [
+    {
+      "pearson": 0.41087206810459576,
+      "rho": 0.40319203098034334,
+      "rmse": 0.767151223651127
+    },
+    {
+      "pearson": 0.44345703124646696,
+      "rho": 0.4397334722842553,
+      "rmse": 0.7547824587866176
+    },
+    {
+      "pearson": 0.42009644525261797,
+      "rho": 0.4229572966087456,
+      "rmse": 0.7850310501133504
+    }
+  ],
+  "id": "29c",
+  "nbytes": 215014,
+  "ncols": 219,
+  "peak_kib": 238416,
+  "resources": {
+    "cv_fit_predict": {
+      "cpu": 2.0347281219999998,
+      "wall": 2.038292890999969
+    },
+    "dev_features": {
+      "cpu": 0.1813034100000004,
+      "wall": 0.18131666399995083
+    },
+    "fit": {
+      "cpu": 1.4847910770000001,
+      "wall": 1.4848116829999753
+    },
+    "predict": {
+      "cpu": 0.019121401000000482,
+      "wall": 0.019125499999972817
+    },
+    "train_features": {
+      "cpu": 1.011576106,
+      "wall": 1.0116135750000694
+    }
+  },
+  "scalars": 4173,
+  "spec": {
+    "alpha": 100,
+    "blocks": "g ramp patch5 word2 word3 gc_spline gc_tri:2200 gc_runs:500 entropy:700 simplex:1400 end_contrast:950 ramp_tensor:1200 sat_ramp:1250 inverse_geometry:1800",
+    "fit": "twoview",
+    "idea": "Two-view correction on disjoint descriptor subsets"
+  },
+  "started": "2026-12-29T03:40:07+00:00"
+}

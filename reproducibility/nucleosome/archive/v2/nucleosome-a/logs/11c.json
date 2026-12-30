@@ -1,0 +1,74 @@
+{
+  "S": 0.43158770507720173,
+  "code": {
+    "PROTOCOL.md": "dd4f6fce2992658f4b1064de656fe971ce94f6dd0868a69d4bbe94852128871f",
+    "data-lock.json": "bcf5e94dbbb75b189b9ceb9e6292b1409635096e8d39cfc963f906405fe816e3",
+    "features.py": "5176daac595f5f7b516a8cc93b16da693bca450968ca09a41916c6fc1a984198",
+    "learn.py": "fb03fdbace52db5fd69486c604d80dc8ace5525fd69ed6140bc61d347f47181d",
+    "metrics.py": "ce5a9ba6cdfc6a66be0a65918307de5a8ded41dbd04c686fc36281d2e41af3d8",
+    "rounds/r11.py": "1900c8559e76d7fba2ae96442f29203c7144ca5772d1edf84d6702543e5503ff",
+    "search.py": "1a73dbd8ed79f1aee3027c862e6afd655065342b10065b03b358cd62c406264d"
+  },
+  "cv": {
+    "pearson": 0.4084333221748499,
+    "rho": 0.40175151133189635,
+    "rmse": 0.775366782621233
+  },
+  "dev": {
+    "pearson": 0.4613463009382832,
+    "rho": 0.4614238988225071,
+    "rmse": 0.7663666542540266
+  },
+  "finished": "2026-12-29T03:33:22+00:00",
+  "folds": [
+    {
+      "pearson": 0.39652591396893233,
+      "rho": 0.38621958785336924,
+      "rmse": 0.772258373521871
+    },
+    {
+      "pearson": 0.42767097481001387,
+      "rho": 0.41652626676175103,
+      "rmse": 0.7614036787281395
+    },
+    {
+      "pearson": 0.4011030777456035,
+      "rho": 0.40250867938056883,
+      "rmse": 0.7924382956136883
+    }
+  ],
+  "id": "11c",
+  "nbytes": 1350,
+  "ncols": 146,
+  "peak_kib": 207792,
+  "resources": {
+    "cv_fit_predict": {
+      "cpu": 0.04262809499999998,
+      "wall": 0.042625416999953814
+    },
+    "dev_features": {
+      "cpu": 0.08148632399999967,
+      "wall": 0.08151508799994645
+    },
+    "fit": {
+      "cpu": 0.021774052000000044,
+      "wall": 0.021795247000000018
+    },
+    "predict": {
+      "cpu": 0.0001259490000000696,
+      "wall": 0.00012521399992238003
+    },
+    "train_features": {
+      "cpu": 0.45510041999999995,
+      "wall": 0.45542713800000456
+    }
+  },
+  "scalars": 147,
+  "spec": {
+    "alpha": 100,
+    "blocks": "word2 word3 patch5 gc_spline gc_tri:2200 gc_runs:500 entropy:700 simplex:1400",
+    "fit": "ridge",
+    "idea": "Soft density bumps on the composition simplex"
+  },
+  "started": "2026-12-29T03:33:21+00:00"
+}

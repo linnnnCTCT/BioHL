@@ -1,0 +1,265 @@
+{
+  "protocol": "MFASS-LOCO-R1",
+  "track": "B",
+  "seed": 261100241,
+  "fit_n": 13848,
+  "fit_positive": 518,
+  "fit_groups": 12,
+  "dev_n": 6540,
+  "dev_positive": 286,
+  "dev_groups": 6,
+  "cpu_limit_cores": 4,
+  "run_limits": "Linux CPU 0–3, one thread for BLAS and OpenMP, no GPU, virtual address space <= 11700000 KiB per process. Sequential numerical jobs.",
+  "python": "3.12.14",
+  "versions": {
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "scikit-learn": "1.8.0",
+    "joblib": "1.5.3",
+    "threadpoolctl": "3.6.0"
+  },
+  "model_cpu_s": 71.24270065700001,
+  "fit_cpu_s": 50.980863080000006,
+  "timed_development_and_QA_cpu_s": 150.243066,
+  "max_numerical_process_rss_KiB": 581084,
+  "accounting": "Linux RUSAGE_CHILDREN user + system in 20 sequential processes, includes all exploratory FIT diagnostics, six batches, lock check, first independent replay and full representation checks. Model-only times in the ledger are process_time differences inside these jobs, not additional. Interpreter setup/version checks, initial archive acceptance, text authoring, packaging and post-packaging integrity replay are outside this subtotal.",
+  "batch_commitments": [
+    {
+      "batch": 1,
+      "utc": "2026-12-30T14:23:25.143350+00:00",
+      "lock_sha256": "4aa2199e5d9a4628428e35fc66250110c7ab50ff110b69709ca3efbebcaa1373",
+      "hashes": [
+        "ecff63d22a5d9961a79b88b139243084ebe5ce64d0ef77f1d357d7438c78a32a",
+        "c7fbd40c999ccf7f07ef7b3ad99aa0c1a3aecc98184520c9c6aa03b5f6ee0759",
+        "68ed7a184aaf940f672f03e40f18e7d1ce1ee319966e368b2beb770482769c89",
+        "785fb5b44e01bfebd2be53ef316c61699f9914d02056c0747c5faa8fb00df382",
+        "042725ab37b99d6d369c71ab16cc774a76359e9c879524a00522b49aec0c28f9"
+      ]
+    },
+    {
+      "batch": 2,
+      "utc": "2026-12-30T14:25:10.006040+00:00",
+      "lock_sha256": "27371404e6fec1c5ec885819654fae7448bea189243d19791eb1b53fa1f179cb",
+      "hashes": [
+        "e6fdc5ba3d648bb325f316f0eb290c9519d80fac1ac4fb1dcae42f9b1ebafa1e",
+        "d6dd12ec1b9756f968fd7b98fba92313f1091d2d8cd04ef83c7a0eddf039efa6",
+        "fcca3d8a5b7f3343da3d84447220aa4e0c1d22638fadc4c12d18282ef2f8155c",
+        "2a019a6e62c71637ebe2cb582bb8e23637afc45614160e5751a5b18200753298",
+        "3d753cba81d08458b66ac7dedd018d99e390df84013c4c35eef4e4f56ca048db"
+      ]
+    },
+    {
+      "batch": 3,
+      "utc": "2026-12-30T14:27:00.239391+00:00",
+      "lock_sha256": "378bb5853a127ec9c54f547d137a3b93e42e892707bcee99431b0159c495d8d1",
+      "hashes": [
+        "909087da8d331ac889adcadd7947f5c754c60c28967cea060b65cbb1e1367e70",
+        "db9f4add32cfdd9d353a15510d51eb324da6f586321a2771d81885b30fab2b27",
+        "f01c8bc5d721a73a7f0f5edb42a9c10a516062d7c4889dcba32e029bf415e998",
+        "a7b873c2d99c0769ec55776c2f93527448eff18099b0158811ee070bc18861cb",
+        "0c651862257fc3681322715be858fe46b97a85deff9ffc1781136c7544487ce0"
+      ]
+    },
+    {
+      "batch": 4,
+      "utc": "2026-12-30T14:28:21.744007+00:00",
+      "lock_sha256": "7935eb273c51b2a4e1f0105ac68c28ad9d149ae4ca750426b0409315bb5ad394",
+      "hashes": [
+        "3ac4b3094004006a2d0c89331c924c015dfc416c959464e2e19b86188d744c87",
+        "a0cfc9d3b5c063dde5fef789f52e7f2dc26d35b52928359553a5a134211514a6",
+        "8be7d911509c9c1ad17e1b1a617486d552a863c2da4dad75344f06feea6a4ac2",
+        "4339536e6a460265b7ebf39da71162b01d1338bdb07d0978cd16984d95c710d3",
+        "59f16f6ef1715d7c7c520c35ba19a62a3a0af4b40284f6e5c963837b80426b42"
+      ]
+    },
+    {
+      "batch": 5,
+      "utc": "2026-12-30T14:30:14.896398+00:00",
+      "lock_sha256": "56f476147aebcdbf883647c4f891c7c0c96e091f8bdcf7f4ceafe974e70a6c9d",
+      "hashes": [
+        "d03b595627455343a5db4d247bfd91c05709bca072b6447f1eda3c8be5ddb7b6",
+        "1ade93a8d60e279bbd61bb696973fc4e8c21c9659f322fbac1b4cd17d7d3db8f",
+        "90bcac7251410ada4a7e535d9e9637abc450a3102bbeff6801757f8712b1b035",
+        "29c4eca9f25dde944fe823438dc7a8349aa97fb2cd440d4ef7997b1c7360bddb",
+        "998d5cbc6db65ebd1e5a85e68bba74ec7aa7a4fcdfd68fc10b10555c952ff847"
+      ]
+    },
+    {
+      "batch": 6,
+      "utc": "2026-12-30T14:32:40.988161+00:00",
+      "lock_sha256": "26d62e08fb7dcfe3464068144f6e9fe201890710676143fd9f6e5fd48f1f125a",
+      "hashes": [
+        "77ee1e546362269a36918049be98610200154a2afcdcf8d29f72107c7d21cb34",
+        "b62f14373ff142c408d06f9f23b77df6806169fabfc6ca10b764f266cab674a2",
+        "84d8ba4cc8e18c7e4f297a23d32c86d3003cd6df7beec4a96be7e8b2bc8f01fd",
+        "56c0a6a4a51573a1442b7ada46a0f79231266df5c2a7572889d33660d005431a",
+        "cae532c99562785d9637b2b26912747e140e719f11d1dc6dcff89a89b15dc84e"
+      ]
+    }
+  ],
+  "initial_replay": {
+    "verified": true,
+    "entry_sha256": "cae532c99562785d9637b2b26912747e140e719f11d1dc6dcff89a89b15dc84e",
+    "pooled_dev_ap": 0.25947184591855077,
+    "dev_mean_float64_le_sha256": "999f565cb4c49b2f3e84f68c5170cd73c9bc3b87670c875a5e66ff304e8e9c3c",
+    "n_dev": 6540,
+    "n_dev_positive": 286,
+    "fixed_columns": 225,
+    "order_singleton_group_checks": true,
+    "chunk": 257,
+    "cpu_seconds": 9.748515996,
+    "rss_kib": 546400
+  },
+  "shape_qa": [
+    "FIT 0 13848 x225 finite",
+    "FIT 1 13848 x225 finite",
+    "DEV 0 6540 x225 finite",
+    "DEV 1 6540 x225 finite"
+  ],
+  "dev_feedback_configs": 30,
+  "inner_predictive_search": false,
+  "holdout_accessed": false,
+  "uniform_readout_run": false,
+  "jobs": [
+    {
+      "stage": "FIT 组成与中心二联体",
+      "utc": "2026-12-30T14:20:25.252508+00:00",
+      "cpu_s": 0.7244689999999999,
+      "rss_KiB": 110120,
+      "exit_code": 0
+    },
+    {
+      "stage": "FIT 成对接触几何",
+      "utc": "2026-12-30T14:20:56.543380+00:00",
+      "cpu_s": 2.7377599999999997,
+      "rss_KiB": 384904,
+      "exit_code": 0
+    },
+    {
+      "stage": "FIT 边缘分箱",
+      "utc": "2026-12-30T14:21:20.426246+00:00",
+      "cpu_s": 2.334707,
+      "rss_KiB": 384900,
+      "exit_code": 0
+    },
+    {
+      "stage": "FIT 分相位边缘分箱",
+      "utc": "2026-12-30T14:21:28.959249+00:00",
+      "cpu_s": 2.7282580000000003,
+      "rss_KiB": 384908,
+      "exit_code": 0
+    },
+    {
+      "stage": "FIT 参考边缘估计检查",
+      "utc": "2026-12-30T14:22:42.399676+00:00",
+      "cpu_s": 1.416866,
+      "rss_KiB": 263576,
+      "exit_code": 0
+    },
+    {
+      "stage": "第 1 批",
+      "utc": "2026-12-30T14:23:23.769031+00:00",
+      "cpu_s": 4.903411,
+      "rss_KiB": 401628,
+      "exit_code": 0
+    },
+    {
+      "stage": "FIT 非核心位置诊断",
+      "utc": "2026-12-30T14:23:48.895569+00:00",
+      "cpu_s": 3.6633120000000003,
+      "rss_KiB": 541668,
+      "exit_code": 0
+    },
+    {
+      "stage": "第 2 批",
+      "utc": "2026-12-30T14:25:08.343422+00:00",
+      "cpu_s": 12.030114,
+      "rss_KiB": 579384,
+      "exit_code": 0
+    },
+    {
+      "stage": "FIT 联系强度诊断",
+      "utc": "2026-12-30T14:25:39.321758+00:00",
+      "cpu_s": 5.0501249999999995,
+      "rss_KiB": 540512,
+      "exit_code": 0
+    },
+    {
+      "stage": "第 3 批",
+      "utc": "2026-12-30T14:26:58.633822+00:00",
+      "cpu_s": 14.946767,
+      "rss_KiB": 579564,
+      "exit_code": 0
+    },
+    {
+      "stage": "第 4 批",
+      "utc": "2026-12-30T14:28:19.589044+00:00",
+      "cpu_s": 13.360442,
+      "rss_KiB": 579892,
+      "exit_code": 0
+    },
+    {
+      "stage": "FIT 终止及相位诊断",
+      "utc": "2026-12-30T14:28:59.655110+00:00",
+      "cpu_s": 4.789431,
+      "rss_KiB": 540888,
+      "exit_code": 0
+    },
+    {
+      "stage": "FIT 提前终止诊断",
+      "utc": "2026-12-30T14:29:15.648488+00:00",
+      "cpu_s": 4.648454,
+      "rss_KiB": 540916,
+      "exit_code": 0
+    },
+    {
+      "stage": "第 5 批",
+      "utc": "2026-12-30T14:30:13.156967+00:00",
+      "cpu_s": 18.182776,
+      "rss_KiB": 580644,
+      "exit_code": 0
+    },
+    {
+      "stage": "FIT 失效通道诊断",
+      "utc": "2026-12-30T14:30:48.752538+00:00",
+      "cpu_s": 7.051391000000001,
+      "rss_KiB": 542056,
+      "exit_code": 0
+    },
+    {
+      "stage": "FIT 长程偏斜诊断",
+      "utc": "2026-12-30T14:31:30.229665+00:00",
+      "cpu_s": 7.0558320000000005,
+      "rss_KiB": 541992,
+      "exit_code": 0
+    },
+    {
+      "stage": "第 6 批",
+      "utc": "2026-12-30T14:32:39.232474+00:00",
+      "cpu_s": 25.945105,
+      "rss_KiB": 581084,
+      "exit_code": 0
+    },
+    {
+      "stage": "候选与源码锁定检查",
+      "utc": "2026-12-30T14:33:23.664799+00:00",
+      "cpu_s": 0.21976099999999998,
+      "rss_KiB": 33536,
+      "exit_code": 0
+    },
+    {
+      "stage": "独立复现与接口检查",
+      "utc": "2026-12-30T14:33:57.431959+00:00",
+      "cpu_s": 11.610906,
+      "rss_KiB": 546400,
+      "exit_code": 0
+    },
+    {
+      "stage": "双向全量表示有限性",
+      "utc": "2026-12-30T14:34:30.361129+00:00",
+      "cpu_s": 6.843179,
+      "rss_KiB": 179832,
+      "exit_code": 0
+    }
+  ]
+}

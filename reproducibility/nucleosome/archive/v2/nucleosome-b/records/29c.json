@@ -1,0 +1,103 @@
+{
+  "began": "2026-12-29T03:37:45+00:00",
+  "cv": 0.41775062246108646,
+  "dev": 0.4861538249836539,
+  "elapsed_s": 769.07,
+  "evaluations": [
+    {
+      "chromosomes": [
+        3,
+        5
+      ],
+      "complexity": {
+        "features": 116,
+        "kernel_axes": 40,
+        "landmarks": 300,
+        "slopes": 416
+      },
+      "fit_cpu_s": 0.423045,
+      "fit_wall_s": 0.423027,
+      "model_bytes": 2585819,
+      "n": 2845,
+      "pearson": 0.4078048769691318,
+      "predict_cpu_s": 0.133797,
+      "predict_wall_s": 0.13376,
+      "rmse": 0.7683609590028444,
+      "spearman": 0.40280497385565817
+    },
+    {
+      "chromosomes": [
+        2,
+        4,
+        11
+      ],
+      "complexity": {
+        "features": 116,
+        "kernel_axes": 40,
+        "landmarks": 300,
+        "slopes": 416
+      },
+      "fit_cpu_s": 0.397805,
+      "fit_wall_s": 0.397921,
+      "model_bytes": 2649179,
+      "n": 2647,
+      "pearson": 0.438138754140365,
+      "predict_cpu_s": 0.139878,
+      "predict_wall_s": 0.139898,
+      "rmse": 0.7568929016731857,
+      "spearman": 0.4310398833320796
+    },
+    {
+      "chromosomes": [
+        9,
+        10,
+        12,
+        15
+      ],
+      "complexity": {
+        "features": 116,
+        "kernel_axes": 40,
+        "landmarks": 300,
+        "slopes": 416
+      },
+      "fit_cpu_s": 0.404839,
+      "fit_wall_s": 0.404826,
+      "model_bytes": 2582619,
+      "n": 2855,
+      "pearson": 0.4129483374365095,
+      "predict_cpu_s": 0.132504,
+      "predict_wall_s": 0.132456,
+      "rmse": 0.7886705716634801,
+      "spearman": 0.4194070101955217
+    },
+    {
+      "chromosomes": [
+        1,
+        7,
+        14
+      ],
+      "complexity": {
+        "features": 116,
+        "kernel_axes": 40,
+        "landmarks": 300,
+        "slopes": 416
+      },
+      "fit_cpu_s": 0.614037,
+      "fit_wall_s": 0.61406,
+      "model_bytes": 3496219,
+      "n": 1849,
+      "pearson": 0.47940536092303127,
+      "predict_cpu_s": 0.08071,
+      "predict_wall_s": 0.080685,
+      "rmse": 0.7579549808376435,
+      "spearman": 0.4861538249836539
+    }
+  ],
+  "finished": "2026-12-29T03:37:49+00:00",
+  "hypothesis": "Use only triple residuals and local edges beside compact geometry",
+  "id": "29c",
+  "program_sha256": "22f13a19f01b541b9f85a22c9bfe136360375e59102ce91b0cf97eb572c7afb7",
+  "rss_kib": 272720,
+  "score": 0.4405516899686089,
+  "source_bytes": 39358
+}

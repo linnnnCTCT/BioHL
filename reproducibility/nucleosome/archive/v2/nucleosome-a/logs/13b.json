@@ -1,0 +1,74 @@
+{
+  "S": 0.43201291414601994,
+  "code": {
+    "PROTOCOL.md": "dd4f6fce2992658f4b1064de656fe971ce94f6dd0868a69d4bbe94852128871f",
+    "data-lock.json": "bcf5e94dbbb75b189b9ceb9e6292b1409635096e8d39cfc963f906405fe816e3",
+    "features.py": "b654f2a90a87a6d44c7be5b00e08dc48ecefd3a59001ebe5e32d67c3fa4c6f57",
+    "learn.py": "fb03fdbace52db5fd69486c604d80dc8ace5525fd69ed6140bc61d347f47181d",
+    "metrics.py": "ce5a9ba6cdfc6a66be0a65918307de5a8ded41dbd04c686fc36281d2e41af3d8",
+    "rounds/r13.py": "dce2cc8444e0999d1fcc629cbd9f716810fc55fed7c4de936cf07c56fd939aa6",
+    "search.py": "1a73dbd8ed79f1aee3027c862e6afd655065342b10065b03b358cd62c406264d"
+  },
+  "cv": {
+    "pearson": 0.4067946658169226,
+    "rho": 0.3997896263814204,
+    "rmse": 0.7761125459413476
+  },
+  "dev": {
+    "pearson": 0.4638926137075892,
+    "rho": 0.46423620191061943,
+    "rmse": 0.7652286189869814
+  },
+  "finished": "2026-12-29T03:34:04+00:00",
+  "folds": [
+    {
+      "pearson": 0.39687468915367763,
+      "rho": 0.38636815771385735,
+      "rmse": 0.7721432392057853
+    },
+    {
+      "pearson": 0.4281945823345652,
+      "rho": 0.41647322156896577,
+      "rmse": 0.7611789808944258
+    },
+    {
+      "pearson": 0.3953147259625249,
+      "rho": 0.39652749986143815,
+      "rmse": 0.7950154177238316
+    }
+  ],
+  "id": "13b",
+  "nbytes": 2118,
+  "ncols": 242,
+  "peak_kib": 207856,
+  "resources": {
+    "cv_fit_predict": {
+      "cpu": 0.10171720100000003,
+      "wall": 0.10177400500003841
+    },
+    "dev_features": {
+      "cpu": 0.08492076000000015,
+      "wall": 0.08500037800001792
+    },
+    "fit": {
+      "cpu": 0.0475111720000001,
+      "wall": 0.04750648200001706
+    },
+    "predict": {
+      "cpu": 0.00047796600000005185,
+      "wall": 0.00047551000000112253
+    },
+    "train_features": {
+      "cpu": 0.4671728209999999,
+      "wall": 0.4674274610000566
+    }
+  },
+  "scalars": 243,
+  "spec": {
+    "alpha": 100,
+    "blocks": "word2 word3 patch5 gc_spline gc_tri:2200 gc_runs:500 entropy:700 simplex:1400 trimer_orbits:3800",
+    "fit": "ridge",
+    "idea": "Complement-asymmetric trimer abundance"
+  },
+  "started": "2026-12-29T03:34:04+00:00"
+}

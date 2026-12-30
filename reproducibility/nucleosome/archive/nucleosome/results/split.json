@@ -1,0 +1,85 @@
+{
+  "assay_source_counts": {
+    "DT/Human": 134,
+    "DT/Mouse": 1238,
+    "DT/Random": 10494,
+    "DT/Yeast": 453,
+    "DT/unassigned": 40,
+    "ES/Yeast": 14261
+  },
+  "chromosomes": {
+    "1": "dev",
+    "2": "train",
+    "3": "train",
+    "4": "train",
+    "5": "train",
+    "6": "test",
+    "7": "dev",
+    "8": "test",
+    "9": "train",
+    "10": "train",
+    "11": "train",
+    "12": "train",
+    "13": "test",
+    "14": "dev",
+    "15": "train",
+    "16": "test"
+  },
+  "cross_chr_components_removed": 69,
+  "draw": 22,
+  "edit_additional_unions": 4,
+  "edit_candidates": 3580714,
+  "edit_pairs": 555,
+  "es_canonical_unique": 14144,
+  "es_forward_unique": 14153,
+  "es_rows": 14261,
+  "one_to_one": 26620,
+  "partitions": {
+    "dev": {
+      "blocks": 181,
+      "largest_block": 74,
+      "n": 1849,
+      "n_by_chrom": {
+        "1": 201,
+        "7": 812,
+        "14": 836
+      },
+      "original_rows": 1849,
+      "sha256": "c717787cd844ec27b9eac035fdeddbd2dc76d94e572b1cd53d75de623d90aa86"
+    },
+    "test": {
+      "blocks": 231,
+      "largest_block": 44,
+      "n": 2407,
+      "n_by_chrom": {
+        "6": 235,
+        "8": 548,
+        "13": 845,
+        "16": 779
+      },
+      "original_rows": 2412,
+      "sha256": "76cf3efddd8d6eaab5e3a9e753654f1a09d1b13f9d21f5ea71c281f63102db51"
+    },
+    "train": {
+      "blocks": 621,
+      "largest_block": 604,
+      "n": 8347,
+      "n_by_chrom": {
+        "2": 810,
+        "3": 2344,
+        "4": 1236,
+        "5": 501,
+        "9": 374,
+        "10": 663,
+        "11": 601,
+        "12": 962,
+        "15": 856
+      },
+      "original_rows": 8385,
+      "sha256": "6cc40970ce44da2e90b2d2d6547b68f0ce3dd40e780e6b950af767be175b302c"
+    }
+  },
+  "platform_spots": 44290,
+  "removed": 1541,
+  "shared40_owner_links": 12700
+}

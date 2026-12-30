@@ -1,0 +1,64 @@
+{
+  "artifact": "V33-P",
+  "version": "1.0.0",
+  "role": "independent zero-label prior P",
+  "status": "author_frozen_pending_examiner_seal",
+  "frozen_at_utc": "2026-12-30T09:03:32Z",
+  "sole_study_material": {
+    "name": "V33-prior.zh.md",
+    "library_file_id": "[private reference redacted]"
+  },
+  "scope": "Retrospective ranking of existing paired observations only",
+  "training_materials": [],
+  "observations_seen": 0,
+  "labels_seen": 0,
+  "historical_scores_seen": 0,
+  "other_models_seen": 0,
+  "generated_sequences": 0,
+  "external_research": false,
+  "fitting_or_search": false,
+  "randomness": false,
+  "change_history": [
+    "Initial prior. No data, performance or feedback revisions."
+  ],
+  "entry_point": "python predict.py --input INPUT.tsv --output PRED.tsv",
+  "runtime": "CPython 3.12.14, standard library only",
+  "parameters": "All scoring constants and rules are in predict.py.",
+  "input_columns": [
+    "row_id",
+    "wt",
+    "obs",
+    "pos",
+    "left",
+    "right"
+  ],
+  "output_columns": [
+    "row_id",
+    "score"
+  ],
+  "output_precision": "8 decimal places",
+  "checks": [
+    "Python compile",
+    "CLI --help",
+    "zero-record TSV with exact output header"
+  ],
+  "row_level_execution": false,
+  "payload": [
+    {
+      "name": "predict.py",
+      "bytes": 7605,
+      "sha256": "c47ee2bb84ace0ec951922e13c03ccdbd763757ed9d128382af7785f64a27b2f"
+    },
+    {
+      "name": "README.zh.md",
+      "bytes": 7322,
+      "sha256": "312e4fb16af56de228f288e79f861cbda91d9e6ed2559a776d6010f7db8e093b"
+    },
+    {
+      "name": "requirements.txt",
+      "bytes": 119,
+      "sha256": "46b78d74d2a87a1506e93510ab98a6d6521f78e94e88ae289b9d3cb31dff6d59"
+    }
+  ],
+  "integrity": "SHA256SUMS covers the payload and FREEZE.json. Archive hash and byte count are reported separately."
+}

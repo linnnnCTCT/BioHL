@@ -1,0 +1,74 @@
+{
+  "S": 0.40868398372789155,
+  "code": {
+    "PROTOCOL.md": "dd4f6fce2992658f4b1064de656fe971ce94f6dd0868a69d4bbe94852128871f",
+    "data-lock.json": "bcf5e94dbbb75b189b9ceb9e6292b1409635096e8d39cfc963f906405fe816e3",
+    "features.py": "7acbfbb892f6847cd92cffe7a45ea9f509586ba656051b0b2ec774ec9f23163b",
+    "learn.py": "e2be4353eed2467492b9fbe18c73329ac1e4c63880228d8723d2b27d9cc94d22",
+    "metrics.py": "ce5a9ba6cdfc6a66be0a65918307de5a8ded41dbd04c686fc36281d2e41af3d8",
+    "rounds/r04.py": "3ed6dc03835ca97135a827de817a07c962e4ad909450769a4bb8857eb5cdcb0a",
+    "search.py": "1a73dbd8ed79f1aee3027c862e6afd655065342b10065b03b358cd62c406264d"
+  },
+  "cv": {
+    "pearson": 0.38945466534873274,
+    "rho": 0.3817459346741356,
+    "rmse": 0.7828505998871802
+  },
+  "dev": {
+    "pearson": 0.430783476938731,
+    "rho": 0.4356220327816475,
+    "rmse": 0.779754950142319
+  },
+  "finished": "2026-12-29T03:31:15+00:00",
+  "folds": [
+    {
+      "pearson": 0.37957597325984455,
+      "rho": 0.3699252219908949,
+      "rmse": 0.7791495211632222
+    },
+    {
+      "pearson": 0.4088111130563371,
+      "rho": 0.39237442238862047,
+      "rmse": 0.768772826967357
+    },
+    {
+      "pearson": 0.3799769097300165,
+      "rho": 0.3829381596428914,
+      "rmse": 0.8006294515309614
+    }
+  ],
+  "id": "04c",
+  "nbytes": 638,
+  "ncols": 57,
+  "peak_kib": 157896,
+  "resources": {
+    "cv_fit_predict": {
+      "cpu": 0.17967812199999988,
+      "wall": 0.1797263070000099
+    },
+    "dev_features": {
+      "cpu": 0.050760615999999814,
+      "wall": 0.050756933999991816
+    },
+    "fit": {
+      "cpu": 0.103121609,
+      "wall": 0.10311685300001727
+    },
+    "predict": {
+      "cpu": 5.719199999987268e-05,
+      "wall": 5.67619999856106e-05
+    },
+    "train_features": {
+      "cpu": 0.38556163900000007,
+      "wall": 0.3883625679999909
+    }
+  },
+  "scalars": 58,
+  "spec": {
+    "alpha": 100,
+    "blocks": "word2 word3 patch5 gc_spline",
+    "fit": "huber",
+    "idea": "Huber reweighting by residual MAD"
+  },
+  "started": "2026-12-29T03:31:14+00:00"
+}

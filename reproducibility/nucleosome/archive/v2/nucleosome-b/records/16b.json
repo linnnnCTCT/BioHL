@@ -1,0 +1,99 @@
+{
+  "began": "2026-12-29T03:33:39+00:00",
+  "cv": 0.404858847512499,
+  "dev": 0.4716195569209676,
+  "elapsed_s": 521.88,
+  "evaluations": [
+    {
+      "chromosomes": [
+        3,
+        5
+      ],
+      "complexity": {
+        "features": 40,
+        "groups": 5,
+        "slopes": 160
+      },
+      "fit_cpu_s": 0.229217,
+      "fit_wall_s": 0.229206,
+      "model_bytes": 4003,
+      "n": 2845,
+      "pearson": 0.398239409420073,
+      "predict_cpu_s": 0.083607,
+      "predict_wall_s": 0.083594,
+      "rmse": 0.7718156094003609,
+      "spearman": 0.3905344460080445
+    },
+    {
+      "chromosomes": [
+        2,
+        4,
+        11
+      ],
+      "complexity": {
+        "features": 40,
+        "groups": 5,
+        "slopes": 160
+      },
+      "fit_cpu_s": 0.182547,
+      "fit_wall_s": 0.182539,
+      "model_bytes": 4003,
+      "n": 2647,
+      "pearson": 0.4203567106680904,
+      "predict_cpu_s": 0.072146,
+      "predict_wall_s": 0.072131,
+      "rmse": 0.7653778465924597,
+      "spearman": 0.4170080205989595
+    },
+    {
+      "chromosomes": [
+        9,
+        10,
+        12,
+        15
+      ],
+      "complexity": {
+        "features": 40,
+        "groups": 5,
+        "slopes": 160
+      },
+      "fit_cpu_s": 0.190054,
+      "fit_wall_s": 0.190019,
+      "model_bytes": 4003,
+      "n": 2855,
+      "pearson": 0.39659724230450094,
+      "predict_cpu_s": 0.070918,
+      "predict_wall_s": 0.070908,
+      "rmse": 0.7937829419736003,
+      "spearman": 0.4070340759304932
+    },
+    {
+      "chromosomes": [
+        1,
+        7,
+        14
+      ],
+      "complexity": {
+        "features": 40,
+        "groups": 5,
+        "slopes": 160
+      },
+      "fit_cpu_s": 0.267019,
+      "fit_wall_s": 0.267033,
+      "model_bytes": 4003,
+      "n": 1849,
+      "pearson": 0.4625379308008724,
+      "predict_cpu_s": 0.040501,
+      "predict_wall_s": 0.04049,
+      "rmse": 0.7677143711996623,
+      "spearman": 0.4716195569209676
+    }
+  ],
+  "finished": "2026-12-29T03:33:41+00:00",
+  "hypothesis": "Four cumulative logits with expected-bin reconstruction",
+  "id": "16b",
+  "program_sha256": "1dd10533c505d39f56619f80a790a449ef1d3f2b243592c0ef500a10bde030e4",
+  "rss_kib": 206824,
+  "score": 0.42711241731532185,
+  "source_bytes": 23551
+}

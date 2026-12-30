@@ -1,0 +1,103 @@
+{
+  "began": "2026-12-29T03:36:52+00:00",
+  "cv": 0.42002375417859333,
+  "dev": 0.4860196915453899,
+  "elapsed_s": 716.92,
+  "evaluations": [
+    {
+      "chromosomes": [
+        3,
+        5
+      ],
+      "complexity": {
+        "features": 83,
+        "kernel_axes": 40,
+        "landmarks": 300,
+        "slopes": 383
+      },
+      "fit_cpu_s": 0.557431,
+      "fit_wall_s": 0.558551,
+      "model_bytes": 2584783,
+      "n": 2845,
+      "pearson": 0.41538220085176447,
+      "predict_cpu_s": 0.207371,
+      "predict_wall_s": 0.207544,
+      "rmse": 0.7654479953834398,
+      "spearman": 0.4065197159585697
+    },
+    {
+      "chromosomes": [
+        2,
+        4,
+        11
+      ],
+      "complexity": {
+        "features": 83,
+        "kernel_axes": 40,
+        "landmarks": 300,
+        "slopes": 383
+      },
+      "fit_cpu_s": 0.555904,
+      "fit_wall_s": 0.556752,
+      "model_bytes": 2648143,
+      "n": 2647,
+      "pearson": 0.43912618527445224,
+      "predict_cpu_s": 0.178484,
+      "predict_wall_s": 0.178686,
+      "rmse": 0.756554697861388,
+      "spearman": 0.4303049338457634
+    },
+    {
+      "chromosomes": [
+        9,
+        10,
+        12,
+        15
+      ],
+      "complexity": {
+        "features": 83,
+        "kernel_axes": 40,
+        "landmarks": 300,
+        "slopes": 383
+      },
+      "fit_cpu_s": 0.517304,
+      "fit_wall_s": 0.517941,
+      "model_bytes": 2581583,
+      "n": 2855,
+      "pearson": 0.416209873966756,
+      "predict_cpu_s": 0.19837,
+      "predict_wall_s": 0.198686,
+      "rmse": 0.7875956219866457,
+      "spearman": 0.42324661273144687
+    },
+    {
+      "chromosomes": [
+        1,
+        7,
+        14
+      ],
+      "complexity": {
+        "features": 83,
+        "kernel_axes": 40,
+        "landmarks": 300,
+        "slopes": 383
+      },
+      "fit_cpu_s": 0.84267,
+      "fit_wall_s": 0.843811,
+      "model_bytes": 3495183,
+      "n": 1849,
+      "pearson": 0.4788102406825874,
+      "predict_cpu_s": 0.132776,
+      "predict_wall_s": 0.132926,
+      "rmse": 0.7581841182933841,
+      "spearman": 0.4860196915453899
+    }
+  ],
+  "finished": "2026-12-29T03:36:56+00:00",
+  "hypothesis": "Scalar tails of within-sequence Markov residuals",
+  "id": "26b",
+  "program_sha256": "80165f74c724180f32b49d52aeb233b97a3707fd1d653000ba4da5856ec22af8",
+  "rss_kib": 276352,
+  "score": 0.4420223999675255,
+  "source_bytes": 36534
+}

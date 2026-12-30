@@ -1,0 +1,12 @@
+{
+  "agent_seconds": 596.6912305355072,
+  "best": "16c",
+  "best_S": 0.4506468187820737,
+  "finished": "2026-12-29T03:34:51+00:00",
+  "leader": "16c",
+  "leader_S": 0.4506468187820737,
+  "plan": "Do directional terms saturate, couple to each other or vary with bulk composition?",
+  "round": 16,
+  "round_wall": 3.4280717560000085,
+  "stale": 0
+}

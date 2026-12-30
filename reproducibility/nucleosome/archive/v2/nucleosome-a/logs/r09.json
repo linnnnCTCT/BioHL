@@ -1,0 +1,12 @@
+{
+  "agent_seconds": 475.019659280777,
+  "best": "09c",
+  "best_S": 0.4303624389698907,
+  "finished": "2026-12-29T03:32:50+00:00",
+  "leader": "09c",
+  "leader_S": 0.4303624389698907,
+  "plan": "Are longer words informative after composition and lower-order words are controlled?",
+  "round": 9,
+  "round_wall": 4.125564936999979,
+  "stale": 0
+}

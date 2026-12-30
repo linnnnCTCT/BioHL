@@ -1,0 +1,770 @@
+[
+  {
+    "aggregate_json_bytes": 255,
+    "aggregates": {
+      "bias_HEC": [
+        -0.056675,
+        -0.061958,
+        0.118632
+      ],
+      "class_f1": [
+        0.610262,
+        0.479837,
+        0.650418
+      ],
+      "confusion_HEC_by_HEC_invalid": [
+        [
+          1338,
+          227,
+          752,
+          0
+        ],
+        [
+          305,
+          589,
+          524,
+          0
+        ],
+        [
+          425,
+          221,
+          1788,
+          0
+        ]
+      ],
+      "protein_f1": 0.540295,
+      "protein_q3": 0.606382,
+      "residue_f1": 0.580173,
+      "residue_q3": 0.602205
+    },
+    "context_residues_available": 136,
+    "counterexamples_available": 8,
+    "example_json_bytes": 690,
+    "feedback_sha256": "ff85b853d102b1bd56f0f9afcfa2a28ffd639dccb81c6395c2e59c6df7229853",
+    "independent_view_count": null,
+    "packet": 1,
+    "receipt": "signed return",
+    "self_reported_cases_viewed": 0,
+    "stage": 0
+  },
+  {
+    "aggregate_json_bytes": 254,
+    "aggregates": {
+      "bias_HEC": [
+        -0.00125,
+        -0.034252,
+        0.035502
+      ],
+      "class_f1": [
+        0.633705,
+        0.500191,
+        0.632406
+      ],
+      "confusion_HEC_by_HEC_invalid": [
+        [
+          1506,
+          245,
+          566,
+          0
+        ],
+        [
+          369,
+          656,
+          393,
+          0
+        ],
+        [
+          561,
+          304,
+          1569,
+          0
+        ]
+      ],
+      "protein_f1": 0.548572,
+      "protein_q3": 0.610353,
+      "residue_f1": 0.588767,
+      "residue_q3": 0.604798
+    },
+    "context_residues_available": 136,
+    "counterexamples_available": 8,
+    "example_json_bytes": 690,
+    "feedback_sha256": "7a90973fdb9cb8e077f157417e6416e45c4e3dda19b62ef29f4c6c6b2b851c74",
+    "independent_view_count": null,
+    "packet": 2,
+    "receipt": "signed return",
+    "self_reported_cases_viewed": 0,
+    "stage": 1
+  },
+  {
+    "aggregate_json_bytes": 254,
+    "aggregates": {
+      "bias_HEC": [
+        -0.054601,
+        0.049893,
+        0.004708
+      ],
+      "class_f1": [
+        0.617875,
+        0.507348,
+        0.604728
+      ],
+      "confusion_HEC_by_HEC_invalid": [
+        [
+          1355,
+          391,
+          571,
+          0
+        ],
+        [
+          265,
+          794,
+          359,
+          0
+        ],
+        [
+          449,
+          527,
+          1458,
+          0
+        ]
+      ],
+      "protein_f1": 0.533944,
+      "protein_q3": 0.588012,
+      "residue_f1": 0.576651,
+      "residue_q3": 0.584698
+    },
+    "context_residues_available": 136,
+    "counterexamples_available": 8,
+    "example_json_bytes": 690,
+    "feedback_sha256": "97bd03dfe13f25ee011c508a6c3e120919de67702816cdd20e4b3bc4f4a94cc9",
+    "independent_view_count": null,
+    "packet": 3,
+    "receipt": "signed return",
+    "self_reported_cases_viewed": 0,
+    "stage": 2
+  },
+  {
+    "aggregate_json_bytes": 251,
+    "aggregates": {
+      "bias_HEC": [
+        -0.021549,
+        0.005318,
+        0.016231
+      ],
+      "class_f1": [
+        0.633109,
+        0.52687,
+        0.61737
+      ],
+      "confusion_HEC_by_HEC_invalid": [
+        [
+          1459,
+          277,
+          581,
+          0
+        ],
+        [
+          308,
+          750,
+          360,
+          0
+        ],
+        [
+          525,
+          402,
+          1507,
+          0
+        ]
+      ],
+      "protein_f1": 0.549326,
+      "protein_q3": 0.605993,
+      "residue_f1": 0.59245,
+      "residue_q3": 0.602367
+    },
+    "context_residues_available": 134,
+    "counterexamples_available": 8,
+    "example_json_bytes": 688,
+    "feedback_sha256": "59e0fff039abb7a46e2a49af15e54b0d399e13efe586c23c7f688bbe409b55d0",
+    "independent_view_count": null,
+    "packet": 4,
+    "receipt": "signed return",
+    "self_reported_cases_viewed": 0,
+    "stage": 3
+  },
+  {
+    "aggregate_json_bytes": 253,
+    "aggregates": {
+      "bias_HEC": [
+        -0.019156,
+        0.000396,
+        0.01876
+      ],
+      "class_f1": [
+        0.636659,
+        0.525682,
+        0.619125
+      ],
+      "confusion_HEC_by_HEC_invalid": [
+        [
+          1471,
+          264,
+          582,
+          0
+        ],
+        [
+          313,
+          742,
+          363,
+          0
+        ],
+        [
+          520,
+          399,
+          1515,
+          0
+        ]
+      ],
+      "protein_f1": 0.550417,
+      "protein_q3": 0.607058,
+      "residue_f1": 0.593822,
+      "residue_q3": 0.604312
+    },
+    "context_residues_available": 136,
+    "counterexamples_available": 8,
+    "example_json_bytes": 690,
+    "feedback_sha256": "a129f66724ad767cf36aad7cf3e4b1403fd5e59f4f27e8218f79c506468abd8b",
+    "independent_view_count": null,
+    "packet": 5,
+    "receipt": "signed return",
+    "self_reported_cases_viewed": 0,
+    "stage": 4
+  },
+  {
+    "aggregate_json_bytes": 250,
+    "aggregates": {
+      "bias_HEC": [
+        -0.015488,
+        0.000199,
+        0.015289
+      ],
+      "class_f1": [
+        0.639655,
+        0.524451,
+        0.61813
+      ],
+      "confusion_HEC_by_HEC_invalid": [
+        [
+          1484,
+          264,
+          569,
+          0
+        ],
+        [
+          312,
+          740,
+          366,
+          0
+        ],
+        [
+          527,
+          400,
+          1507,
+          0
+        ]
+      ],
+      "protein_f1": 0.551266,
+      "protein_q3": 0.609,
+      "residue_f1": 0.594079,
+      "residue_q3": 0.604798
+    },
+    "context_residues_available": 132,
+    "counterexamples_available": 8,
+    "example_json_bytes": 686,
+    "feedback_sha256": "365298ad27f061a167c73e61450043ab2eed29638af2f4336e0c2945a2972434",
+    "independent_view_count": null,
+    "packet": 6,
+    "receipt": "signed return",
+    "self_reported_cases_viewed": 0,
+    "stage": 5
+  },
+  {
+    "aggregate_json_bytes": 251,
+    "aggregates": {
+      "bias_HEC": [
+        -0.027246,
+        0.00551,
+        0.021735
+      ],
+      "class_f1": [
+        0.633494,
+        0.51979,
+        0.623857
+      ],
+      "confusion_HEC_by_HEC_invalid": [
+        [
+          1445,
+          290,
+          582,
+          0
+        ],
+        [
+          306,
+          742,
+          370,
+          0
+        ],
+        [
+          494,
+          405,
+          1535,
+          0
+        ]
+      ],
+      "protein_f1": 0.549315,
+      "protein_q3": 0.606763,
+      "residue_f1": 0.59238,
+      "residue_q3": 0.603339
+    },
+    "context_residues_available": 136,
+    "counterexamples_available": 8,
+    "example_json_bytes": 690,
+    "feedback_sha256": "2dbad59225410fb75d2632b620a9637f12f8be6c158c70e9e840cb2fea84e03a",
+    "independent_view_count": null,
+    "packet": 7,
+    "receipt": "signed return",
+    "self_reported_cases_viewed": 0,
+    "stage": 6
+  },
+  {
+    "aggregate_json_bytes": 253,
+    "aggregates": {
+      "bias_HEC": [
+        -0.019999,
+        0.003408,
+        0.016592
+      ],
+      "class_f1": [
+        0.63731,
+        0.518701,
+        0.622803
+      ],
+      "confusion_HEC_by_HEC_invalid": [
+        [
+          1469,
+          283,
+          565,
+          0
+        ],
+        [
+          312,
+          735,
+          371,
+          0
+        ],
+        [
+          512,
+          398,
+          1524,
+          0
+        ]
+      ],
+      "protein_f1": 0.552352,
+      "protein_q3": 0.608586,
+      "residue_f1": 0.592938,
+      "residue_q3": 0.604312
+    },
+    "context_residues_available": 136,
+    "counterexamples_available": 8,
+    "example_json_bytes": 690,
+    "feedback_sha256": "86eaa5ac1263cef83d9d38447ea93224cad588db576f4fadd7cb83da28db7bd4",
+    "independent_view_count": null,
+    "packet": 8,
+    "receipt": "signed return",
+    "self_reported_cases_viewed": 0,
+    "stage": 7
+  },
+  {
+    "aggregate_json_bytes": 254,
+    "aggregates": {
+      "bias_HEC": [
+        -0.023629,
+        0.007727,
+        0.015901
+      ],
+      "class_f1": [
+        0.637732,
+        0.516917,
+        0.619321
+      ],
+      "confusion_HEC_by_HEC_invalid": [
+        [
+          1462,
+          287,
+          568,
+          0
+        ],
+        [
+          306,
+          741,
+          371,
+          0
+        ],
+        [
+          500,
+          421,
+          1513,
+          0
+        ]
+      ],
+      "protein_f1": 0.550459,
+      "protein_q3": 0.606247,
+      "residue_f1": 0.591323,
+      "residue_q3": 0.602367
+    },
+    "context_residues_available": 136,
+    "counterexamples_available": 8,
+    "example_json_bytes": 690,
+    "feedback_sha256": "0a3a432248a4002b4db84b94db19787bd822183a8e0edbdcbb9795b2b639363d",
+    "independent_view_count": null,
+    "packet": 9,
+    "receipt": "signed return",
+    "self_reported_cases_viewed": 0,
+    "stage": 8
+  },
+  {
+    "aggregate_json_bytes": 252,
+    "aggregates": {
+      "bias_HEC": [
+        -0.022844,
+        0.005864,
+        0.01698
+      ],
+      "class_f1": [
+        0.63878,
+        0.518207,
+        0.622649
+      ],
+      "confusion_HEC_by_HEC_invalid": [
+        [
+          1466,
+          288,
+          563,
+          0
+        ],
+        [
+          306,
+          740,
+          372,
+          0
+        ],
+        [
+          501,
+          410,
+          1523,
+          0
+        ]
+      ],
+      "protein_f1": 0.552616,
+      "protein_q3": 0.608472,
+      "residue_f1": 0.593212,
+      "residue_q3": 0.604474
+    },
+    "context_residues_available": 136,
+    "counterexamples_available": 8,
+    "example_json_bytes": 690,
+    "feedback_sha256": "a45b3772a0711e21545ec883196080b4f6c59d6ad7bb4a2723177110b3907601",
+    "independent_view_count": null,
+    "packet": 10,
+    "receipt": "signed return",
+    "self_reported_cases_viewed": 0,
+    "stage": 9
+  },
+  {
+    "aggregate_json_bytes": 254,
+    "aggregates": {
+      "bias_HEC": [
+        -0.011283,
+        -0.002605,
+        0.013888
+      ],
+      "class_f1": [
+        0.643654,
+        0.516774,
+        0.621511
+      ],
+      "confusion_HEC_by_HEC_invalid": [
+        [
+          1501,
+          262,
+          554,
+          0
+        ],
+        [
+          324,
+          724,
+          370,
+          0
+        ],
+        [
+          522,
+          398,
+          1514,
+          0
+        ]
+      ],
+      "protein_f1": 0.554943,
+      "protein_q3": 0.61117,
+      "residue_f1": 0.593979,
+      "residue_q3": 0.606095
+    },
+    "context_residues_available": 136,
+    "counterexamples_available": 8,
+    "example_json_bytes": 690,
+    "feedback_sha256": "f7ed3986cc92b04b39d78f31660aed52c706e297ee214164154ebee831737d19",
+    "independent_view_count": null,
+    "packet": 11,
+    "receipt": "signed return",
+    "self_reported_cases_viewed": 0,
+    "stage": 10
+  },
+  {
+    "aggregate_json_bytes": 251,
+    "aggregates": {
+      "bias_HEC": [
+        -0.008993,
+        -0.00473,
+        0.013723
+      ],
+      "class_f1": [
+        0.6413,
+        0.516685,
+        0.620152
+      ],
+      "confusion_HEC_by_HEC_invalid": [
+        [
+          1500,
+          258,
+          559,
+          0
+        ],
+        [
+          329,
+          720,
+          369,
+          0
+        ],
+        [
+          532,
+          391,
+          1511,
+          0
+        ]
+      ],
+      "protein_f1": 0.552737,
+      "protein_q3": 0.60807,
+      "residue_f1": 0.592712,
+      "residue_q3": 0.604798
+    },
+    "context_residues_available": 136,
+    "counterexamples_available": 8,
+    "example_json_bytes": 690,
+    "feedback_sha256": "81f6a538442e32391285aff2684c40861e294ade5546a4190bcbcc2d3ea513c3",
+    "independent_view_count": null,
+    "packet": 12,
+    "receipt": "signed return",
+    "self_reported_cases_viewed": 0,
+    "stage": 11
+  },
+  {
+    "aggregate_json_bytes": 253,
+    "aggregates": {
+      "bias_HEC": [
+        -0.008993,
+        -0.003611,
+        0.012603
+      ],
+      "class_f1": [
+        0.6413,
+        0.516476,
+        0.619145
+      ],
+      "confusion_HEC_by_HEC_invalid": [
+        [
+          1500,
+          258,
+          559,
+          0
+        ],
+        [
+          329,
+          721,
+          368,
+          0
+        ],
+        [
+          532,
+          395,
+          1507,
+          0
+        ]
+      ],
+      "protein_f1": 0.552589,
+      "protein_q3": 0.608139,
+      "residue_f1": 0.592307,
+      "residue_q3": 0.604312
+    },
+    "context_residues_available": 129,
+    "counterexamples_available": 8,
+    "example_json_bytes": 683,
+    "feedback_sha256": "18bf092b3773babe071a1779dc03ac3f4fd2226301462c15e789a6369ac3a9d4",
+    "independent_view_count": null,
+    "packet": 13,
+    "receipt": "signed return",
+    "self_reported_cases_viewed": 0,
+    "stage": 12
+  },
+  {
+    "aggregate_json_bytes": 255,
+    "aggregates": {
+      "bias_HEC": [
+        -0.008922,
+        -0.003611,
+        0.012533
+      ],
+      "class_f1": [
+        0.641453,
+        0.516476,
+        0.618989
+      ],
+      "confusion_HEC_by_HEC_invalid": [
+        [
+          1501,
+          258,
+          558,
+          0
+        ],
+        [
+          329,
+          721,
+          368,
+          0
+        ],
+        [
+          533,
+          395,
+          1506,
+          0
+        ]
+      ],
+      "protein_f1": 0.553068,
+      "protein_q3": 0.608389,
+      "residue_f1": 0.592306,
+      "residue_q3": 0.604312
+    },
+    "context_residues_available": 134,
+    "counterexamples_available": 8,
+    "example_json_bytes": 688,
+    "feedback_sha256": "030aca960f2ee8cadf7876cf491ba698c503f280973e3cb78855df549ef06021",
+    "independent_view_count": null,
+    "packet": 14,
+    "receipt": "signed return",
+    "self_reported_cases_viewed": 0,
+    "stage": 13
+  },
+  {
+    "aggregate_json_bytes": 254,
+    "aggregates": {
+      "bias_HEC": [
+        -0.015077,
+        -0.000328,
+        0.015406
+      ],
+      "class_f1": [
+        0.636442,
+        0.516495,
+        0.616738
+      ],
+      "confusion_HEC_by_HEC_invalid": [
+        [
+          1474,
+          269,
+          574,
+          0
+        ],
+        [
+          318,
+          728,
+          372,
+          0
+        ],
+        [
+          523,
+          404,
+          1507,
+          0
+        ]
+      ],
+      "protein_f1": 0.55138,
+      "protein_q3": 0.605855,
+      "residue_f1": 0.589892,
+      "residue_q3": 0.601232
+    },
+    "context_residues_available": 136,
+    "counterexamples_available": 8,
+    "example_json_bytes": 690,
+    "feedback_sha256": "f880372b4f14dd4253b75075c56ce014a2b9b4392315a70bf52370b675b29dcb",
+    "independent_view_count": null,
+    "packet": 15,
+    "receipt": "signed return",
+    "self_reported_cases_viewed": 0,
+    "stage": 14
+  },
+  {
+    "aggregate_json_bytes": 253,
+    "aggregates": {
+      "bias_HEC": [
+        -0.013933,
+        -0.002637,
+        0.01657
+      ],
+      "class_f1": [
+        0.63319,
+        0.508208,
+        0.614788
+      ],
+      "confusion_HEC_by_HEC_invalid": [
+        [
+          1469,
+          269,
+          579,
+          0
+        ],
+        [
+          328,
+          712,
+          378,
+          0
+        ],
+        [
+          526,
+          403,
+          1505,
+          0
+        ]
+      ],
+      "protein_f1": 0.549041,
+      "protein_q3": 0.602903,
+      "residue_f1": 0.585395,
+      "residue_q3": 0.597504
+    },
+    "context_residues_available": 130,
+    "counterexamples_available": 8,
+    "example_json_bytes": 684,
+    "feedback_sha256": "a56d7ef3a652f33c05a38c6ef5377efc982346e7c607fa384526776c196f9cd8",
+    "independent_view_count": null,
+    "packet": 16,
+    "receipt": "unconfirmed",
+    "self_reported_cases_viewed": 0,
+    "stage": 15
+  }
+]

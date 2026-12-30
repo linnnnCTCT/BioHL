@@ -1,0 +1,103 @@
+{
+  "began": "2026-12-29T03:34:15+00:00",
+  "cv": 0.4182542450948259,
+  "dev": 0.4849650969896047,
+  "elapsed_s": 559.7,
+  "evaluations": [
+    {
+      "chromosomes": [
+        3,
+        5
+      ],
+      "complexity": {
+        "features": 79,
+        "kernel_axes": 40,
+        "landmarks": 300,
+        "slopes": 379
+      },
+      "fit_cpu_s": 0.495625,
+      "fit_wall_s": 0.495917,
+      "model_bytes": 823928,
+      "n": 2845,
+      "pearson": 0.4173028498482591,
+      "predict_cpu_s": 0.235394,
+      "predict_wall_s": 0.235448,
+      "rmse": 0.764438580662444,
+      "spearman": 0.4043584143948477
+    },
+    {
+      "chromosomes": [
+        2,
+        4,
+        11
+      ],
+      "complexity": {
+        "features": 79,
+        "kernel_axes": 40,
+        "landmarks": 300,
+        "slopes": 379
+      },
+      "fit_cpu_s": 0.481414,
+      "fit_wall_s": 0.481756,
+      "model_bytes": 823928,
+      "n": 2647,
+      "pearson": 0.4381997669984361,
+      "predict_cpu_s": 0.172008,
+      "predict_wall_s": 0.172059,
+      "rmse": 0.757016937547662,
+      "spearman": 0.42951355582259765
+    },
+    {
+      "chromosomes": [
+        9,
+        10,
+        12,
+        15
+      ],
+      "complexity": {
+        "features": 79,
+        "kernel_axes": 40,
+        "landmarks": 300,
+        "slopes": 379
+      },
+      "fit_cpu_s": 0.430585,
+      "fit_wall_s": 0.431511,
+      "model_bytes": 823928,
+      "n": 2855,
+      "pearson": 0.4125793227122856,
+      "predict_cpu_s": 0.186045,
+      "predict_wall_s": 0.186082,
+      "rmse": 0.7883343078043104,
+      "spearman": 0.4208907650670325
+    },
+    {
+      "chromosomes": [
+        1,
+        7,
+        14
+      ],
+      "complexity": {
+        "features": 79,
+        "kernel_axes": 40,
+        "landmarks": 300,
+        "slopes": 379
+      },
+      "fit_cpu_s": 0.604167,
+      "fit_wall_s": 0.605019,
+      "model_bytes": 823928,
+      "n": 1849,
+      "pearson": 0.47815042082950987,
+      "predict_cpu_s": 0.110157,
+      "predict_wall_s": 0.110142,
+      "rmse": 0.7587374588847555,
+      "spearman": 0.4849650969896047
+    }
+  ],
+  "finished": "2026-12-29T03:34:19+00:00",
+  "hypothesis": "Spherical kernel on centered marginal rank vectors",
+  "id": "18c",
+  "program_sha256": "bbab3d774e8e90512dbaa91ba8e259691e3d0f5ba5571c18802e9a26ea97b60c",
+  "rss_kib": 272932,
+  "score": 0.4404911957264188,
+  "source_bytes": 26074
+}

@@ -1,0 +1,12 @@
+{
+  "agent_seconds": 803.5540413856506,
+  "best": "25c",
+  "best_S": 0.4557366130882582,
+  "finished": "2026-12-29T03:38:18+00:00",
+  "leader": "22a",
+  "leader_S": 0.45614780236152236,
+  "plan": "Can explicit noise modeling weight observations more effectively than Huber regression?",
+  "round": 25,
+  "round_wall": 5.571526339000002,
+  "stale": 6
+}

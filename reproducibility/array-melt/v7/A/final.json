@@ -1,0 +1,16 @@
+{
+  "index": 30,
+  "metrics": {
+    "n": 1315,
+    "mae": 0.17946732291918788,
+    "rmse": 0.2611584397035972,
+    "pearson": 0.9700727950542074,
+    "spearman": 0.9785774577819377,
+    "r2": 0.9409006057351498
+  },
+  "model": "563aa4c15956e9bb7463db154d7c241f3ffdd96e54603bc21c42cd1757aea9ce",
+  "coefficients": "53cd0648804968753c91bd2b3b13b4118d6c02c9721212ecd4fea32e69c9d2c9",
+  "recipe": "abcb4e9bf1aa3dbda28eab6cf8770e85b8705c7474c5b3faca0f96381cbd8700",
+  "predictions": "5fc0314ecceb209848375511e2cace868284c78749b288f67caca01306292503",
+  "seal_file": "cec72a8feb8373681c813f586073116cfcc5585d447abebe123e4ae6a2ca3a04"
+}

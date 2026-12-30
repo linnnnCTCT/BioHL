@@ -1,0 +1,95 @@
+{
+  "protocol": "V33",
+  "role": "HL-C",
+  "batch": 9,
+  "candidate": "C26",
+  "version": "1.0.0",
+  "status": "author_frozen_pending_custodian_DEV",
+  "frozen_at_utc": "2026-12-30T10:52:15Z",
+  "registration": {
+    "library_file_id": "[private reference redacted]",
+    "registered_at_utc": "2026-12-30T10:49:06Z",
+    "entry_sha256": "7e55d769b724db3fb47360a401d0ca0d6db6c95b579704ea4ca682dfad7ac0b2",
+    "name": "V33-HL-C-B09-prereg.json",
+    "bytes": 23044,
+    "sha256": "526ab9fe8a0b21f1dfdd44854c9d866629e94911c950803c98ee90b0348830c2"
+  },
+  "parent_programs": [
+    {
+      "name": "V33-HL-C24-1.0.0-frozen.zip",
+      "id": "[private reference redacted]",
+      "sha256": "fc6eb425ffa820ed07d7363058fda32e1dadc73d290bd6fb0bf13ab2d3dc3ad9",
+      "source_sha256": "810cf2980fc418733eef6fbd3cb3b814c9ca563e7603729657baa24bb6be262e"
+    }
+  ],
+  "controls": [
+    "C24"
+  ],
+  "primary_comparator": "C24",
+  "feedback": {
+    "name": "V33-HL-C-22-24-DEV.json",
+    "id": "[private reference redacted]",
+    "sha256": "6545af055f587787b9a61cc1b4edc9134f10e21df138cee1243c84c7a0846644"
+  },
+  "common_prior": {
+    "name": "V33-P-1.0.0-frozen.zip",
+    "sha256": "48d6a70c024c3da899f5e3112cf77c728fb3255213ca97fc2f8ac9d830d3bd43",
+    "source_sha256": "c47ee2bb84ace0ec951922e13c03ccdbd763757ed9d128382af7785f64a27b2f"
+  },
+  "title": "检验核心损失与竞争共现规则能否迁移至受体",
+  "change": "保留 C24 的供体规则。额外只在 p 为 L−2 或 L−1，受体核心因子从 wt 到 obs 严格降低且原竞争项大于零时启用相同的最强正项规则。其余不变。",
+  "ablation": "删除受体条件即 C24。既有 C23 涉及更多位置，不作为直接对照。",
+  "evidence_scope": "Contract, C authorization, P00 and C-only frozen history and DEV aggregates. No individual records or labels.",
+  "row_level_execution": false,
+  "synthetic_acceptance": false,
+  "training_materials": [],
+  "fitting": false,
+  "parameter_search": false,
+  "randomness": false,
+  "network": false,
+  "assessment": "Custodian only. Same fixed AP scoring and permitted C summaries.",
+  "entry_point": "python predict.py --input INPUT.tsv --output PRED.tsv",
+  "runtime": "CPython 3.12.14, standard library only",
+  "input_columns": [
+    "row_id",
+    "wt",
+    "obs",
+    "pos",
+    "left",
+    "right"
+  ],
+  "output_columns": [
+    "row_id",
+    "score"
+  ],
+  "parameters": "All fixed scoring parameters and formulas are in predict.py. No runtime assets.",
+  "output_precision": "8 decimal places",
+  "checks": [
+    "Source compilation",
+    "AST comparison against preregistered controls",
+    "CLI --help"
+  ],
+  "payload": [
+    {
+      "name": "predict.py",
+      "bytes": 11078,
+      "sha256": "4aefbcb52adb268d8692b2d866e1fa9f01870228e52978038e9dc258e82e6d81"
+    },
+    {
+      "name": "requirements.txt",
+      "bytes": 111,
+      "sha256": "df3235d2b14d4618396c84367ab58707362146774f1c2bffabb73657364476ad"
+    },
+    {
+      "name": "README.zh.md",
+      "bytes": 9532,
+      "sha256": "623066e5c41dab98ff92e14ec6c0c11d99b46e123cab37bc6aaeaf9fda6271b4"
+    },
+    {
+      "name": "V33-HL-C-B09-prereg.json",
+      "bytes": 23044,
+      "sha256": "526ab9fe8a0b21f1dfdd44854c9d866629e94911c950803c98ee90b0348830c2"
+    }
+  ],
+  "integrity": "SHA256SUMS covers the payload and FREEZE.json. Archive digest provided separately."
+}

@@ -1,0 +1,74 @@
+{
+  "S": 0.44691990829444983,
+  "code": {
+    "PROTOCOL.md": "dd4f6fce2992658f4b1064de656fe971ce94f6dd0868a69d4bbe94852128871f",
+    "data-lock.json": "bcf5e94dbbb75b189b9ceb9e6292b1409635096e8d39cfc963f906405fe816e3",
+    "features.py": "fedffa068182bc53b1808d031db1507fa87149436249cb95e179c35eb098b64c",
+    "learn.py": "fb03fdbace52db5fd69486c604d80dc8ace5525fd69ed6140bc61d347f47181d",
+    "metrics.py": "ce5a9ba6cdfc6a66be0a65918307de5a8ded41dbd04c686fc36281d2e41af3d8",
+    "rounds/r16.py": "b5a95eeef0d50bfa72c183cd95dc86e98818fa0056e38a8cf1956be27887852b",
+    "search.py": "1a73dbd8ed79f1aee3027c862e6afd655065342b10065b03b358cd62c406264d"
+  },
+  "cv": {
+    "pearson": 0.4203885804051368,
+    "rho": 0.4146291499344452,
+    "rmse": 0.7707204353405478
+  },
+  "dev": {
+    "pearson": 0.47987034985539734,
+    "rho": 0.4792106666544545,
+    "rmse": 0.7580312958197759
+  },
+  "finished": "2026-12-29T03:34:50+00:00",
+  "folds": [
+    {
+      "pearson": 0.40895530662599766,
+      "rho": 0.39726410376093363,
+      "rmse": 0.7677323198314263
+    },
+    {
+      "pearson": 0.4376841179278255,
+      "rho": 0.42919233127633144,
+      "rmse": 0.7572989674252976
+    },
+    {
+      "pearson": 0.41452631666158746,
+      "rho": 0.41743101476607064,
+      "rmse": 0.7871300187649191
+    }
+  ],
+  "id": "16b",
+  "nbytes": 1678,
+  "ncols": 187,
+  "peak_kib": 207768,
+  "resources": {
+    "cv_fit_predict": {
+      "cpu": 0.06949076800000009,
+      "wall": 0.0695109030000367
+    },
+    "dev_features": {
+      "cpu": 0.07797764200000001,
+      "wall": 0.07808209199993144
+    },
+    "fit": {
+      "cpu": 0.03756457999999996,
+      "wall": 0.037672797999903196
+    },
+    "predict": {
+      "cpu": 0.00019910299999992276,
+      "wall": 0.00019839300000512594
+    },
+    "train_features": {
+      "cpu": 0.5997531630000001,
+      "wall": 0.6123108769999135
+    }
+  },
+  "scalars": 188,
+  "spec": {
+    "alpha": 100,
+    "blocks": "word2 word3 patch5 gc_spline gc_tri:2200 gc_runs:500 entropy:700 simplex:1400 end_contrast:950 coupled:1800",
+    "fit": "ridge",
+    "idea": "Smooth coupled vector of end gradients"
+  },
+  "started": "2026-12-29T03:34:49+00:00"
+}

@@ -1,0 +1,103 @@
+{
+  "began": "2026-12-29T03:32:18+00:00",
+  "cv": 0.4157467272646896,
+  "dev": 0.47865430641971934,
+  "elapsed_s": 442.63,
+  "evaluations": [
+    {
+      "chromosomes": [
+        3,
+        5
+      ],
+      "complexity": {
+        "features": 60,
+        "kernel_axes": 40,
+        "landmarks": 300,
+        "slopes": 360
+      },
+      "fit_cpu_s": 0.458044,
+      "fit_wall_s": 0.458493,
+      "model_bytes": 823281,
+      "n": 2845,
+      "pearson": 0.41259042586477357,
+      "predict_cpu_s": 0.191279,
+      "predict_wall_s": 0.191204,
+      "rmse": 0.7662813687844203,
+      "spearman": 0.40003060782553196
+    },
+    {
+      "chromosomes": [
+        2,
+        4,
+        11
+      ],
+      "complexity": {
+        "features": 60,
+        "kernel_axes": 40,
+        "landmarks": 300,
+        "slopes": 360
+      },
+      "fit_cpu_s": 0.451547,
+      "fit_wall_s": 0.451585,
+      "model_bytes": 823281,
+      "n": 2647,
+      "pearson": 0.4388944898778169,
+      "predict_cpu_s": 0.170813,
+      "predict_wall_s": 0.170793,
+      "rmse": 0.756787515433721,
+      "spearman": 0.4306366500585054
+    },
+    {
+      "chromosomes": [
+        9,
+        10,
+        12,
+        15
+      ],
+      "complexity": {
+        "features": 60,
+        "kernel_axes": 40,
+        "landmarks": 300,
+        "slopes": 360
+      },
+      "fit_cpu_s": 0.482129,
+      "fit_wall_s": 0.482122,
+      "model_bytes": 823281,
+      "n": 2855,
+      "pearson": 0.40876826519972637,
+      "predict_cpu_s": 0.224104,
+      "predict_wall_s": 0.224086,
+      "rmse": 0.7898796582529896,
+      "spearman": 0.41657292391003153
+    },
+    {
+      "chromosomes": [
+        1,
+        7,
+        14
+      ],
+      "complexity": {
+        "features": 60,
+        "kernel_axes": 40,
+        "landmarks": 300,
+        "slopes": 360
+      },
+      "fit_cpu_s": 0.64261,
+      "fit_wall_s": 0.642605,
+      "model_bytes": 823281,
+      "n": 1849,
+      "pearson": 0.47388643622223964,
+      "predict_cpu_s": 0.129014,
+      "predict_wall_s": 0.129004,
+      "rmse": 0.7606344396641901,
+      "spearman": 0.47865430641971934
+    }
+  ],
+  "finished": "2026-12-29T03:32:22+00:00",
+  "hypothesis": "Linear lag plus compact nonlinear distance",
+  "id": "12a",
+  "program_sha256": "a4ffa5ffff2fae1dad0ed5c38becd34573fd68dafa5a4919dadba300638c7d60",
+  "rss_kib": 273148,
+  "score": 0.4367159203163662,
+  "source_bytes": 17515
+}

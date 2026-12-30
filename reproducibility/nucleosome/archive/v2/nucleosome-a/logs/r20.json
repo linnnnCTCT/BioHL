@@ -1,0 +1,12 @@
+{
+  "agent_seconds": 687.1442086696625,
+  "best": "20c",
+  "best_S": 0.45560254080455653,
+  "finished": "2026-12-29T03:36:22+00:00",
+  "leader": "20c",
+  "leader_S": 0.45560254080455653,
+  "plan": "Would direct pairwise order fitting or variance-robust scoring preserve the quadratic gain?",
+  "round": 20,
+  "round_wall": 5.576881493999963,
+  "stale": 1
+}

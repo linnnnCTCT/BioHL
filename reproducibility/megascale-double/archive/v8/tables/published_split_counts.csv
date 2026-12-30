@@ -1,0 +1,4 @@
+split,source_references,source_single_entries,source_unique_single_changes,source_wt_rows,hf_single_fixed,hf_physical_file_with_other_roles,source_nominal_with_wt
+train,239,215731,215731,1188,215731,1503063,216919
+val,31,27328,27328,153,27328,163968,27481
+test,28,28172,28172,140,28172,169032,28312

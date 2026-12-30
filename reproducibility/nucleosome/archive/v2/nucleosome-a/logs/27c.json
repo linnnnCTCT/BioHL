@@ -1,0 +1,74 @@
+{
+  "S": 0.45365077221113725,
+  "code": {
+    "PROTOCOL.md": "dd4f6fce2992658f4b1064de656fe971ce94f6dd0868a69d4bbe94852128871f",
+    "data-lock.json": "bcf5e94dbbb75b189b9ceb9e6292b1409635096e8d39cfc963f906405fe816e3",
+    "features.py": "150d1537dd3f30490bddcb7ccdd4e751734d73f0a98d22fbeb221b65c931fd53",
+    "learn.py": "a3d5ffd4de33a2917c71c7c1e412f56ecb4ce162b0f6c6db4aa09583baf483b3",
+    "metrics.py": "ce5a9ba6cdfc6a66be0a65918307de5a8ded41dbd04c686fc36281d2e41af3d8",
+    "rounds/r27.py": "a7fb36ab86789aed68089d49296bf1c530e8253698082e7b098a46fa9739d360",
+    "search.py": "1a73dbd8ed79f1aee3027c862e6afd655065342b10065b03b358cd62c406264d"
+  },
+  "cv": {
+    "pearson": 0.4206325618364521,
+    "rho": 0.41815176321789,
+    "rmse": 0.7712838512529907
+  },
+  "dev": {
+    "pearson": 0.4797282300310894,
+    "rho": 0.48914978120438457,
+    "rmse": 0.758135577123765
+  },
+  "finished": "2026-12-29T03:39:14+00:00",
+  "folds": [
+    {
+      "pearson": 0.4082922288866796,
+      "rho": 0.401985177190873,
+      "rmse": 0.7693334399127342
+    },
+    {
+      "pearson": 0.43760527745046496,
+      "rho": 0.43333141857868884,
+      "rmse": 0.7575600307100494
+    },
+    {
+      "pearson": 0.41600017917221177,
+      "rho": 0.4191386938841081,
+      "rmse": 0.7869580831361885
+    }
+  ],
+  "id": "27c",
+  "nbytes": 2399,
+  "ncols": 218,
+  "peak_kib": 206152,
+  "resources": {
+    "cv_fit_predict": {
+      "cpu": 1.152500501,
+      "wall": 1.1525980520000303
+    },
+    "dev_features": {
+      "cpu": 0.11085265199999972,
+      "wall": 0.11084698399997706
+    },
+    "fit": {
+      "cpu": 0.6270564840000001,
+      "wall": 0.627116376999993
+    },
+    "predict": {
+      "cpu": 0.002189309999999889,
+      "wall": 0.002185506000046189
+    },
+    "train_features": {
+      "cpu": 0.659237901,
+      "wall": 0.6592407099999491
+    }
+  },
+  "scalars": 271,
+  "spec": {
+    "alpha": 100,
+    "blocks": "g ramp patch5 word2 word3 gc_spline gc_tri:2200 gc_runs:500 entropy:700 simplex:1400 end_contrast:950 ramp_tensor:1200 sat_ramp:1250 lag_contrast:1600",
+    "fit": "qrobust",
+    "idea": "Helical-lag excess over flanking lags"
+  },
+  "started": "2026-12-29T03:39:11+00:00"
+}

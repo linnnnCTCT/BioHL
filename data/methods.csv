@@ -1,0 +1,127 @@
+panel,method,archive_panel,archive_method
+array_melt_test,Initial open-ended rule,AM7,A0
+array_melt_test,Ridge regression,AM7,A30
+array_melt_test,Initial energy rule,AM7,B0
+array_melt_test,Revised energy rule,AM7,B29
+array_melt_test,Archived GNN,AM7,GNN_archived
+array_melt_dev,Coarse counts / Direct,AM7_dev,counts_direct
+array_melt_dev,Coarse counts / Thermodynamic targets,AM7_dev,counts_auxiliary
+array_melt_dev,Coarse counts / Structure-dependent targets,AM7_dev,counts_selected
+array_melt_dev,Local context / Direct,AM7_dev,local_direct
+array_melt_dev,Local context / Thermodynamic targets,AM7_dev,local_auxiliary
+array_melt_dev,Local context / Structure-dependent targets,AM7_dev,local_selected
+array_melt_dev,Full context / Direct,AM7_dev,context_direct
+array_melt_dev,Full context / Thermodynamic targets,AM7_dev,context_auxiliary
+array_melt_dev,Full context / Structure-dependent targets,AM7_dev,context_selected
+array_melt_pairs,Initial open-ended rule,AM7_matched,A0
+array_melt_pairs,Ridge regression,AM7_matched,A30
+array_melt_pairs,Initial energy rule,AM7_matched,B0
+array_melt_pairs,Revised energy rule,AM7_matched,B29
+array_melt_energy,Stem context model,AM_mech,46
+array_melt_energy,Stem asymmetry model,AM_mech,41
+array_melt_energy,Compact refit,AM_mech,Compact88
+array_melt_energy,Salt-corrected Mathews,AM_mech,K88
+array_melt_energy,Salt-corrected Mathews with offset,AM_mech,K88_ref
+array_melt_energy,Rich refit,AM_mech,Rich88
+array_melt_energy,ViennaRNA 75 mM,AM_mech,V75
+array_melt_energy,ViennaRNA 75 mM with offset,AM_mech,V75_ref
+array_melt_energy,ViennaRNA 88 mM,AM_mech,V88
+array_melt_energy,ViennaRNA 88 mM with offset,AM_mech,V88_ref
+mfass_dev,Shared initial rule,MFA_DEV,P00
+mfass_dev,Fitted splice classifier,MFA_DEV,A29
+mfass_dev,Splicing rules,MFA_DEV,B28
+mfass_dev,Splicing rules with subgroup feedback,MFA_DEV,C26
+mfass_dev,Subgroup feedback control,MFA_DEV,C24
+mfass_test,Fitted splice classifier,MFA_TEST,A29
+mfass_test,AlphaGenome 1,MFA_TEST,AlphaGenome_1
+mfass_test,All tied,MFA_TEST,all_tied
+megascale_single,Initial sequence predictor,MS1,A00
+megascale_single,Fitted sequence predictor,MS1,A28
+megascale_single,Initial stability rules,MS1,B00
+megascale_single,Stability rules,MS1,B28
+megascale_single,Initial subgroup rules,MS1,C00
+megascale_single,Stability rules with subgroup feedback,MS1,C26
+megascale_single,Mean by substitution,MS1,pair_mean
+megascale_single,Sequence-only trees,MS1,hist_gbdt
+megascale_single,MLP,MS1,mlp
+megascale_single,CNN,MS1,cnn
+megascale_single,Structure-assisted trees,MS1,aux_hist_gbdt
+megascale_single,Zero effect,MS1,zero
+megascale_single,Training median,MS1,fit_median
+megascale_double,Initial interaction predictor,MS2,A0
+megascale_double,Fitted interaction model,MS2,A1
+megascale_double,Initial interaction rules,MS2,B0
+megascale_double,Competition rules,MS2,B1
+megascale_double,Direct MLP,MS2,seq_direct_dense
+megascale_double,Direct linear regression,MS2,seq_direct_linear
+megascale_double,Direct trees,MS2,seq_direct_trees
+megascale_double,Separate MLPs,MS2,seq_separate_dense
+megascale_double,Separate linear regressions,MS2,seq_separate_linear
+megascale_double,Separate trees,MS2,seq_separate_trees
+megascale_double,Zero interaction,MS2,zero
+megascale_double,Training median,MS2,global_median
+megascale_double,Within-protein median,MS2,reference_median
+megascale_double,Calibrated initial predictor sum,MS2,cal_A0
+megascale_double,Calibrated fitted predictor sum,MS2,cal_A1
+megascale_double,Calibrated initial rule sum,MS2,cal_B0
+megascale_double,Calibrated competition rule sum,MS2,cal_B1
+megascale_negative,Fitted interaction model,MS2_negative,A1
+megascale_negative,Competition rules,MS2_negative,B1
+nucleosome_array,Initial rule,NUC_array,V1_prior
+nucleosome_array,GC count,NUC_array,gc
+nucleosome_array,Earlier HL predictor,NUC_array,V1_HL
+nucleosome_array,SVR,NUC_array,V1_SVR
+nucleosome_array,MLP,NUC_array,V1_MLP
+nucleosome_array,Regression ensemble,NUC_array,A30b
+nucleosome_array,Ensemble without directional features,NUC_array,no_direction
+nucleosome_array,Same-feature ridge,NUC_array,F_ridge100
+nucleosome_array,Same-feature MLP,NUC_array,F_mlp32
+nucleosome_rules,Initial physical rule,NUC_rules,V3
+nucleosome_rules,Revised physical rule,NUC_rules,V4
+nucleosome_sequencing,Initial rule,NUC_sequencing,V1_prior
+nucleosome_sequencing,GC count,NUC_sequencing,gc
+nucleosome_sequencing,Earlier HL predictor,NUC_sequencing,V1_HL
+nucleosome_sequencing,SVR,NUC_sequencing,V1_SVR
+nucleosome_sequencing,MLP,NUC_sequencing,V1_MLP
+nucleosome_sequencing,Regression ensemble,NUC_sequencing,A30b
+nucleosome_sequencing,Ensemble without directional features,NUC_sequencing,no_direction
+nucleosome_sequencing,Same-feature ridge,NUC_sequencing,F_ridge100
+nucleosome_sequencing,Same-feature MLP,NUC_sequencing,F_mlp32
+secondary_structure,Initial structure rules,Q3_full,E0
+secondary_structure,Revised structure rules,Q3_full,E15
+secondary_structure,All coil,Q3_full,all_C
+secondary_structure,Residue identity,Q3_full,identity
+secondary_structure,Information statistic,Q3_full,information
+secondary_structure,Logistic regression,Q3_full,logistic
+secondary_structure,CNN,Q3_full,CNN
+secondary_structure_subset,Direct answer,Q3_panel,direct
+secondary_structure_subset,Initial structure rules,Q3_panel,E0
+secondary_structure_subset,Revised structure rules,Q3_panel,E15
+secondary_structure_subset,CNN,Q3_panel,CNN
+mfass_loco_holdout_logistic,Sequence ensemble,R1_REF_H-LOCO_common,A26
+mfass_loco_holdout_logistic,Splice competition model,R1_REF_H-LOCO_common,B30
+mfass_loco_holdout_native,Sequence ensemble,R1_REF_H-LOCO_native,A26
+mfass_loco_holdout_native,Splice competition model,R1_REF_H-LOCO_native,B30
+mfass_holdout_logistic,Sequence ensemble,R1_REF_H_common,A26
+mfass_holdout_logistic,Splice competition model,R1_REF_H_common,B30
+mfass_holdout_native,Sequence ensemble,R1_REF_H_native,A26
+mfass_holdout_native,Splice competition model,R1_REF_H_native,B30
+mfass_loco_logistic,Sequence ensemble,R1_REF_LOCO_common,A26
+mfass_loco_logistic,Splice competition model,R1_REF_LOCO_common,B30
+mfass_loco_native,Sequence ensemble,R1_REF_LOCO_native,A26
+mfass_loco_native,Splice competition model,R1_REF_LOCO_native,B30
+reactivity,Initial reactivity rules,RNA_full,E0
+reactivity,Revised reactivity rules,RNA_full,C10
+reactivity,Gradient boosting,RNA_full,HGB
+reactivity,EternaFold B,RNA_full,EternaFold_B
+reactivity,Calibrated EternaFold B,RNA_full,EternaFold_B_cal
+reactivity,Vienna 2,RNA_full,Vienna2
+reactivity,Calibrated Vienna 2,RNA_full,Vienna2_cal
+reactivity_subset,Direct answer,RNA_panel,direct
+reactivity_subset,Initial reactivity rules,RNA_panel,E0
+reactivity_subset,Revised reactivity rules,RNA_panel,C10
+reactivity_subset,Gradient boosting,RNA_panel,HGB
+reactivity_subset,EternaFold B,RNA_panel,EternaFold_B
+reactivity_subset,Calibrated EternaFold B,RNA_panel,EternaFold_B_cal
+reactivity_subset,Vienna 2,RNA_panel,Vienna2
+reactivity_subset,Calibrated Vienna 2,RNA_panel,Vienna2_cal

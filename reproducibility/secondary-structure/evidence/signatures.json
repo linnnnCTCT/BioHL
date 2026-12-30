@@ -1,0 +1,84 @@
+{
+  "files": {
+    "HL-Q3-V14-aggregate.json": {
+      "archive": "final",
+      "body_sha256": "90b2521beda037cc53d734089649bc91aee5b0f9a92ea83037a1c82c7e2a3d6e",
+      "envelope_sha256": "00f5e4f1f93850b2d08a709c41a6b93eccf0c14108a5c9a135f14605f63e20ac",
+      "signature_base64": "Lmr7tBTkmXgbrzBX9RvSkEitUi/CBrYK0GVjplF2k45WaGte1wSlO2L5iL6XBZOKfmyOekfZ+QU6Jhc8u0imBg=="
+    },
+    "M15.json": {
+      "archive": "final",
+      "body_sha256": "eda153fc7beae1782f9c5240a0c5ab0d2c317dd6ab531d834fa210508c24bf7c",
+      "envelope_sha256": "1d701ae4700fa2b3687f0e0e54a01e5ab9ccec23faf6706bcb87f7aee581cd62",
+      "signature_base64": "XihQsyKE8j+k/y6WgrIScpvP/Or1HgTCVB5KnYTM7d6O3/TEvqZvKMZeXmeZu8+qDiep6ierj7ZTe/26BjspBw=="
+    },
+    "attempt.json": {
+      "archive": "final",
+      "body_sha256": "e0862d455fb4422d23fa70890c33d8ad92ee4e2f451ffeb46f8f49fae8b54c1a",
+      "envelope_sha256": "e982158d1e715dd200dc32848c250698008509bc8be72c9104b5059144be59df",
+      "signature_base64": "G9SHk+GRcHgLcDCq36LSFhF8aau0x9/RWq2c92phAqq3+7ZsPvMUWo7P3qeR3u12nkFLH32QtBaC+UdAVoRzCw=="
+    },
+    "background-lock.json": {
+      "archive": "pre-dispatch",
+      "body_sha256": "765d226b3b3129c5879e66137e0a37174042f10a596f5f6de5bbf7d5e580ebe3",
+      "envelope_sha256": "383e0b0c5e39322b24f1ae888a96e576507bc3b69a3198b01983ba7c3d9b9c58",
+      "signature_base64": "oBEL5ghRjxv8ruya/jlWYhxE9xBVa+nX7siBFvschcWn+df48uCKUv1y+nlYam//IkyEQfwLzflPogMBZ/thDA=="
+    },
+    "baseline-lock.json": {
+      "archive": "pre-dispatch",
+      "body_sha256": "0684bdd61eced8913988e1174556afae4c87e68072223ffdeb2706fb2a1d2130",
+      "envelope_sha256": "890cc4bc5924e101f23ed84901622dd99997e4c2f8c29e07273b503a64bc4eeb",
+      "signature_base64": "dfKV3z6U4HtmIBoAA3UDCL/7FEJSfdioFSkU95h2itdxpijJlHi5f/w/Uzo0vAZ9uqp62nzWDCxMxckmuWBcCQ=="
+    },
+    "cross-lock.json": {
+      "archive": "pre-dispatch",
+      "body_sha256": "db9a472465570af104d313bab38061f7af73f21fe2edebf7548dde648aab90f0",
+      "envelope_sha256": "07f82df7ca4f1058d548c127757ffd755ee85b7b30e74c92a78f96c7c86b2c0d",
+      "signature_base64": "sJnG/fH0/jftaHf4OevFJcAvIStitPUVZt+w1x8Y6rABYpTBd/7rwNPtrUfxLg1YA13rkHlVbwCNQ7s3uNZ/Dg=="
+    },
+    "forecasts-commitment.json": {
+      "archive": "final",
+      "body_sha256": "c6d01c01799e8b9baebb691e72d466eff1f56c07fc818e674012c2e06583d6ab",
+      "envelope_sha256": "c5c3fe42e043183d0eccedab6e905468e44887f283be2ac2cb8dbc1df1874a49",
+      "signature_base64": "bojbwRRWK+pBcIxAlMWPOsweUHU1O7VrCvW04k7IEtKxb8IZU8QTf2+JCufzDTorvxkxsLeCRl7an7GjvLu/BQ=="
+    },
+    "freeze.json": {
+      "archive": "pre-dispatch",
+      "body_sha256": "f92c06ab71318a2afb831460b1a0123e1c9d3e1b4df8ca8fb6e9f1ea5dac1126",
+      "envelope_sha256": "3815c9a68f792ee6b8554bb9a3a8b666fc48b83d46005e1f16a8a3c215e836c1",
+      "signature_base64": "D7prgzA15a+RGPaaovqjgh0unKlwQftcu+ASRgRo+gFzqAqZJO3HIHGbdqedPY7zPfOZgAT2FpvHcc2JanNGCA=="
+    },
+    "gold-lock.json": {
+      "archive": "pre-dispatch",
+      "body_sha256": "1824ad4789aa0909685a99e12baaaf2bbc1a998ccbaf81827f797b88b101fac0",
+      "envelope_sha256": "e3c62352cacec0d698d6148e4d08a112b3d832814cf18bef6ab2cfd7a497128e",
+      "signature_base64": "CQiJckEr+iFY57ZkQwJfwvJp123GEmfPmPmgROrbtlg9ciSHCc/1Px7phepOGjeqZiAxXSIBkE9EYEpgN9vuCQ=="
+    },
+    "manifest.json": {
+      "archive": "final",
+      "body_sha256": "dfa69366f5511b613d911b21103d2851c2e75876c29362dd196f99a50fc35f0a",
+      "envelope_sha256": "b7f57ec324a0faf3e84130e3ff493a1450f40e3902dc27e57e5a2cd1ba98b44b",
+      "signature_base64": "Mcg6qz5uwmLNYbytJg9ATonLwFA6tHX/fU1oeFskfQfhJI4gDR65ytZlkCkPwWw7uutekmnnRAyXT7POdXUqCQ=="
+    },
+    "release.json": {
+      "archive": "pre-dispatch",
+      "body_sha256": "0a210bd125ef26ff5eb525ea9f40b9d655bb1965aeced027388f693462e98d3b",
+      "envelope_sha256": "2e332920e0cbd35670bab928cc3a924cccd97c281f14b833496cad2e807d7e1d",
+      "signature_base64": "rhHvvRGtm2evn3yBxc/qh3pnmlfhZKXN324fClgFCA3ndDECuJl7KmDFUN4+U8UBsJM39/ejXh7oDxwSLMtLBA=="
+    },
+    "selection.json": {
+      "archive": "final",
+      "body_sha256": "07cc093eb748d8a8616a6cb408ea5af207f2fc29a7678e30f3429923efed0904",
+      "envelope_sha256": "1ca01fc3709b2e600ac87f9dcb2e6a8d8e5a510fce63cbc73836571a2b23567a",
+      "signature_base64": "rUAqo3v+jatUnOTisuRaOXXWBNSKbZ9gpsZK1xJrMnDTmz0fncXsDnSY8KtCJ14mFQ+IHJY/V2tvrAvnoKdtCA=="
+    },
+    "stop.json": {
+      "archive": "final",
+      "body_sha256": "3d5b0b6a0b9a868768f2e0a7a8cd73c9503b1701efe2d893043dd9b9527bbf95",
+      "envelope_sha256": "5206faf7a1baaa6a07091ca042d954b21a117e9ea21f493dca216c2ef100a6ea",
+      "signature_base64": "6u/TGc67ZF1K2vBxOXosUhun91uA+F8cc56AoaMuu8ztzh5JdhrUacnlak9iEPQ29aIMPLQ3MEM6pYCj217/CQ=="
+    }
+  },
+  "format": "Canonical signed bodies and detached signatures. The Ed25519 verification key remains external.",
+  "issuer_public_sha256": "73688ace28a37bcb230c61dde2b8c92f85e33d1e073cff6c5c9cff5d174b15e2"
+}

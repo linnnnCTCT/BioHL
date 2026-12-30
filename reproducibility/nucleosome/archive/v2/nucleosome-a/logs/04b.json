@@ -1,0 +1,74 @@
+{
+  "S": 0.40903990540528173,
+  "code": {
+    "PROTOCOL.md": "dd4f6fce2992658f4b1064de656fe971ce94f6dd0868a69d4bbe94852128871f",
+    "data-lock.json": "bcf5e94dbbb75b189b9ceb9e6292b1409635096e8d39cfc963f906405fe816e3",
+    "features.py": "7acbfbb892f6847cd92cffe7a45ea9f509586ba656051b0b2ec774ec9f23163b",
+    "learn.py": "e2be4353eed2467492b9fbe18c73329ac1e4c63880228d8723d2b27d9cc94d22",
+    "metrics.py": "ce5a9ba6cdfc6a66be0a65918307de5a8ded41dbd04c686fc36281d2e41af3d8",
+    "rounds/r04.py": "3ed6dc03835ca97135a827de817a07c962e4ad909450769a4bb8857eb5cdcb0a",
+    "search.py": "1a73dbd8ed79f1aee3027c862e6afd655065342b10065b03b358cd62c406264d"
+  },
+  "cv": {
+    "pearson": 0.38943106240993447,
+    "rho": 0.38126858398725555,
+    "rmse": 0.7824978791644478
+  },
+  "dev": {
+    "pearson": 0.4320563194987336,
+    "rho": 0.4368112268233079,
+    "rmse": 0.7788444475900099
+  },
+  "finished": "2026-12-29T03:31:14+00:00",
+  "folds": [
+    {
+      "pearson": 0.37875328648004386,
+      "rho": 0.36877444707806506,
+      "rmse": 0.7783724990353657
+    },
+    {
+      "pearson": 0.41008461571706184,
+      "rho": 0.39244076770167974,
+      "rmse": 0.76822137013599
+    },
+    {
+      "pearson": 0.3794552850326977,
+      "rho": 0.38259053718202163,
+      "rmse": 0.8008997683219877
+    }
+  ],
+  "id": "04b",
+  "nbytes": 638,
+  "ncols": 57,
+  "peak_kib": 157972,
+  "resources": {
+    "cv_fit_predict": {
+      "cpu": 0.03090028800000022,
+      "wall": 0.030901341999992837
+    },
+    "dev_features": {
+      "cpu": 0.04983381999999992,
+      "wall": 0.04983575300002485
+    },
+    "fit": {
+      "cpu": 0.015536608999999757,
+      "wall": 0.015533084000026065
+    },
+    "predict": {
+      "cpu": 6.097699999996209e-05,
+      "wall": 6.0767999968902586e-05
+    },
+    "train_features": {
+      "cpu": 0.43281484599999986,
+      "wall": 0.43285731999998234
+    }
+  },
+  "scalars": 58,
+  "spec": {
+    "alpha": 100,
+    "blocks": "word2 word3 patch5 gc_spline",
+    "fit": "gaussian",
+    "idea": "Gaussianized midranks"
+  },
+  "started": "2026-12-29T03:31:14+00:00"
+}

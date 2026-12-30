@@ -1,0 +1,74 @@
+{
+  "S": 0.4478802294216111,
+  "code": {
+    "PROTOCOL.md": "dd4f6fce2992658f4b1064de656fe971ce94f6dd0868a69d4bbe94852128871f",
+    "data-lock.json": "bcf5e94dbbb75b189b9ceb9e6292b1409635096e8d39cfc963f906405fe816e3",
+    "features.py": "5e9b8ed586532bcdb57200de156729f17c098aaffbf29a459613b4500f650cd9",
+    "learn.py": "996e15b9924b2dfbe47d8a8d34442e539543862d302c8183e57d678ef117ea04",
+    "metrics.py": "ce5a9ba6cdfc6a66be0a65918307de5a8ded41dbd04c686fc36281d2e41af3d8",
+    "rounds/r24.py": "aa3f17e506e304387141685ef6af6d2f6cca23f28652fdd318f6c9801036765c",
+    "search.py": "1a73dbd8ed79f1aee3027c862e6afd655065342b10065b03b358cd62c406264d"
+  },
+  "cv": {
+    "pearson": 0.415305830006013,
+    "rho": 0.4138754857034365,
+    "rmse": 0.7727550687354382
+  },
+  "dev": {
+    "pearson": 0.47244907850042867,
+    "rho": 0.4818849731397857,
+    "rmse": 0.7612297023912276
+  },
+  "finished": "2026-12-29T03:37:55+00:00",
+  "folds": [
+    {
+      "pearson": 0.40310677879867146,
+      "rho": 0.3983781111587092,
+      "rmse": 0.7698784007607934
+    },
+    {
+      "pearson": 0.4332137590633475,
+      "rho": 0.4303532883610207,
+      "rmse": 0.7589257673630229
+    },
+    {
+      "pearson": 0.40959695215602004,
+      "rho": 0.41289505759057965,
+      "rmse": 0.7894610380824983
+    }
+  ],
+  "id": "24a",
+  "nbytes": 2279,
+  "ncols": 203,
+  "peak_kib": 199528,
+  "resources": {
+    "cv_fit_predict": {
+      "cpu": 0.11833049500000015,
+      "wall": 0.11880300400002852
+    },
+    "dev_features": {
+      "cpu": 0.07245941600000005,
+      "wall": 0.07245397799999864
+    },
+    "fit": {
+      "cpu": 0.04745588199999995,
+      "wall": 0.04746134800006985
+    },
+    "predict": {
+      "cpu": 0.0010286710000000365,
+      "wall": 0.0010263030000032813
+    },
+    "train_features": {
+      "cpu": 0.5011068490000001,
+      "wall": 0.5019868060001045
+    }
+  },
+  "scalars": 256,
+  "spec": {
+    "alpha": 100,
+    "blocks": "g ramp patch5 word2 word3 gc_spline gc_tri:2200 gc_runs:500 entropy:700 simplex:1400 end_contrast:950 ramp_tensor:1200 sat_ramp:1250",
+    "fit": "pcr",
+    "idea": "Orthogonal principal-subspace ridge"
+  },
+  "started": "2026-12-29T03:37:54+00:00"
+}

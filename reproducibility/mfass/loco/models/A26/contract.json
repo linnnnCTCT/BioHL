@@ -1,0 +1,10 @@
+{
+  "fit_subset_n": 4616,
+  "groups_renumbered": 12,
+  "read_only_input": true,
+  "native_width": 319,
+  "fixed_width": 381,
+  "finite_both_views": true,
+  "direct_io_calls_flagged": 0,
+  "dev_access": false
+}

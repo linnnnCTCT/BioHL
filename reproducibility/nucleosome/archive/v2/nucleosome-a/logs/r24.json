@@ -1,0 +1,12 @@
+{
+  "agent_seconds": 782.8711183071136,
+  "best": "24c",
+  "best_S": 0.4547597844444278,
+  "finished": "2026-12-29T03:37:57+00:00",
+  "leader": "22a",
+  "leader_S": 0.45614780236152236,
+  "plan": "Can low-rank regression or empirical shrinkage protect against redundant interactions?",
+  "round": 24,
+  "round_wall": 4.098912351999957,
+  "stale": 5
+}

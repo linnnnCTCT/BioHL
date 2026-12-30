@@ -1,0 +1,105 @@
+{
+  "anonymous_dev_id_sha256": "4744da1a6b08670f9bcea7bf60187acd0c9e1d890362afc75a0f549ef0a7dedf",
+  "archive": {
+    "bytes": 372387,
+    "members": {
+      "DEVELOPMENT.md": "0f06529730e19ed0dc648c1c5ac40f199f09f124f3205980c85f6d279e356b67",
+      "SHA256SUMS": "0897cbd349e280741a79d4f3e68bd4c72fa17e1849178e66e87b75ae901442b1",
+      "dev.tsv": "3d67bccaa472b012a4244f7f488f8b776bc91718c9bac2995d7f5faad440e8e8",
+      "evaluate.py": "972dec2ad9384701b8d1c06d96ffacbbc679ec3270cbba9034593be109000c08"
+    },
+    "zip_sha256": "19026f1bc8b0c3caecb22bf3f32bc649706b38617b8d3a81b5eaefb79b135fc0"
+  },
+  "checked_files_sha256": {
+    "nucleosome/audit.py": "f343ba40833f5483c73ed34f0a8355df3736bde8fd7b29fb732b8b94b4707b04",
+    "nucleosome/data.py": "f94c4010db264670e87062047b6c7e47659b99dddf1e3c770990b75d98454296",
+    "nucleosome/results/leakage.json": "ce6937d9ea8cac6c7e8bd317b1834f02f34ad1331bc41d2c5fa9d566073a1fef",
+    "nucleosome/results/split.json": "c3def60fe2c5bfbf4c899947995a7a5aeeea79f809b63c45f101d33c90ea490f",
+    "v3/author/score.py": "80797ad6208e6d9f47f1616c4dbea09389e8c806aedee67c8f5abc6a694f3071",
+    "v4/evaluation/PROTOCOL.md": "2ca0d3aef3ff0cc1db784739f599370ca771bf641b6f8da902a3ce3f534666aa"
+  },
+  "dev_distinct_values": 333,
+  "dev_pairing": {
+    "collapsed_discordant": 0,
+    "collapsed_groups": 0,
+    "measured": 1849,
+    "soft_abs_max": 0.0
+  },
+  "diagnostics": {
+    "same_acgt_rc": {
+      "blocks": 141,
+      "outcome_ties": 0,
+      "pairs": 206,
+      "sequences": 336
+    },
+    "same_gc": {
+      "blocks": 181,
+      "outcome_ties": 275,
+      "pairs": 49566,
+      "sequences": 1845
+    }
+  },
+  "original_dev_uid_sha256": "65465b3d6268d0a04d9c163f54c5636aed82433748315b1dec1186405d3ae48b",
+  "partitions": {
+    "dev": {
+      "blocks": 181,
+      "largest_block": 74,
+      "n": 1849,
+      "n_by_chrom": {
+        "1": 201,
+        "7": 812,
+        "14": 836
+      },
+      "original_rows": 1849,
+      "sha256": "c717787cd844ec27b9eac035fdeddbd2dc76d94e572b1cd53d75de623d90aa86"
+    },
+    "test": {
+      "blocks": 231,
+      "largest_block": 44,
+      "n": 2407,
+      "n_by_chrom": {
+        "6": 235,
+        "8": 548,
+        "13": 845,
+        "16": 779
+      },
+      "original_rows": 2412,
+      "sha256": "76cf3efddd8d6eaab5e3a9e753654f1a09d1b13f9d21f5ea71c281f63102db51"
+    },
+    "train": {
+      "blocks": 621,
+      "largest_block": 604,
+      "n": 8347,
+      "n_by_chrom": {
+        "2": 810,
+        "3": 2344,
+        "4": 1236,
+        "5": 501,
+        "9": 374,
+        "10": 663,
+        "11": 601,
+        "12": 962,
+        "15": 856
+      },
+      "original_rows": 8385,
+      "sha256": "6cc40970ce44da2e90b2d2d6547b68f0ce3dd40e780e6b950af767be175b302c"
+    }
+  },
+  "protocol_commit": "30c35f0a24e54394c809ae068aab9c1c8f056854",
+  "rule_commit": "986f89de3d9ca42b3f851f198e1b3052d94e479f",
+  "source_files_and_sha256": {
+    "annot.gz": [
+      "samples/GSM355nnn/GSM355007/suppl/GSM355007_sequence_annotations.txt.gz",
+      "bee04f94321a42320c62feae646e230025ff15d040a43419d19aa944acead203"
+    ],
+    "family.gz": [
+      "series/GSE13nnn/GSE13622/soft/GSE13622_family.soft.gz",
+      "1a1f7b76a505fa7a1c5c4df37332f97d998baefbeac64915eead3f544dc98780"
+    ],
+    "seq.gz": [
+      "samples/GSM355nnn/GSM355007/suppl/GSM355007_SyntheticOligonucleotides_Sequencing.tab.gz",
+      "022d82f4998b573bc09cb32a3ff23f2ae7b3288bc928a60f7fcfaabdec3bc850"
+    ]
+  },
+  "uid_intersection": 0
+}

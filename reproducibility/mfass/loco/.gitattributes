@@ -1,0 +1,6 @@
+archive/** -text whitespace=cr-at-eol
+models/** -text whitespace=cr-at-eol
+results/*.csv -text
+provenance/*.csv -text
+# Exact original ends with a blank line.
+models/B30/BATCHES.md whitespace=cr-at-eol,-blank-at-eof

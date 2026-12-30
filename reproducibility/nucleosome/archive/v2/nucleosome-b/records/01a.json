@@ -1,0 +1,95 @@
+{
+  "began": "2026-12-29T03:29:03+00:00",
+  "cv": 0.35158773506648106,
+  "dev": 0.3816486609307545,
+  "elapsed_s": 243.94,
+  "evaluations": [
+    {
+      "chromosomes": [
+        3,
+        5
+      ],
+      "complexity": {
+        "features": 3,
+        "slopes": 3
+      },
+      "fit_cpu_s": 0.002506,
+      "fit_wall_s": 0.002503,
+      "model_bytes": 381,
+      "n": 2845,
+      "pearson": 0.34399560132835566,
+      "predict_cpu_s": 0.000411,
+      "predict_wall_s": 0.000405,
+      "rmse": 0.7895427230245585,
+      "spearman": 0.34033760381013045
+    },
+    {
+      "chromosomes": [
+        2,
+        4,
+        11
+      ],
+      "complexity": {
+        "features": 3,
+        "slopes": 3
+      },
+      "fit_cpu_s": 0.000675,
+      "fit_wall_s": 0.000673,
+      "model_bytes": 381,
+      "n": 2647,
+      "pearson": 0.3781646214088619,
+      "predict_cpu_s": 0.000262,
+      "predict_wall_s": 0.00026,
+      "rmse": 0.7801746329303708,
+      "spearman": 0.36443735436995406
+    },
+    {
+      "chromosomes": [
+        9,
+        10,
+        12,
+        15
+      ],
+      "complexity": {
+        "features": 3,
+        "slopes": 3
+      },
+      "fit_cpu_s": 0.000704,
+      "fit_wall_s": 0.000702,
+      "model_bytes": 381,
+      "n": 2855,
+      "pearson": 0.34380447370789224,
+      "predict_cpu_s": 0.000254,
+      "predict_wall_s": 0.000253,
+      "rmse": 0.8123840948729927,
+      "spearman": 0.34998824701935854
+    },
+    {
+      "chromosomes": [
+        1,
+        7,
+        14
+      ],
+      "complexity": {
+        "features": 3,
+        "slopes": 3
+      },
+      "fit_cpu_s": 0.001053,
+      "fit_wall_s": 0.00105,
+      "model_bytes": 381,
+      "n": 1849,
+      "pearson": 0.38797363074211144,
+      "predict_cpu_s": 0.000177,
+      "predict_wall_s": 0.000176,
+      "rmse": 0.7961796825354581,
+      "spearman": 0.3816486609307545
+    }
+  ],
+  "finished": "2026-12-29T03:29:03+00:00",
+  "hypothesis": "Piecewise GC response around 50 and 60 bases",
+  "id": "01a",
+  "program_sha256": "a26473c7b3d06794b05a6804077dd6548e43a08ce8a59408d147e5e21164b64d",
+  "rss_kib": 88520,
+  "score": 0.3616080436879055,
+  "source_bytes": 1312
+}

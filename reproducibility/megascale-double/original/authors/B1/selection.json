@@ -1,0 +1,18 @@
+{
+  "control": 0,
+  "fixed_dev_I_sha256": "fe92c573a917ef00d2944589bcecc71cba0424c5e906ae73e002c3035f18d1ca",
+  "fixed_dev_sha256": "11640f991d5e75aafaf3663148b86e979fae246d345d11d2622b406b91c83393",
+  "locked_utc": "2026-12-29T12:46:52.333524+00:00",
+  "new_candidates": 30,
+  "order": [
+    0.4779101515923477,
+    -0.25030499072830553,
+    0.8830013374112429,
+    30
+  ],
+  "rule": "min(I MAE, -I Spearman or inf, D2 MAE, index)",
+  "selected_predict_sha256": "de4c65a15b176c81774eac8e02e59d826e2bd8ac0dd4ffb8f75663323f3be15d",
+  "unique_prediction_files": 31,
+  "unique_programs": 31,
+  "winner": 30
+}

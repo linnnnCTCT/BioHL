@@ -1,0 +1,13 @@
+{
+  "protocol": "MFASS-LOCO-R1",
+  "track": "A",
+  "input_sha256": "bf9749829003142491bc1ce0bc7eaf301cd119305b774e4863321960ec03cf8d",
+  "seed": 261100241,
+  "rule": "maximum pooled DEV sklearn average_precision_score(pos_label=1) on mean of two directional scores, earliest exact tie",
+  "valid_count": 30,
+  "winner": 26,
+  "entry_sha256": "4f05a43c9ca3d3f4b85400a099177d0560ad607c4d57362d11da4a9c71c65550",
+  "dev_ap": 0.32355945931432056,
+  "pooled_f64le_sha256": "bdead5c29154d58efd56efed3cab9952a3a82247f3b5be9b5491c9aa9f13c111",
+  "ledger_sha256": "99f17dbe01be7318f865c08790959e7934b3427f31c8ab74e7b2c4b8b97beb6b"
+}

@@ -1,0 +1,20 @@
+{
+  "revision": "3c1a7d86988c4fd040e210496f940f56aae883cc",
+  "counts": {
+    "fit": 24979,
+    "dev": 1315,
+    "test": 1438
+  },
+  "labels": "FIT min/max normalization of dH and Tm; cast normalized values to float32; restore double precision; dG*=dH*(1-310.15/(273.15+Tm))",
+  "test_variance": {
+    "dh": 121.75381645997909,
+    "tm": 109.82675636453352,
+    "dg37": 1.0995323110511024
+  },
+  "source_sha256": {
+    "data/models/processed/arr_v1_adjusted_n=27732.csv": "7eaf5f5170010435cebf9c6f9f11cd2570b333f791fe9b102121aae9e61803f4",
+    "data/models/raw/combined_dataset.csv": "f4f5e9bba8c50e3656792921dca59b961a02bb294b0d3af4b49aa187a4a594c8",
+    "data/models/raw/data_split.json": "c925b008c311d7e2486fd82d0a0ef0a458f70d2108fe461710a2c13c904b54fd",
+    "data/models/raw/combined_data_split.json": "729d0cac3b8aa597edd69ee356cff9cfcb65a1388b01298be2dc78287d8e8319"
+  }
+}

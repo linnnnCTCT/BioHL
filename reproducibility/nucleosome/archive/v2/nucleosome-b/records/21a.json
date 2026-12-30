@@ -1,0 +1,103 @@
+{
+  "began": "2026-12-29T03:35:17+00:00",
+  "cv": 0.4161151936267074,
+  "dev": 0.4853108796384802,
+  "elapsed_s": 621.78,
+  "evaluations": [
+    {
+      "chromosomes": [
+        3,
+        5
+      ],
+      "complexity": {
+        "features": 79,
+        "kernel_axes": 41,
+        "landmarks": 300,
+        "slopes": 379
+      },
+      "fit_cpu_s": 0.556188,
+      "fit_wall_s": 0.556327,
+      "model_bytes": 2587024,
+      "n": 2845,
+      "pearson": 0.4150699636523619,
+      "predict_cpu_s": 0.216591,
+      "predict_wall_s": 0.216566,
+      "rmse": 0.7653192516268268,
+      "spearman": 0.402173814856588
+    },
+    {
+      "chromosomes": [
+        2,
+        4,
+        11
+      ],
+      "complexity": {
+        "features": 79,
+        "kernel_axes": 41,
+        "landmarks": 300,
+        "slopes": 379
+      },
+      "fit_cpu_s": 0.500816,
+      "fit_wall_s": 0.501302,
+      "model_bytes": 2650384,
+      "n": 2647,
+      "pearson": 0.4364363126630017,
+      "predict_cpu_s": 0.185009,
+      "predict_wall_s": 0.184996,
+      "rmse": 0.7577166569942949,
+      "spearman": 0.42684643250388454
+    },
+    {
+      "chromosomes": [
+        9,
+        10,
+        12,
+        15
+      ],
+      "complexity": {
+        "features": 79,
+        "kernel_axes": 41,
+        "landmarks": 300,
+        "slopes": 379
+      },
+      "fit_cpu_s": 0.491243,
+      "fit_wall_s": 0.491248,
+      "model_bytes": 2583824,
+      "n": 2855,
+      "pearson": 0.4123817827516999,
+      "predict_cpu_s": 0.207074,
+      "predict_wall_s": 0.207122,
+      "rmse": 0.7884693017754016,
+      "spearman": 0.4193253335196497
+    },
+    {
+      "chromosomes": [
+        1,
+        7,
+        14
+      ],
+      "complexity": {
+        "features": 79,
+        "kernel_axes": 41,
+        "landmarks": 300,
+        "slopes": 379
+      },
+      "fit_cpu_s": 0.784391,
+      "fit_wall_s": 0.784409,
+      "model_bytes": 3497424,
+      "n": 1849,
+      "pearson": 0.47977480800164934,
+      "predict_cpu_s": 0.125301,
+      "predict_wall_s": 0.125284,
+      "rmse": 0.7579940289664614,
+      "spearman": 0.4853108796384802
+    }
+  ],
+  "finished": "2026-12-29T03:35:21+00:00",
+  "hypothesis": "Shared and AA/TT-stratum-specific similarity experts",
+  "id": "21a",
+  "program_sha256": "7a29e00de4d10b26e256db7cb2a429fe10915e050d6ebcb03d52adc04c396bcc",
+  "rss_kib": 276272,
+  "score": 0.43918042229729837,
+  "source_bytes": 29556
+}

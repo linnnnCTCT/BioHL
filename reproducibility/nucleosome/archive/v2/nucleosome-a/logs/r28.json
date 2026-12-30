@@ -1,0 +1,12 @@
+{
+  "agent_seconds": 886.906462430954,
+  "best": "28c",
+  "best_S": 0.4565147538020885,
+  "finished": "2026-12-29T03:39:41+00:00",
+  "leader": "28c",
+  "leader_S": 0.4565147538020885,
+  "plan": "Do inverted matches carry information beyond chance pairing or long exact substrings?",
+  "round": 28,
+  "round_wall": 7.969345024000063,
+  "stale": 1
+}

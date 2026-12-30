@@ -1,0 +1,10 @@
+__pycache__/
+*.zip
+*.tsv
+*.gz
+*.pdf
+*.xlsx
+*.xml
+*.partial
+local/
+work/

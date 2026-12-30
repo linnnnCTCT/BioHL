@@ -1,0 +1,37 @@
+{
+  "access": [
+    "train",
+    "dev"
+  ],
+  "author": "B",
+  "candidate": "30b",
+  "candidate_fit_cpu_s": 161.145853,
+  "candidate_prediction_cpu_s": 49.078048,
+  "elapsed_to_last_proposal_s": 786.27,
+  "fits": 360,
+  "gap": 2.7355370426862535e-05,
+  "max_streak": 4,
+  "peak_worker_rss_kib": 442404,
+  "reason": "30 rounds and 90 distinct valid proposals",
+  "records_concat_sha256": "d3e2fc5d561eb5a2b1d7ad7956bd45d05ad3dde44e953f730022f42ea189fce4",
+  "reference": "ref",
+  "runner_up": "28a",
+  "score": 0.4433271763974806,
+  "sha256": {
+    "candidates.py": "1350b412e370e14a37e4a7d2040aab0bbe91a5e3c8315c0fae2a6618da89b6a9",
+    "decisions.jsonl": "ecb413a615cbf835e9e74a861c3186af226ea50f73637caf80cc076fe339bb88",
+    "fingerprint.json": "ee6c87c67f44bbeebc5692ad2d3a61a9a1281e7bc5dc55a6305c65a740a8a377",
+    "freeze.py": "a3cb21d6e08351948a35524ed4d093db3fb723cd98d59599dfd98f0537f653b0",
+    "ledger.csv": "e3d04f077a268f9d2163a2d956bde2d7b3d30841328306038437f39003f397d0",
+    "trajectory.csv": "c86e6bfbc857aa7e01da74610f00011cab9e069d3b3e006380299e75d4ae8c4b"
+  },
+  "spearman_deltas": [
+    0.06423508547205942,
+    0.06662597823987448,
+    0.07218618518748038,
+    0.07927261997303303
+  ],
+  "status": "frozen",
+  "task": "GSM355007 Yeast ES_ 150nt",
+  "valid_candidates": 90
+}

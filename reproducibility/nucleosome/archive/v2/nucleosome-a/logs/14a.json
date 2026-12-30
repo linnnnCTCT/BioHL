@@ -1,0 +1,74 @@
+{
+  "S": 0.44406910854562726,
+  "code": {
+    "PROTOCOL.md": "dd4f6fce2992658f4b1064de656fe971ce94f6dd0868a69d4bbe94852128871f",
+    "data-lock.json": "bcf5e94dbbb75b189b9ceb9e6292b1409635096e8d39cfc963f906405fe816e3",
+    "features.py": "79355277c728ace2944fda9211b7f206a48663752d1dae1e857b89d5db749851",
+    "learn.py": "fb03fdbace52db5fd69486c604d80dc8ace5525fd69ed6140bc61d347f47181d",
+    "metrics.py": "ce5a9ba6cdfc6a66be0a65918307de5a8ded41dbd04c686fc36281d2e41af3d8",
+    "rounds/r14.py": "454b086a75fa21e5bd6c5b084b6ed14f3200f327bf15dd6d9c9e833d51c74101",
+    "search.py": "1a73dbd8ed79f1aee3027c862e6afd655065342b10065b03b358cd62c406264d"
+  },
+  "cv": {
+    "pearson": 0.4165977748273187,
+    "rho": 0.4100772652151288,
+    "rmse": 0.772156062190685
+  },
+  "dev": {
+    "pearson": 0.47678488942011793,
+    "rho": 0.47806095187612574,
+    "rmse": 0.7595200654720267
+  },
+  "finished": "2026-12-29T03:34:19+00:00",
+  "folds": [
+    {
+      "pearson": 0.40746648520555906,
+      "rho": 0.3950839426517597,
+      "rmse": 0.7681095973719284
+    },
+    {
+      "pearson": 0.4314806870709158,
+      "rho": 0.42139207747569507,
+      "rmse": 0.7597754982310049
+    },
+    {
+      "pearson": 0.4108461522054813,
+      "rho": 0.41375577551793147,
+      "rmse": 0.788583090969122
+    }
+  ],
+  "id": "14a",
+  "nbytes": 1366,
+  "ncols": 148,
+  "peak_kib": 207868,
+  "resources": {
+    "cv_fit_predict": {
+      "cpu": 0.04254763500000003,
+      "wall": 0.04254512199997862
+    },
+    "dev_features": {
+      "cpu": 0.05955342799999985,
+      "wall": 0.059549835999973766
+    },
+    "fit": {
+      "cpu": 0.01753275200000015,
+      "wall": 0.017529333999959817
+    },
+    "predict": {
+      "cpu": 0.0001263289999999806,
+      "wall": 0.00012554499994621438
+    },
+    "train_features": {
+      "cpu": 0.442774942,
+      "wall": 0.44278535299997657
+    }
+  },
+  "scalars": 149,
+  "spec": {
+    "alpha": 100,
+    "blocks": "word2 word3 patch5 gc_spline gc_tri:2200 gc_runs:500 entropy:700 simplex:1400 ramp:160",
+    "fit": "ridge",
+    "idea": "Linear A\u2013T and C\u2013G gradients"
+  },
+  "started": "2026-12-29T03:34:18+00:00"
+}

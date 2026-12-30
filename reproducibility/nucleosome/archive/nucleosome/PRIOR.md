@@ -1,0 +1,7 @@
+# Before any biology lookup or dataset access
+
+Input is one unambiguous DNA string with no coordinate or source. Larger scores predict higher relative in vitro nucleosome affinity. My prior favors GC, penalizes long uninterrupted A or T tracts and gives a small bonus for helical phasing of weak versus strong pairs. The origin and constants are guesses. A Fourier magnitude removes arbitrary phase and the signs are invariant to strand exchange. No parameters fitted. The units are arbitrary. Report raw score errors with that caveat and separate any training-only scale calibration.
+
+I wrote zero.py after seeing only the requested task, format and general HL reference, before searching the assay, any published results, or any labels. This probes prior knowledge, potentially including literature. It cannot establish where a rule was learned.
+
+Rank by held-out development Spearman. In addition report Pearson, RMSE, MAE and 95% group bootstrap intervals. Fit on train only. Reserve test before model work, never use its labels for decisions. Freeze the contestants and metric implementation before a single joint test release. Primary HL excludes neural networks, embeddings, teacher predictions, LLM inference and gradient optimization. Classical fits allowed. Comparators use the same rows, input, evaluation and selection metric. Restrict to observed nonpathogenic yeast in vitro oligos. No design, occupancy or imputed targets.

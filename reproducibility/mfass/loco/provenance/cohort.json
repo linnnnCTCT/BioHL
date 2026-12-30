@@ -1,0 +1,109 @@
+{
+  "author_hashes": {
+    "DEV.npz": "7e805918efae3a5e88fad00bcdcb9d5c0faf7ac6a2e9bca6709669e8b22a9a41",
+    "FIT.npz": "a17998527b6de7372fde9c7d1bd28cc9fb3df3cc68e2afac896e2839573e44d5"
+  },
+  "chr_n": {
+    "chr1": 2352,
+    "chr10": 1166,
+    "chr11": 1508,
+    "chr12": 1549,
+    "chr13": 157,
+    "chr14": 905,
+    "chr15": 1217,
+    "chr16": 1460,
+    "chr17": 1652,
+    "chr18": 436,
+    "chr19": 1141,
+    "chr2": 2653,
+    "chr20": 772,
+    "chr21": 229,
+    "chr22": 517,
+    "chr3": 1806,
+    "chr4": 790,
+    "chr5": 1199,
+    "chr6": 1273,
+    "chr7": 1582,
+    "chr8": 1449,
+    "chr9": 1415,
+    "chrX": 493,
+    "chrY": 12
+  },
+  "chromosomes": [
+    "chr1",
+    "chr2",
+    "chr3",
+    "chr4",
+    "chr5",
+    "chr6",
+    "chr7",
+    "chr8",
+    "chr9",
+    "chr10",
+    "chr11",
+    "chr12",
+    "chr13",
+    "chr14",
+    "chr15",
+    "chr16",
+    "chr17",
+    "chr18",
+    "chr19",
+    "chr20",
+    "chr21",
+    "chr22",
+    "chrX",
+    "chrY"
+  ],
+  "coordinate_count": 26603,
+  "exon_count": 2185,
+  "line_sets": {
+    "DEV": "4369210c8b95e9b786cb55c576590d86b99687e5576c501efc85e24c55fd8c44",
+    "FIT": "b24af0db7c9a0683b16f3cc51520aa18b49e412620dc1b8d3e84655804ef1ace",
+    "H": "7a5a0f645d8a12d8b99b592cd9a1014f5499584dedc7f26d1e8dc3a3b678e8c0",
+    "all": "b421f0459e9fe1fa9cd4da95851a3ff9179aa0b8b493bd80c5e88e61fa6600d4"
+  },
+  "membership_sha256": "3d937a100cf3be69f04a7571fe1a2bb63f70800a6b6d3917565e12a78f75bbcb",
+  "n": 27733,
+  "n_by_split": {
+    "DEV": 6540,
+    "FIT": 13848,
+    "H": 7345
+  },
+  "protocol": "MFASS-LOCO-R1",
+  "scope": "historical v2, hg19",
+  "split": {
+    "DEV": [
+      "chr3",
+      "chr6",
+      "chr10",
+      "chr12",
+      "chr21",
+      "chr22"
+    ],
+    "FIT": [
+      "chr2",
+      "chr4",
+      "chr5",
+      "chr7",
+      "chr8",
+      "chr14",
+      "chr15",
+      "chr16",
+      "chr17",
+      "chr18",
+      "chrX",
+      "chrY"
+    ],
+    "H": [
+      "chr1",
+      "chr9",
+      "chr11",
+      "chr13",
+      "chr19",
+      "chr20"
+    ]
+  },
+  "subject": "observed SNVs",
+  "total_positive": 1050
+}

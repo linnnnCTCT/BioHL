@@ -1,0 +1,136 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1020" height="556" viewBox="0 0 1020 556">
+<title>Nucleosome B, adaptive selection history</title>
+<desc>Running leader on grouped cross-validation and development data, plus combined score. All proposals scored on the same reusable splits.</desc>
+<rect width="1020" height="556" fill="#ffffff"/>
+<g font-family="DejaVu Sans, sans-serif" fill="#142640">
+<text x="36" y="42" fill="#142640" text-anchor="start" font-size="25" font-weight="700">Nucleosome B   /   Search history</text>
+<text x="36" y="66" fill="#142640" text-anchor="start" font-size="14" font-weight="400">The lines follow the candidate with the highest combined score so far. Each dot is one proposal’s combined score.</text>
+<line x1="73" y1="455.0" x2="924" y2="455.0" stroke="#dee6ed" stroke-width="1.0"/>
+<text x="61" y="460.0" fill="#142640" text-anchor="end" font-size="13" font-weight="400">0.35</text>
+<line x1="73" y1="384.5" x2="924" y2="384.5" stroke="#dee6ed" stroke-width="1.0"/>
+<text x="61" y="389.5" fill="#142640" text-anchor="end" font-size="13" font-weight="400">0.38</text>
+<line x1="73" y1="314.0" x2="924" y2="314.0" stroke="#dee6ed" stroke-width="1.0"/>
+<text x="61" y="319.0" fill="#142640" text-anchor="end" font-size="13" font-weight="400">0.41</text>
+<line x1="73" y1="243.5" x2="924" y2="243.5" stroke="#dee6ed" stroke-width="1.0"/>
+<text x="61" y="248.5" fill="#142640" text-anchor="end" font-size="13" font-weight="400">0.44</text>
+<line x1="73" y1="173.0" x2="924" y2="173.0" stroke="#dee6ed" stroke-width="1.0"/>
+<text x="61" y="178.0" fill="#142640" text-anchor="end" font-size="13" font-weight="400">0.47</text>
+<line x1="73" y1="102.5" x2="924" y2="102.5" stroke="#dee6ed" stroke-width="1.0"/>
+<text x="61" y="107.5" fill="#142640" text-anchor="end" font-size="13" font-weight="400">0.50</text>
+<text x="76.0" y="480" fill="#142640" text-anchor="middle" font-size="13" font-weight="400">1</text>
+<text x="190.9" y="480" fill="#142640" text-anchor="middle" font-size="13" font-weight="400">5</text>
+<text x="334.5" y="480" fill="#142640" text-anchor="middle" font-size="13" font-weight="400">10</text>
+<text x="478.1" y="480" fill="#142640" text-anchor="middle" font-size="13" font-weight="400">15</text>
+<text x="621.8" y="480" fill="#142640" text-anchor="middle" font-size="13" font-weight="400">20</text>
+<text x="765.4" y="480" fill="#142640" text-anchor="middle" font-size="13" font-weight="400">25</text>
+<text x="909.0" y="480" fill="#142640" text-anchor="middle" font-size="13" font-weight="400">30</text>
+<text x="492" y="501" fill="#142640" text-anchor="middle" font-size="13" font-weight="400">Round</text>
+<circle cx="72.0" cy="427.7" r="3.2" fill="#abbccc"/>
+<circle cx="76.0" cy="319.9" r="3.2" fill="#abbccc"/>
+<circle cx="80.0" cy="362.1" r="3.2" fill="#abbccc"/>
+<circle cx="100.7" cy="361.8" r="3.2" fill="#abbccc"/>
+<circle cx="104.7" cy="344.1" r="3.2" fill="#abbccc"/>
+<circle cx="108.7" cy="293.2" r="3.2" fill="#abbccc"/>
+<circle cx="129.4" cy="292.4" r="3.2" fill="#abbccc"/>
+<circle cx="133.4" cy="294.8" r="3.2" fill="#abbccc"/>
+<circle cx="137.4" cy="294.9" r="3.2" fill="#abbccc"/>
+<circle cx="158.2" cy="287.0" r="3.2" fill="#abbccc"/>
+<circle cx="162.2" cy="290.0" r="3.2" fill="#abbccc"/>
+<circle cx="166.2" cy="295.3" r="3.2" fill="#abbccc"/>
+<circle cx="186.9" cy="284.8" r="3.2" fill="#abbccc"/>
+<circle cx="190.9" cy="307.1" r="3.2" fill="#abbccc"/>
+<circle cx="194.9" cy="284.1" r="3.2" fill="#abbccc"/>
+<circle cx="215.6" cy="289.2" r="3.2" fill="#abbccc"/>
+<circle cx="219.6" cy="285.6" r="3.2" fill="#abbccc"/>
+<circle cx="223.6" cy="272.1" r="3.2" fill="#abbccc"/>
+<circle cx="244.3" cy="269.7" r="3.2" fill="#abbccc"/>
+<circle cx="248.3" cy="270.0" r="3.2" fill="#abbccc"/>
+<circle cx="252.3" cy="270.7" r="3.2" fill="#abbccc"/>
+<circle cx="273.1" cy="270.5" r="3.2" fill="#abbccc"/>
+<circle cx="277.1" cy="265.6" r="3.2" fill="#abbccc"/>
+<circle cx="281.1" cy="262.5" r="3.2" fill="#abbccc"/>
+<circle cx="301.8" cy="263.2" r="3.2" fill="#abbccc"/>
+<circle cx="305.8" cy="270.8" r="3.2" fill="#abbccc"/>
+<circle cx="309.8" cy="276.2" r="3.2" fill="#abbccc"/>
+<circle cx="330.5" cy="268.6" r="3.2" fill="#abbccc"/>
+<circle cx="334.5" cy="263.4" r="3.2" fill="#abbccc"/>
+<circle cx="338.5" cy="269.6" r="3.2" fill="#abbccc"/>
+<circle cx="359.2" cy="258.7" r="3.2" fill="#abbccc"/>
+<circle cx="363.2" cy="256.5" r="3.2" fill="#abbccc"/>
+<circle cx="367.2" cy="259.8" r="3.2" fill="#abbccc"/>
+<circle cx="388.0" cy="251.2" r="3.2" fill="#abbccc"/>
+<circle cx="392.0" cy="251.9" r="3.2" fill="#abbccc"/>
+<circle cx="396.0" cy="257.6" r="3.2" fill="#abbccc"/>
+<circle cx="416.7" cy="251.8" r="3.2" fill="#abbccc"/>
+<circle cx="420.7" cy="253.2" r="3.2" fill="#abbccc"/>
+<circle cx="424.7" cy="252.1" r="3.2" fill="#abbccc"/>
+<circle cx="445.4" cy="251.7" r="3.2" fill="#abbccc"/>
+<circle cx="449.4" cy="249.8" r="3.2" fill="#abbccc"/>
+<circle cx="453.4" cy="253.3" r="3.2" fill="#abbccc"/>
+<circle cx="474.1" cy="254.1" r="3.2" fill="#abbccc"/>
+<circle cx="478.1" cy="252.7" r="3.2" fill="#abbccc"/>
+<circle cx="482.1" cy="249.0" r="3.2" fill="#abbccc"/>
+<circle cx="502.9" cy="353.5" r="3.2" fill="#abbccc"/>
+<circle cx="506.9" cy="273.8" r="3.2" fill="#abbccc"/>
+<circle cx="510.9" cy="279.0" r="3.2" fill="#abbccc"/>
+<circle cx="531.6" cy="250.8" r="3.2" fill="#abbccc"/>
+<circle cx="535.6" cy="246.7" r="3.2" fill="#abbccc"/>
+<circle cx="539.6" cy="245.8" r="3.2" fill="#abbccc"/>
+<circle cx="560.3" cy="244.6" r="3.2" fill="#abbccc"/>
+<circle cx="564.3" cy="245.0" r="3.2" fill="#abbccc"/>
+<circle cx="568.3" cy="242.3" r="3.2" fill="#abbccc"/>
+<circle cx="589.0" cy="242.7" r="3.2" fill="#abbccc"/>
+<circle cx="593.0" cy="241.7" r="3.2" fill="#abbccc"/>
+<circle cx="597.0" cy="243.1" r="3.2" fill="#abbccc"/>
+<circle cx="617.8" cy="252.6" r="3.2" fill="#abbccc"/>
+<circle cx="621.8" cy="247.4" r="3.2" fill="#abbccc"/>
+<circle cx="625.8" cy="245.2" r="3.2" fill="#abbccc"/>
+<circle cx="646.5" cy="245.4" r="3.2" fill="#abbccc"/>
+<circle cx="650.5" cy="244.1" r="3.2" fill="#abbccc"/>
+<circle cx="654.5" cy="245.5" r="3.2" fill="#abbccc"/>
+<circle cx="675.2" cy="238.6" r="3.2" fill="#abbccc"/>
+<circle cx="679.2" cy="239.0" r="3.2" fill="#abbccc"/>
+<circle cx="683.2" cy="240.7" r="3.2" fill="#abbccc"/>
+<circle cx="703.9" cy="239.0" r="3.2" fill="#abbccc"/>
+<circle cx="707.9" cy="239.5" r="3.2" fill="#abbccc"/>
+<circle cx="711.9" cy="243.0" r="3.2" fill="#abbccc"/>
+<circle cx="732.7" cy="238.7" r="3.2" fill="#abbccc"/>
+<circle cx="736.7" cy="239.1" r="3.2" fill="#abbccc"/>
+<circle cx="740.7" cy="238.2" r="3.2" fill="#abbccc"/>
+<circle cx="761.4" cy="238.7" r="3.2" fill="#abbccc"/>
+<circle cx="765.4" cy="242.8" r="3.2" fill="#abbccc"/>
+<circle cx="769.4" cy="241.3" r="3.2" fill="#abbccc"/>
+<circle cx="790.1" cy="236.5" r="3.2" fill="#abbccc"/>
+<circle cx="794.1" cy="238.7" r="3.2" fill="#abbccc"/>
+<circle cx="798.1" cy="237.8" r="3.2" fill="#abbccc"/>
+<circle cx="818.8" cy="236.4" r="3.2" fill="#abbccc"/>
+<circle cx="822.8" cy="242.4" r="3.2" fill="#abbccc"/>
+<circle cx="826.8" cy="239.0" r="3.2" fill="#abbccc"/>
+<circle cx="847.6" cy="235.7" r="3.2" fill="#abbccc"/>
+<circle cx="851.6" cy="237.9" r="3.2" fill="#abbccc"/>
+<circle cx="855.6" cy="237.3" r="3.2" fill="#abbccc"/>
+<circle cx="876.3" cy="240.2" r="3.2" fill="#abbccc"/>
+<circle cx="880.3" cy="237.5" r="3.2" fill="#abbccc"/>
+<circle cx="884.3" cy="242.2" r="3.2" fill="#abbccc"/>
+<circle cx="905.0" cy="235.8" r="3.2" fill="#abbccc"/>
+<circle cx="909.0" cy="235.7" r="3.2" fill="#abbccc"/>
+<circle cx="913.0" cy="258.0" r="3.2" fill="#abbccc"/>
+<line x1="78" y1="89" x2="102" y2="89" stroke="#06756c" stroke-width="3"/>
+<text x="112" y="94" fill="#06756c" text-anchor="start" font-size="14" font-weight="600">Dev Spearman</text>
+<polyline points="76.0,249.5 104.7,200.6 133.4,203.7 162.2,191.8 190.9,189.0 219.6,169.4 248.3,169.2 277.1,161.5 305.8,161.5 334.5,161.5 363.2,160.5 392.0,152.7 420.7,152.7 449.4,150.3 478.1,150.1 506.9,150.1 535.6,138.0 564.3,137.8 593.0,137.6 621.8,137.6 650.5,137.6 679.2,135.5 707.9,135.5 736.7,134.6 765.4,134.6 794.1,129.5 822.8,130.5 851.6,130.8 880.3,130.8 909.0,132.6" stroke="#06756c" fill="none" stroke-width="3" stroke-linejoin="round"/>
+<circle cx="909" cy="132.6" r="4.5" fill="#06756c"/>
+<text x="924" y="137.6" fill="#06756c" text-anchor="start" font-size="15" font-weight="700">0.4872</text>
+<line x1="336" y1="89" x2="360" y2="89" stroke="#6948ac" stroke-width="3"/>
+<text x="370" y="94" fill="#6948ac" text-anchor="start" font-size="14" font-weight="600">Combined score</text>
+<polyline points="76.0,319.9 104.7,293.2 133.4,292.4 162.2,287.0 190.9,284.1 219.6,272.1 248.3,269.7 277.1,262.5 305.8,262.5 334.5,262.5 363.2,256.5 392.0,251.2 420.7,251.2 449.4,249.8 478.1,249.0 506.9,249.0 535.6,245.8 564.3,242.3 593.0,241.7 621.8,241.7 650.5,241.7 679.2,238.6 707.9,238.6 736.7,238.2 765.4,238.2 794.1,236.5 822.8,236.4 851.6,235.7 880.3,235.7 909.0,235.7" stroke="#6948ac" fill="none" stroke-width="3" stroke-linejoin="round"/>
+<circle cx="909" cy="235.7" r="4.5" fill="#6948ac"/>
+<text x="924" y="240.7" fill="#6948ac" text-anchor="start" font-size="15" font-weight="700">0.4433</text>
+<line x1="600" y1="89" x2="624" y2="89" stroke="#a54716" stroke-width="3"/>
+<text x="634" y="94" fill="#a54716" text-anchor="start" font-size="14" font-weight="600">Mean grouped CV Spearman</text>
+<polyline points="76.0,355.1 104.7,339.5 133.4,336.8 162.2,334.6 190.9,331.6 219.6,323.5 248.3,320.0 277.1,313.0 305.8,313.0 334.5,313.0 363.2,304.5 392.0,300.5 420.7,300.5 449.4,299.5 478.1,298.5 506.9,298.5 535.6,299.8 564.3,294.6 593.0,293.7 621.8,293.7 650.5,293.7 679.2,290.1 707.9,290.1 736.7,290.0 765.4,290.0 794.1,289.9 822.8,289.3 851.6,288.2 880.3,288.2 909.0,287.2" stroke="#a54716" fill="none" stroke-width="3" stroke-linejoin="round"/>
+<circle cx="909" cy="287.2" r="4.5" fill="#a54716"/>
+<text x="924" y="292.2" fill="#a54716" text-anchor="start" font-size="15" font-weight="700">0.4214</text>
+<line x1="76" y1="403.8" x2="909" y2="403.8" stroke="#566777" stroke-width="1.5" stroke-dasharray="7 4"/>
+<text x="916" y="407.8" fill="#566777" text-anchor="start" font-size="13" font-weight="400">0.3718</text>
+<text x="36" y="534" fill="#415269" text-anchor="start" font-size="14" font-weight="400">Dashed line shows the fixed reference score. Both grouped CV and dev were reused during search.</text>
+</g></svg>

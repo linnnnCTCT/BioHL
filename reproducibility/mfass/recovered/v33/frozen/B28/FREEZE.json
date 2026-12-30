@@ -1,0 +1,251 @@
+{
+  "study": "V33",
+  "role": "B",
+  "candidate": "B28",
+  "version": "1.0.0",
+  "batch": 10,
+  "status": "author_frozen_pending_custodian_DEV",
+  "frozen_at_utc": "2026-12-30T11:04:57Z",
+  "preregistration": {
+    "registered_at_utc": "2026-12-30T11:04:19Z",
+    "library_file_id": "[private reference redacted]",
+    "archive_sha256": "045f07de2f7adf3d7efcc664a6f43b95ab6bf8563852c8b105c143ddfa697a9d",
+    "member": "B28.zh.md",
+    "member_sha256": "1b43871a887455e27fb42b885d66717fc1619118653f52abfb6cfd763231556f"
+  },
+  "parent": {
+    "version": "B25 v1.0.0",
+    "library_file_id": "[private reference redacted]",
+    "archive_sha256": "509384aef731a58bb42e0815555f8b2dfd337750b7b3caeed7347f1784280ece",
+    "predict_sha256": "1ef2dd21189c50d4bc8d8cc13ce36728f6679459620d611800265147ed819c68"
+  },
+  "common_prior": {
+    "version": "P00 v1.0.0",
+    "library_file_id": "[private reference redacted]",
+    "archive_sha256": "48d6a70c024c3da899f5e3112cf77c728fb3255213ca97fc2f8ac9d830d3bd43",
+    "predict_sha256": "c47ee2bb84ace0ec951922e13c03ccdbd763757ed9d128382af7785f64a27b2f"
+  },
+  "other_authorized_materials": {
+    "contract": "[private reference redacted]",
+    "role_B": "[private reference redacted]",
+    "P00_DEV_AP_B": "[private reference redacted]"
+  },
+  "latest_feedback": {
+    "library_file_id": "[private reference redacted]",
+    "sha256": "79d490da73d608bd277b3aa7cb11ff5a4e4a5ae7176b23ed5bf333d8b86e19da"
+  },
+  "feedback_before_freeze": [
+    {
+      "source": "custodian",
+      "candidate": "P00",
+      "split": "DEV",
+      "AP": "0.3556181866852012"
+    },
+    {
+      "source": "custodian",
+      "candidate": "B01",
+      "split": "DEV",
+      "AP": "0.3636377692557947"
+    },
+    {
+      "source": "custodian",
+      "candidate": "B02",
+      "split": "DEV",
+      "AP": "0.35849382435188154"
+    },
+    {
+      "source": "custodian",
+      "candidate": "B03",
+      "split": "DEV",
+      "AP": "0.3557472820171029"
+    },
+    {
+      "source": "custodian",
+      "candidate": "B04",
+      "split": "DEV",
+      "AP": "0.3612457350262339"
+    },
+    {
+      "source": "custodian",
+      "candidate": "B05",
+      "split": "DEV",
+      "AP": "0.3637481078862661"
+    },
+    {
+      "source": "custodian",
+      "candidate": "B06",
+      "split": "DEV",
+      "AP": "0.33253041668089695"
+    },
+    {
+      "source": "custodian",
+      "candidate": "B07",
+      "split": "DEV",
+      "AP": "0.34016205122516413"
+    },
+    {
+      "source": "custodian",
+      "candidate": "B08",
+      "split": "DEV",
+      "AP": "0.35651132408951786"
+    },
+    {
+      "source": "custodian",
+      "candidate": "B09",
+      "split": "DEV",
+      "AP": "0.3649563425508098"
+    },
+    {
+      "source": "custodian",
+      "candidate": "B10",
+      "split": "DEV",
+      "AP": "0.3612514327574802"
+    },
+    {
+      "source": "custodian",
+      "candidate": "B11",
+      "split": "DEV",
+      "AP": "0.36423204919137364"
+    },
+    {
+      "source": "custodian",
+      "candidate": "B12",
+      "split": "DEV",
+      "AP": "0.3729525554403889"
+    },
+    {
+      "source": "custodian",
+      "candidate": "B13",
+      "split": "DEV",
+      "AP": "0.37310137966331386"
+    },
+    {
+      "source": "custodian",
+      "candidate": "B14",
+      "split": "DEV",
+      "AP": "0.3641686045196773"
+    },
+    {
+      "source": "custodian",
+      "candidate": "B15",
+      "split": "DEV",
+      "AP": "0.3716554268149936"
+    },
+    {
+      "source": "custodian",
+      "candidate": "B16",
+      "split": "DEV",
+      "AP": "0.37250862011602426"
+    },
+    {
+      "source": "custodian",
+      "candidate": "B17",
+      "split": "DEV",
+      "AP": "0.37114558355719895"
+    },
+    {
+      "source": "custodian",
+      "candidate": "B18",
+      "split": "DEV",
+      "AP": "0.3741141488956177"
+    },
+    {
+      "source": "custodian",
+      "candidate": "B19",
+      "split": "DEV",
+      "AP": "0.3750068841722971"
+    },
+    {
+      "source": "custodian",
+      "candidate": "B20",
+      "split": "DEV",
+      "AP": "0.37436644499933186"
+    },
+    {
+      "source": "custodian",
+      "candidate": "B21",
+      "split": "DEV",
+      "AP": "0.3745823657658265"
+    },
+    {
+      "source": "custodian",
+      "candidate": "B22",
+      "split": "DEV",
+      "AP": "0.3709125431318359"
+    },
+    {
+      "source": "custodian",
+      "candidate": "B23",
+      "split": "DEV",
+      "AP": "0.37542151062734824"
+    },
+    {
+      "source": "custodian",
+      "candidate": "B24",
+      "split": "DEV",
+      "AP": "0.37885081154931577"
+    },
+    {
+      "source": "custodian",
+      "candidate": "B25",
+      "split": "DEV",
+      "AP": "0.3796687352116132"
+    },
+    {
+      "source": "custodian",
+      "candidate": "B26",
+      "split": "DEV",
+      "AP": "0.37893619364619757"
+    },
+    {
+      "source": "custodian",
+      "candidate": "B27",
+      "split": "DEV",
+      "AP": "0.37547056883174246"
+    }
+  ],
+  "hypothesis": "天然受体未变化的上游区应如何表示",
+  "single_change": "只改变受体邻接触减弱时未变化上游区的缓冲依据，采用原有连续嘧啶支持计算易感函数输入。天然接触分差及上游区自身变化的计算不改动。",
+  "ablation": "B25",
+  "criterion": "DEV AP > 0.3796687352116132",
+  "entry_point": "python predict.py --input INPUT.tsv --output PRED.tsv",
+  "runtime": "CPython 3.12.14, standard library only",
+  "static_parameters": "predict.py",
+  "training_data": [],
+  "observations_seen": 0,
+  "individual_labels_seen": 0,
+  "fitting_or_search": false,
+  "synthetic_tests": false,
+  "row_level_execution": false,
+  "checks": [
+    "parent archive SHA-256",
+    "DEV feedback digest",
+    "source diff and AST inspection",
+    "CPython compile",
+    "CLI --help",
+    "preregistration byte comparison"
+  ],
+  "payload": [
+    {
+      "name": "PREREG.zh.md",
+      "bytes": 2880,
+      "sha256": "1b43871a887455e27fb42b885d66717fc1619118653f52abfb6cfd763231556f"
+    },
+    {
+      "name": "README.zh.md",
+      "bytes": 2609,
+      "sha256": "ef3dcf8550dbe0fa3ad3a27cf9325d672379e32ac692d9fa03f988fd135dea2c"
+    },
+    {
+      "name": "predict.py",
+      "bytes": 11366,
+      "sha256": "ab02fe4cd01b33a7986c3dacf3e5f5efc516810983747ab6f7c4d77c2072a3d7"
+    },
+    {
+      "name": "requirements.txt",
+      "bytes": 85,
+      "sha256": "0273b0cd2678878ac4e9546c12845ab3aadfdb01775f5e1e5d63c22d10101a24"
+    }
+  ],
+  "integrity": "SHA256SUMS covers payload and FREEZE.json. Archive checksum is external."
+}

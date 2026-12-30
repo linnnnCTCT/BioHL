@@ -1,0 +1,137 @@
+{
+  "artifacts": {
+    "evidence/HL-Q3-V14-report.md": {
+      "basis": "final audit package",
+      "bytes": 11677,
+      "sha256": "ec52480dcd63d15a027014b8c3b53d872aafc6b70e2304178d3efa1f42bb0c76",
+      "source": "V14-report.md"
+    },
+    "evidence/REPORT.md": {
+      "basis": "pre-dispatch audit package",
+      "bytes": 10468,
+      "sha256": "6d3e25277632ae687199336f8b8b0fc696f63a37f003b97147994a31948312be",
+      "source": "REPORT.md"
+    },
+    "original/PREREG.md": {
+      "basis": "pre-dispatch audit package",
+      "bytes": 9103,
+      "sha256": "2a96d8811769ed869a051176c2f59b5b6fbc8ef8e5c7dc31ed4b30298ad5b538",
+      "source": "PREREG.md"
+    },
+    "original/audit.py": {
+      "basis": "release.json / source_commitments",
+      "bytes": 2755,
+      "sha256": "5538191a114b0cf212b52fc806e1baf6c408735dfc70984b3ba18d4ed79afedc",
+      "source": "audit.py"
+    },
+    "original/background.py": {
+      "basis": "release.json / source_commitments",
+      "bytes": 1787,
+      "sha256": "fab0720d1f5db7288f4e0d615ee315368666ad935497dcbb1b20734ba086eeaf",
+      "source": "background.py"
+    },
+    "original/baselines.py": {
+      "basis": "release.json / source_commitments",
+      "bytes": 6678,
+      "sha256": "0bce5c5e73361422c1b9aeffa66ebb0a1a363bcb51ea81c20cc974d734aa7031",
+      "source": "baselines.py"
+    },
+    "original/collect.py": {
+      "basis": "release.json / source_commitments",
+      "bytes": 4469,
+      "sha256": "11418bfc30dc09b56a12ef79b8ea7c343b1eae7b8053467e88f40e7e50c2d4b2",
+      "source": "collect.py"
+    },
+    "original/custody.py": {
+      "basis": "release.json / source_commitments",
+      "bytes": 9201,
+      "sha256": "08c2011920f5d0ce7254de8c6f511ba065b3c2f63163e58d7f234772a7c19390",
+      "source": "custody.py"
+    },
+    "original/freeze.py": {
+      "basis": "release.json / source_commitments",
+      "bytes": 5802,
+      "sha256": "0bddacb9308464bd88fbdf15c9671dd3c1b20583af714b509f7670fb53584d20",
+      "source": "freeze.py"
+    },
+    "original/gold.py": {
+      "basis": "release.json / source_commitments",
+      "bytes": 3826,
+      "sha256": "f8cbf6f6211c7a4dce0161c4a5ed14dba44c0c97ffba9fea9c1dc7390fc4f664",
+      "source": "gold.py"
+    },
+    "original/groups.py": {
+      "basis": "release.json / source_commitments",
+      "bytes": 3872,
+      "sha256": "4ab5cb81acd37c68a90ce5b7a4ba47f2828021000cf5c7de07c8a81682b99f7f",
+      "source": "groups.py"
+    },
+    "original/inspect_native.py": {
+      "basis": "release.json / source_commitments",
+      "bytes": 5286,
+      "sha256": "3c894f9dff44d633dba26b26f6928759747d93749f73d74b937f6308fee329e5",
+      "source": "inspect_native.py"
+    },
+    "original/metadata.py": {
+      "basis": "release.json / source_commitments",
+      "bytes": 2853,
+      "sha256": "f2adacd50c910b51ba4918878999af1607b4d44accb814048310e4401bb744f8",
+      "source": "metadata.py"
+    },
+    "original/plants.py": {
+      "basis": "release.json / source_commitments",
+      "bytes": 1326,
+      "sha256": "ab47b6745905e5eb744095995227cc4a74473a160fb86e1e5be07cf0af0a1218",
+      "source": "plants.py"
+    },
+    "original/score.py": {
+      "basis": "release.json / source_commitments",
+      "bytes": 4418,
+      "sha256": "48fd0db30643a69cdd8116cff70cb6d9846527cd9bf4aa8e1755958603a6e264",
+      "source": "score.py"
+    },
+    "original/separate.py": {
+      "basis": "release.json / source_commitments",
+      "bytes": 426,
+      "sha256": "7a92d08e9671153222530148a8837a433485221e64cd491ff42c5b915a801c39",
+      "source": "separate.py"
+    },
+    "original/worker.py": {
+      "basis": "release.json / source_commitments",
+      "bytes": 3578,
+      "sha256": "b4851adf013725488b9470d38aacd82adaec8bbea668353e0d5c9130dcd389f2",
+      "source": "worker.py"
+    },
+    "prompts/D-brief.md": {
+      "basis": "HL-Q3-20261230-D.zip sha256 cd4f6b1c83ab5d0e87d9ddb6f68ab649c1839d88d7f46c8afe3421b2cc5a6d4c",
+      "bytes": 2067,
+      "sha256": "861ba04dda5c44655bb4a0244b64dd58231f823aa202a77c411d979bdc62669d",
+      "source": "D-brief.md"
+    },
+    "prompts/E-brief.md": {
+      "basis": "HL-Q3-20261230-E.zip sha256 2622ab89ee8122aa6efd704ba26e9471d94afc2194d37985a3342573de20158b",
+      "bytes": 3935,
+      "sha256": "53b851937c99237b00f3173b2296ec100968eb7b1b324715b94e24c3af4178f5",
+      "source": "E-brief.md"
+    },
+    "prompts/E-private.md": {
+      "basis": "HL-Q3-20261230-E-private-v14.zip sha256 88e2f9ea34607df418fcfa5ffa5887dfeb517ed504ffdbfcc5db07cf9b7d06ec",
+      "bytes": 2927,
+      "sha256": "ab8e51bc4bff59a723c5869c3f7617ae005e6d98fc36b1a61c94c92684665fc7",
+      "source": "E-private.md"
+    },
+    "prompts/handoff.md": {
+      "basis": "pre-dispatch audit package",
+      "bytes": 4463,
+      "sha256": "53145ff5f564e465880a42676e7a1c861b61a688c159524d66f71d35d1255c74",
+      "source": "handoff.md"
+    },
+    "weights/train-weights.npz": {
+      "basis": "baseline-lock.json / model",
+      "bytes": 341146,
+      "sha256": "b2975f8fd029261fbac12a56d107b833507ba31fff34c350bbe57258f8a2d06c",
+      "source": "train-weights.npz"
+    }
+  },
+  "local_custody_commit": "4eacc3ade144a343b6c193a606932bf04abd0ec7"
+}

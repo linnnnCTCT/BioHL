@@ -1,0 +1,65 @@
+{
+  "assets": {
+    "motifPMC.xml": [
+      "https://pmc-oa-opendata.s3.amazonaws.com/PMC2943623.1/PMC2943623.1.xml",
+      "cde984f6b7bd028548e152b7c56f06ff718664b1fa7f65efb012ffe3346d6256"
+    ],
+    "npesupp.zip": [
+      "https://pmc-oa-opendata.s3.amazonaws.com/PMC12412783.1/gkaf822_supplemental_files.zip",
+      "44f8bcc2034a1c451131ed3945d7b687ded89472c1b43a647586a3051b818491"
+    ],
+    "schnepf.xlsx": [
+      "https://ars.els-cdn.com/content/image/1-s2.0-S2589004220300079-mmc2.xlsx",
+      "d5f60af56b64019b792735c6b259b16152433402c7526b7a80c1f72daec90be2"
+    ]
+  },
+  "chen_pdf_sha256": "c9f8b4be5a8b254e0546f37db480b853461b1823c7157a6302b5faab9e32bc69",
+  "exploratory": {
+    "Chen": {
+      "cross_new_sources": 0,
+      "eligible": 7,
+      "excluded": 0,
+      "groups": 7,
+      "input_sha256": "8abb73192278ebc0c2abab23cd77b515e0843afc2a232f7cd555e771c93100b0",
+      "kept": 7,
+      "overlap": {
+        "Kaplan": {
+          "edit_le15": 0,
+          "shared40": 0
+        },
+        "Schnepf": {
+          "edit_le15": 0,
+          "shared40": 0
+        }
+      },
+      "windows": 707
+    },
+    "Takasuka": {
+      "cross_new_sources": 0,
+      "eligible": 16,
+      "excluded": 3,
+      "groups": 4,
+      "input_sha256": "9beed5931570f2b6a7f04cc215e1768135187bcab8a5cac55a2aa1a485e54ee5",
+      "kept": 13,
+      "overlap": {
+        "Kaplan": {
+          "edit_le15": 3,
+          "shared40": 0
+        },
+        "Schnepf": {
+          "edit_le15": 0,
+          "shared40": 0
+        }
+      },
+      "windows": 260
+    }
+  },
+  "kaplan_rows": 26620,
+  "schnepf": {
+    "checked": 47,
+    "input_sha256": "471da3ff2075661779e9e1a367d4d8cc0f7a27228a87b61851a00dd351e972a8",
+    "native_147": 37,
+    "native_147_edit_le15_to_kaplan": 0,
+    "shared40_with_kaplan": 0
+  }
+}

@@ -1,0 +1,103 @@
+{
+  "began": "2026-12-29T03:32:57+00:00",
+  "cv": 0.4161634320281337,
+  "dev": 0.47967273719955816,
+  "elapsed_s": 482.53,
+  "evaluations": [
+    {
+      "chromosomes": [
+        3,
+        5
+      ],
+      "complexity": {
+        "features": 69,
+        "kernel_axes": 40,
+        "landmarks": 300,
+        "slopes": 369
+      },
+      "fit_cpu_s": 0.589072,
+      "fit_wall_s": 0.589198,
+      "model_bytes": 823589,
+      "n": 2845,
+      "pearson": 0.41164347738825896,
+      "predict_cpu_s": 0.297464,
+      "predict_wall_s": 0.303451,
+      "rmse": 0.766694648717786,
+      "spearman": 0.40105747281488807
+    },
+    {
+      "chromosomes": [
+        2,
+        4,
+        11
+      ],
+      "complexity": {
+        "features": 69,
+        "kernel_axes": 40,
+        "landmarks": 300,
+        "slopes": 369
+      },
+      "fit_cpu_s": 0.636543,
+      "fit_wall_s": 0.64857,
+      "model_bytes": 823589,
+      "n": 2647,
+      "pearson": 0.4395122951783673,
+      "predict_cpu_s": 0.235219,
+      "predict_wall_s": 0.235493,
+      "rmse": 0.7565377811975589,
+      "spearman": 0.43112161254042874
+    },
+    {
+      "chromosomes": [
+        9,
+        10,
+        12,
+        15
+      ],
+      "complexity": {
+        "features": 69,
+        "kernel_axes": 40,
+        "landmarks": 300,
+        "slopes": 369
+      },
+      "fit_cpu_s": 0.566026,
+      "fit_wall_s": 0.568132,
+      "model_bytes": 823589,
+      "n": 2855,
+      "pearson": 0.4081882424114373,
+      "predict_cpu_s": 0.276152,
+      "predict_wall_s": 0.276279,
+      "rmse": 0.7902019549685777,
+      "spearman": 0.4163112107290843
+    },
+    {
+      "chromosomes": [
+        1,
+        7,
+        14
+      ],
+      "complexity": {
+        "features": 69,
+        "kernel_axes": 40,
+        "landmarks": 300,
+        "slopes": 369
+      },
+      "fit_cpu_s": 0.838603,
+      "fit_wall_s": 0.839158,
+      "model_bytes": 823589,
+      "n": 1849,
+      "pearson": 0.47334987619536323,
+      "predict_cpu_s": 0.148992,
+      "predict_wall_s": 0.149074,
+      "rmse": 0.7608521102083672,
+      "spearman": 0.47967273719955816
+    }
+  ],
+  "finished": "2026-12-29T03:33:02+00:00",
+  "hypothesis": "Inverted-word matches and directional excess",
+  "id": "14b",
+  "program_sha256": "029e74f7e07a115a5641c5b43d46360c3fde12f028cdc57d56aad76af3b99731",
+  "rss_kib": 436608,
+  "score": 0.43733320041860857,
+  "source_bytes": 20145
+}

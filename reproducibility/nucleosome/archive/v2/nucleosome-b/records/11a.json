@@ -1,0 +1,99 @@
+{
+  "began": "2026-12-29T03:31:57+00:00",
+  "cv": 0.4112292982481062,
+  "dev": 0.4781009474936337,
+  "elapsed_s": 420.53,
+  "evaluations": [
+    {
+      "chromosomes": [
+        3,
+        5
+      ],
+      "complexity": {
+        "features": 40,
+        "landmarks": 300,
+        "slopes": 340
+      },
+      "fit_cpu_s": 0.262326,
+      "fit_wall_s": 0.262396,
+      "model_bytes": 822573,
+      "n": 2845,
+      "pearson": 0.40467471014478085,
+      "predict_cpu_s": 0.133783,
+      "predict_wall_s": 0.133757,
+      "rmse": 0.7691308018001057,
+      "spearman": 0.3941577891463818
+    },
+    {
+      "chromosomes": [
+        2,
+        4,
+        11
+      ],
+      "complexity": {
+        "features": 40,
+        "landmarks": 300,
+        "slopes": 340
+      },
+      "fit_cpu_s": 0.228802,
+      "fit_wall_s": 0.228818,
+      "model_bytes": 822573,
+      "n": 2647,
+      "pearson": 0.43495833639488835,
+      "predict_cpu_s": 0.089086,
+      "predict_wall_s": 0.089065,
+      "rmse": 0.7584469683011754,
+      "spearman": 0.42780429997745845
+    },
+    {
+      "chromosomes": [
+        9,
+        10,
+        12,
+        15
+      ],
+      "complexity": {
+        "features": 40,
+        "landmarks": 300,
+        "slopes": 340
+      },
+      "fit_cpu_s": 0.220598,
+      "fit_wall_s": 0.221317,
+      "model_bytes": 822573,
+      "n": 2855,
+      "pearson": 0.40287808925210594,
+      "predict_cpu_s": 0.097679,
+      "predict_wall_s": 0.097658,
+      "rmse": 0.7920711130909555,
+      "spearman": 0.4117258056204785
+    },
+    {
+      "chromosomes": [
+        1,
+        7,
+        14
+      ],
+      "complexity": {
+        "features": 40,
+        "landmarks": 300,
+        "slopes": 340
+      },
+      "fit_cpu_s": 0.334976,
+      "fit_wall_s": 0.334959,
+      "model_bytes": 822573,
+      "n": 1849,
+      "pearson": 0.4713062505519414,
+      "predict_cpu_s": 0.060667,
+      "predict_wall_s": 0.060651,
+      "rmse": 0.7620434549276873,
+      "spearman": 0.4781009474936337
+    }
+  ],
+  "finished": "2026-12-29T03:32:00+00:00",
+  "hypothesis": "Gaussian landmark residual in compact descriptor space",
+  "id": "11a",
+  "program_sha256": "034bab7231e3640a004dd93afb10a29aac5579ed44956a94590596703bdeff67",
+  "rss_kib": 245952,
+  "score": 0.43351984799661536,
+  "source_bytes": 15680
+}

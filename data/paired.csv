@@ -1,0 +1,69 @@
+panel,metric,left,right,delta,lo95,hi95,resampling_unit,source
+array_melt_test,dG37_MAE,Ridge regression,Initial open-ended rule,-1.2627622668541063,-1.3052549184634126,-1.2190104525134338,variant_within_category,array_intervals
+array_melt_test,dG37_MAE,Ridge regression,Revised energy rule,-0.5209809816188414,-0.5478907830407278,-0.493586623486226,variant_within_category,array_intervals
+array_melt_test,dG37_MAE,Initial open-ended rule,Initial energy rule,0.46421496278904895,0.43057870920773955,0.4966615713131573,variant_within_category,array_intervals
+array_melt_test,dG37_MAE,Revised energy rule,Initial energy rule,-0.27756632244621593,-0.30326503873412847,-0.25213551285705055,variant_within_category,array_intervals
+array_melt_energy,dG37_MAE,Stem context model,Rich refit,-0.10968,-0.12923,-0.09176,ordered_scaffold,energy_intervals
+array_melt_energy,dG37_MAE,Stem asymmetry model,Rich refit,-0.07307,-0.08867,-0.05850,ordered_scaffold,energy_intervals
+array_melt_energy,dG37_MAE,Stem context model,Stem asymmetry model,-0.03660,-0.04612,-0.02756,ordered_scaffold,energy_intervals
+mfass_test,AP,Fitted splice classifier,AlphaGenome 1,-0.0976783550993939,-0.1435363848877378,-0.0527888876488773,connected_group,splice_test
+megascale_single,median_protein_spearman,Fitted sequence predictor,Initial sequence predictor,0.16403,0.05559,0.21472,official_cluster,single_intervals
+megascale_single,median_protein_spearman,Fitted sequence predictor,Mean by substitution,0.08637,0.00917,0.14465,official_cluster,single_intervals
+megascale_single,median_protein_spearman,Fitted sequence predictor,Sequence-only trees,0.05767,-0.01256,0.08751,official_cluster,single_intervals
+megascale_single,median_protein_spearman,Fitted sequence predictor,MLP,0.15765,0.07787,0.19263,official_cluster,single_intervals
+megascale_single,median_protein_spearman,Fitted sequence predictor,CNN,0.17324,0.09509,0.20421,official_cluster,single_intervals
+megascale_single,median_protein_spearman,Stability rules,Initial stability rules,0.02927,0.00177,0.09116,official_cluster,single_intervals
+megascale_single,median_protein_spearman,Stability rules,Mean by substitution,-0.03018,-0.05586,0.01049,official_cluster,single_intervals
+megascale_single,median_protein_spearman,Stability rules,Sequence-only trees,-0.05888,-0.10416,-0.01365,official_cluster,single_intervals
+megascale_single,median_protein_spearman,Stability rules,MLP,0.04110,-0.02162,0.10190,official_cluster,single_intervals
+megascale_single,median_protein_spearman,Stability rules,CNN,0.05669,-0.02055,0.11033,official_cluster,single_intervals
+megascale_single,median_protein_spearman,Stability rules with subgroup feedback,Initial subgroup rules,0.03714,-0.02386,0.06701,official_cluster,single_intervals
+megascale_single,median_protein_spearman,Stability rules with subgroup feedback,Mean by substitution,-0.02384,-0.06599,0.02109,official_cluster,single_intervals
+megascale_single,median_protein_spearman,Stability rules with subgroup feedback,Sequence-only trees,-0.05255,-0.11714,0.00418,official_cluster,single_intervals
+megascale_single,median_protein_spearman,Stability rules with subgroup feedback,MLP,0.04743,-0.04427,0.11522,official_cluster,single_intervals
+megascale_single,median_protein_spearman,Stability rules with subgroup feedback,CNN,0.06302,-0.00906,0.12330,official_cluster,single_intervals
+megascale_single,pooled_MAE,Fitted sequence predictor,Initial sequence predictor,-0.14027,-0.18767,-0.09521,official_cluster,single_intervals
+megascale_single,pooled_MAE,Fitted sequence predictor,Mean by substitution,-0.03662,-0.05408,-0.01611,official_cluster,single_intervals
+megascale_single,pooled_MAE,Fitted sequence predictor,Sequence-only trees,-0.00191,-0.03209,0.03240,official_cluster,single_intervals
+megascale_single,pooled_MAE,Fitted sequence predictor,MLP,-0.07623,-0.13730,-0.00922,official_cluster,single_intervals
+megascale_single,pooled_MAE,Fitted sequence predictor,CNN,-0.09291,-0.13714,-0.04478,official_cluster,single_intervals
+megascale_single,pooled_MAE,Stability rules,Initial stability rules,-0.17037,-0.23098,-0.11580,official_cluster,single_intervals
+megascale_single,pooled_MAE,Stability rules,Mean by substitution,0.03177,0.00077,0.06752,official_cluster,single_intervals
+megascale_single,pooled_MAE,Stability rules,Sequence-only trees,0.06648,0.01884,0.11366,official_cluster,single_intervals
+megascale_single,pooled_MAE,Stability rules,MLP,-0.00784,-0.07458,0.06102,official_cluster,single_intervals
+megascale_single,pooled_MAE,Stability rules,CNN,-0.02452,-0.07565,0.02819,official_cluster,single_intervals
+megascale_single,pooled_MAE,Stability rules with subgroup feedback,Initial subgroup rules,-0.12803,-0.18470,-0.07541,official_cluster,single_intervals
+megascale_single,pooled_MAE,Stability rules with subgroup feedback,Mean by substitution,-0.01247,-0.02678,0.00419,official_cluster,single_intervals
+megascale_single,pooled_MAE,Stability rules with subgroup feedback,Sequence-only trees,0.02224,-0.00799,0.05253,official_cluster,single_intervals
+megascale_single,pooled_MAE,Stability rules with subgroup feedback,MLP,-0.05208,-0.11029,0.01251,official_cluster,single_intervals
+megascale_single,pooled_MAE,Stability rules with subgroup feedback,CNN,-0.06877,-0.11164,-0.01811,official_cluster,single_intervals
+megascale_double,interaction_MAE,Fitted interaction model,Initial interaction predictor,-0.102078440602,-0.128520650709,-0.0742126537773,reference_protein,double_intervals
+megascale_double,interaction_MAE,Competition rules,Initial interaction rules,-0.17923346853,-0.213140807129,-0.142918212192,reference_protein,double_intervals
+megascale_double,interaction_MAE,Fitted interaction model,Competition rules,-0.0027417610268,-0.0345306892947,0.0276010637386,reference_protein,double_intervals
+megascale_double,interaction_MAE,Initial interaction predictor,Initial interaction rules,-0.079896788955,-0.113213994892,-0.0508932226356,reference_protein,double_intervals
+megascale_double,interaction_MAE,Initial interaction predictor,Training median,0.194568649138,0.118843069858,0.270987141911,reference_protein,double_intervals
+megascale_double,interaction_MAE,Fitted interaction model,Training median,0.0924902085354,0.0393271542383,0.146800478642,reference_protein,double_intervals
+megascale_double,interaction_MAE,Fitted interaction model,Calibrated fitted predictor sum,0.119176647849,0.0509457280682,0.189723248756,reference_protein,double_intervals
+megascale_double,interaction_MAE,Initial interaction rules,Training median,0.274465438093,0.195148766489,0.348917955936,reference_protein,double_intervals
+megascale_double,interaction_MAE,Competition rules,Training median,0.0952319695622,0.048116268668,0.140304230511,reference_protein,double_intervals
+megascale_double,interaction_MAE,Competition rules,Calibrated competition rule sum,0.119690119304,0.0539019595943,0.182938704408,reference_protein,double_intervals
+nucleosome_array,spearman,Regression ensemble,Initial rule,0.08710991493821951,0.05858751516775394,0.1159625521010509,block_within_chromosome,nucleosome_test
+nucleosome_array,spearman,Regression ensemble,GC count,0.09221338199656715,0.0644049120061413,0.12087577985207112,block_within_chromosome,nucleosome_test
+nucleosome_array,spearman,Regression ensemble,Earlier HL predictor,0.03341614975971974,0.013083566148851786,0.05521364136407498,block_within_chromosome,nucleosome_test
+nucleosome_array,spearman,Regression ensemble,SVR,0.026741418320447463,0.005310582070232158,0.048437923925757236,block_within_chromosome,nucleosome_test
+nucleosome_array,spearman,Regression ensemble,MLP,0.017107366090031884,-0.0010261392188306018,0.03688847952062152,block_within_chromosome,nucleosome_test
+nucleosome_array,spearman,Regression ensemble,Ensemble without directional features,-0.001029444540302682,-0.01305403627728343,0.011646780981330599,block_within_chromosome,nucleosome_test
+nucleosome_array,spearman,Regression ensemble,Same-feature ridge,0.014605948039163374,0.00819297033727087,0.020798011471577237,block_within_chromosome,nucleosome_test
+nucleosome_array,spearman,Regression ensemble,Same-feature MLP,0.01282065974610791,0.001118060868895732,0.024676975151891354,block_within_chromosome,nucleosome_test
+nucleosome_rules,spearman,Revised physical rule,Initial physical rule,0.14200621282310877,0.11180268780161498,0.17277270547093657,block_within_chromosome,nucleosome_rules
+nucleosome_sequencing,spearman,Regression ensemble,Initial rule,0.08272169724419348,0.054572839934134094,0.11091935919868931,block_within_chromosome,nucleosome_test
+nucleosome_sequencing,spearman,Regression ensemble,GC count,0.06704849780506855,0.04215237299488866,0.09237647330486182,block_within_chromosome,nucleosome_test
+nucleosome_sequencing,spearman,Regression ensemble,Earlier HL predictor,0.044898068573765104,0.02620891452516924,0.06398343824099288,block_within_chromosome,nucleosome_test
+nucleosome_sequencing,spearman,Regression ensemble,SVR,0.043521560989825125,0.023633612599052823,0.06384780117089876,block_within_chromosome,nucleosome_test
+nucleosome_sequencing,spearman,Regression ensemble,MLP,0.04041112840969047,0.022473990876996197,0.05909544656993914,block_within_chromosome,nucleosome_test
+nucleosome_sequencing,spearman,Regression ensemble,Ensemble without directional features,0.01789960810839869,0.005971951507139291,0.030315949101319555,block_within_chromosome,nucleosome_test
+nucleosome_sequencing,spearman,Regression ensemble,Same-feature ridge,0.0048385451939894075,-0.00140808168713661,0.011006545863687513,block_within_chromosome,nucleosome_test
+nucleosome_sequencing,spearman,Regression ensemble,Same-feature MLP,0.013564092357941926,0.0019160882005024905,0.025128480124538614,block_within_chromosome,nucleosome_test
+secondary_structure,protein_equal_Q3,Revised structure rules,Initial structure rules,-0.0076,-0.0221,0.0098,homology_group,structure_report
+secondary_structure,protein_equal_Q3,Initial structure rules,Residue identity,0.1232,0.0975,0.1465,homology_group,structure_report
+secondary_structure_subset,protein_equal_Q3,Direct answer,Initial structure rules,0.0633,-0.0227,0.1772,paired_as_reported,structure_report

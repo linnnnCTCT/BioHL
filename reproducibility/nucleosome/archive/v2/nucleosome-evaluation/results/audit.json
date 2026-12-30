@@ -1,0 +1,160 @@
+{
+  "A": {
+    "distinct_configs_including_references": 94,
+    "elapsed_author_s": 956.2593848705292,
+    "eligible": 90,
+    "failed_attempts": [
+      [
+        "02c",
+        "ValueError"
+      ]
+    ],
+    "families": {
+      "cdf": 1,
+      "dual_slope": 1,
+      "dual_target": 1,
+      "experts": 2,
+      "fgls": 1,
+      "gaussian": 1,
+      "group_eb": 1,
+      "honest": 1,
+      "huber": 1,
+      "leverage": 1,
+      "mixture": 1,
+      "mtree": 1,
+      "nystrom": 1,
+      "pairwise": 1,
+      "pcr": 1,
+      "pls": 1,
+      "qrank": 1,
+      "qrobust": 12,
+      "regions": 1,
+      "res_bin": 1,
+      "res_smooth": 1,
+      "res_tree": 2,
+      "ridge": 47,
+      "second": 1,
+      "sections": 1,
+      "student": 1,
+      "support": 1,
+      "twoview": 1,
+      "vary": 2,
+      "vtree": 1
+    },
+    "fit_evaluations": 360,
+    "longest_streak": 7,
+    "median_train_dev_wall_s": [
+      0.5713824665000402,
+      0.07850577049995877
+    ],
+    "peak_worker_kib": 425660,
+    "references": [
+      "00a",
+      "00b",
+      "00c",
+      "00d"
+    ],
+    "replayed_with_references": 94,
+    "runner_up": "29c",
+    "total_logged_search_cpu_s": 145.491255089,
+    "winner_gap": 0.001451861705007107,
+    "winner_train_dev_wall_s": [
+      5.464187133999985,
+      0.1822405789998811
+    ]
+  },
+  "B": {
+    "distinct_configs_including_references": 91,
+    "elapsed_author_s": 786.27,
+    "eligible": 90,
+    "failed_attempts": [],
+    "families": {
+      "Compression": 4,
+      "Extended": 6,
+      "Fusion": 12,
+      "Geometry": 3,
+      "Hybrid": 3,
+      "Joint": 3,
+      "Landmarks": 3,
+      "Linear": 15,
+      "RankMap": 3,
+      "Regimes": 3,
+      "Residual": 3,
+      "Response": 13,
+      "RobustMap": 6,
+      "Scatter": 3,
+      "Slices": 2,
+      "Tabular": 4,
+      "Tensor": 4
+    },
+    "fit_evaluations": 360,
+    "longest_streak": 4,
+    "median_train_dev_wall_s": [
+      0.6942335,
+      0.112405
+    ],
+    "peak_worker_kib": 442404,
+    "references": [
+      "ref"
+    ],
+    "replayed_with_references": 91,
+    "runner_up": "28a",
+    "total_logged_search_cpu_s": 210.223901,
+    "winner_gap": 2.7355370426862535e-05,
+    "winner_train_dev_wall_s": [
+      0.919982,
+      0.122349
+    ]
+  },
+  "inputs": {
+    "A": "a54b782f9551064da109b5bafc0f10752b3f777e",
+    "B": "173ad159661b4fb0a4ae8155f11518e0f4ecbd93",
+    "H": "2345c2f918059ffe5b8061b82d7a87cb7aaca209",
+    "S": "29072141902464a2109daa930ab849e5d4ace10b"
+  },
+  "near_duplicate_pairs": 0,
+  "provenance": {
+    "A_distinct_revisions": {
+      "features.py": 22,
+      "learn.py": 11,
+      "search.py": 2
+    },
+    "B_prefixes": 31
+  },
+  "split": {
+    "dev": {
+      "blocks": 181,
+      "labeled_sha256": "c97f4b675405948d26421f26c6ddd6bd7bbfdc4c9be606d599c5fcfc07397eb0",
+      "metadata_sha256": "c717787cd844ec27b9eac035fdeddbd2dc76d94e572b1cd53d75de623d90aa86",
+      "n": 1849
+    },
+    "test": {
+      "blocks": 231,
+      "metadata_sha256": "76cf3efddd8d6eaab5e3a9e753654f1a09d1b13f9d21f5ea71c281f63102db51",
+      "n": 2407
+    },
+    "train": {
+      "blocks": 621,
+      "held_chromosomes": [
+        [
+          3,
+          5
+        ],
+        [
+          2,
+          4,
+          11
+        ],
+        [
+          9,
+          10,
+          12,
+          15
+        ]
+      ],
+      "labeled_sha256": "ba13ccab9f7a46c1a3fee98ebb35c9e703751617754a9749641124242e9d297e",
+      "metadata_sha256": "6cc40970ce44da2e90b2d2d6547b68f0ce3dd40e780e6b950af767be175b302c",
+      "n": 8347
+    }
+  }
+}

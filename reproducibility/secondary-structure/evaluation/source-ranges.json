@@ -1,0 +1,22 @@
+{
+  "excerpts": {
+    "calculate": {
+      "first": 237,
+      "last": 257,
+      "sha256": "a9270ee5dacc2e6127a0e524b669d813ee1736fd9b59aa1173f09d4327315e85"
+    },
+    "fixed_predictions": {
+      "first": 208,
+      "last": 223,
+      "sha256": "57db7f41a73dd7faeed7ad0ad7a725f220c40dc99f3e0b0cc6affe461bdec70a"
+    },
+    "paired_items": {
+      "first": 138,
+      "last": 151,
+      "sha256": "052fad5a738bd50789c8159fe510354a6bec04b7c536237f7e516e300e66a473"
+    }
+  },
+  "line_numbers": "one-based inclusive",
+  "sha256": "c25082a86db4e0033d24b5c59b7a8c79e4c8e7fcdc3b5e1d8833f2287727e8af",
+  "source": "finish_v14.py"
+}

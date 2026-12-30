@@ -1,0 +1,74 @@
+{
+  "S": 0.4565233293887636,
+  "code": {
+    "PROTOCOL.md": "dd4f6fce2992658f4b1064de656fe971ce94f6dd0868a69d4bbe94852128871f",
+    "data-lock.json": "bcf5e94dbbb75b189b9ceb9e6292b1409635096e8d39cfc963f906405fe816e3",
+    "features.py": "2e6d57daf6ec38476638ac99f6e2a233aaf5a104ab1883637c37a53c8043a819",
+    "learn.py": "85198ea6fb6f9be8f0a326b07bc0838a6988204ac787cfec4d6b703a46a2eee7",
+    "metrics.py": "ce5a9ba6cdfc6a66be0a65918307de5a8ded41dbd04c686fc36281d2e41af3d8",
+    "rounds/r29.py": "c069361542521912771f9e79eeb6a578acc3d0bf46ecdbdf35a006277b1da6ad",
+    "search.py": "1a73dbd8ed79f1aee3027c862e6afd655065342b10065b03b358cd62c406264d"
+  },
+  "cv": {
+    "pearson": 0.4248075567938045,
+    "rho": 0.42204327428700744,
+    "rmse": 0.7689668431798604
+  },
+  "dev": {
+    "pearson": 0.4816131350860568,
+    "rho": 0.4910033844905198,
+    "rmse": 0.756879202545019
+  },
+  "finished": "2026-12-29T03:40:10+00:00",
+  "folds": [
+    {
+      "pearson": 0.411112436314875,
+      "rho": 0.4036753119135258,
+      "rmse": 0.7670432470821711
+    },
+    {
+      "pearson": 0.4431140158334958,
+      "rho": 0.43938996645357603,
+      "rmse": 0.7549262814121235
+    },
+    {
+      "pearson": 0.42019621823304254,
+      "rho": 0.4230645444939204,
+      "rmse": 0.7849310010452869
+    }
+  ],
+  "id": "29a",
+  "nbytes": 110834,
+  "ncols": 219,
+  "peak_kib": 239308,
+  "resources": {
+    "cv_fit_predict": {
+      "cpu": 1.5502168449999996,
+      "wall": 1.5510328199999321
+    },
+    "dev_features": {
+      "cpu": 0.14934218100000018,
+      "wall": 0.1494609470000796
+    },
+    "fit": {
+      "cpu": 1.1787388810000001,
+      "wall": 1.1793354579999686
+    },
+    "predict": {
+      "cpu": 0.008801570000000147,
+      "wall": 0.008797243000003618
+    },
+    "train_features": {
+      "cpu": 0.8790356539999999,
+      "wall": 0.8798089599999912
+    }
+  },
+  "scalars": 2257,
+  "spec": {
+    "alpha": 100,
+    "blocks": "g ramp patch5 word2 word3 gc_spline gc_tri:2200 gc_runs:500 entropy:700 simplex:1400 end_contrast:950 ramp_tensor:1200 sat_ramp:1250 inverse_geometry:1800",
+    "fit": "leverage",
+    "idea": "Approximate leave-one-out residual trees"
+  },
+  "started": "2026-12-29T03:40:06+00:00"
+}

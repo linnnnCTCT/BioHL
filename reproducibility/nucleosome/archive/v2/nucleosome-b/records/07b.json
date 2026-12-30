@@ -1,0 +1,95 @@
+{
+  "began": "2026-12-29T03:30:38+00:00",
+  "cv": 0.40699948736850483,
+  "dev": 0.47216738592162905,
+  "elapsed_s": 340.95,
+  "evaluations": [
+    {
+      "chromosomes": [
+        3,
+        5
+      ],
+      "complexity": {
+        "features": 40,
+        "slopes": 40
+      },
+      "fit_cpu_s": 0.213806,
+      "fit_wall_s": 0.214085,
+      "model_bytes": 1068,
+      "n": 2845,
+      "pearson": 0.4006073997168134,
+      "predict_cpu_s": 0.082044,
+      "predict_wall_s": 0.08225,
+      "rmse": 0.7706752325314865,
+      "spearman": 0.3894936672183624
+    },
+    {
+      "chromosomes": [
+        2,
+        4,
+        11
+      ],
+      "complexity": {
+        "features": 40,
+        "slopes": 40
+      },
+      "fit_cpu_s": 0.204193,
+      "fit_wall_s": 0.204235,
+      "model_bytes": 1068,
+      "n": 2647,
+      "pearson": 0.4240520908005109,
+      "predict_cpu_s": 0.07828,
+      "predict_wall_s": 0.078455,
+      "rmse": 0.7627062259325247,
+      "spearman": 0.4228627752125744
+    },
+    {
+      "chromosomes": [
+        9,
+        10,
+        12,
+        15
+      ],
+      "complexity": {
+        "features": 40,
+        "slopes": 40
+      },
+      "fit_cpu_s": 0.171868,
+      "fit_wall_s": 0.171941,
+      "model_bytes": 1068,
+      "n": 2855,
+      "pearson": 0.39755132068848126,
+      "predict_cpu_s": 0.066913,
+      "predict_wall_s": 0.067381,
+      "rmse": 0.7944389770496088,
+      "spearman": 0.4086420196745776
+    },
+    {
+      "chromosomes": [
+        1,
+        7,
+        14
+      ],
+      "complexity": {
+        "features": 40,
+        "slopes": 40
+      },
+      "fit_cpu_s": 0.247856,
+      "fit_wall_s": 0.248228,
+      "model_bytes": 1068,
+      "n": 1849,
+      "pearson": 0.4615278939061841,
+      "predict_cpu_s": 0.042438,
+      "predict_wall_s": 0.042421,
+      "rmse": 0.7664094551549673,
+      "spearman": 0.47216738592162905
+    }
+  ],
+  "finished": "2026-12-29T03:30:40+00:00",
+  "hypothesis": "Sampled pairwise preference least squares",
+  "id": "07b",
+  "program_sha256": "f9c0fd99430a83543a4097f1f90da6c6da0839dc3c5c3e52326c768b5a87f6d2",
+  "rss_kib": 207856,
+  "score": 0.4287221202195462,
+  "source_bytes": 9113
+}

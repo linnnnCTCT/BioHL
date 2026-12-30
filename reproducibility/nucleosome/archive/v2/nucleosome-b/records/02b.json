@@ -1,0 +1,95 @@
+{
+  "began": "2026-12-29T03:29:12+00:00",
+  "cv": 0.384315229650281,
+  "dev": 0.4229625256988027,
+  "elapsed_s": 253.9,
+  "evaluations": [
+    {
+      "chromosomes": [
+        3,
+        5
+      ],
+      "complexity": {
+        "features": 6,
+        "slopes": 6
+      },
+      "fit_cpu_s": 0.00968,
+      "fit_wall_s": 0.009808,
+      "model_bytes": 440,
+      "n": 2845,
+      "pearson": 0.3593374329629063,
+      "predict_cpu_s": 0.003312,
+      "predict_wall_s": 0.003282,
+      "rmse": 0.7848203215154897,
+      "spearman": 0.3619203194277391
+    },
+    {
+      "chromosomes": [
+        2,
+        4,
+        11
+      ],
+      "complexity": {
+        "features": 6,
+        "slopes": 6
+      },
+      "fit_cpu_s": 0.007293,
+      "fit_wall_s": 0.007282,
+      "model_bytes": 440,
+      "n": 2647,
+      "pearson": 0.3953906075274967,
+      "predict_cpu_s": 0.002452,
+      "predict_wall_s": 0.002441,
+      "rmse": 0.7740166815612405,
+      "spearman": 0.40827768624281047
+    },
+    {
+      "chromosomes": [
+        9,
+        10,
+        12,
+        15
+      ],
+      "complexity": {
+        "features": 6,
+        "slopes": 6
+      },
+      "fit_cpu_s": 0.006147,
+      "fit_wall_s": 0.006142,
+      "model_bytes": 440,
+      "n": 2855,
+      "pearson": 0.3694826915161016,
+      "predict_cpu_s": 0.002461,
+      "predict_wall_s": 0.002454,
+      "rmse": 0.8035147362732303,
+      "spearman": 0.3827476832802933
+    },
+    {
+      "chromosomes": [
+        1,
+        7,
+        14
+      ],
+      "complexity": {
+        "features": 6,
+        "slopes": 6
+      },
+      "fit_cpu_s": 0.009247,
+      "fit_wall_s": 0.00924,
+      "model_bytes": 440,
+      "n": 1849,
+      "pearson": 0.4206989892638878,
+      "predict_cpu_s": 0.001625,
+      "predict_wall_s": 0.001622,
+      "rmse": 0.7839023722743609,
+      "spearman": 0.4229625256988027
+    }
+  ],
+  "finished": "2026-12-29T03:29:13+00:00",
+  "hypothesis": "Complement balance with linear GC, omitting adjacency",
+  "id": "02b",
+  "program_sha256": "037130fbdd2c68784223abe12e427485a4d1260eb6bc536d9d128bac966effd2",
+  "rss_kib": 107688,
+  "score": 0.3971976616664549,
+  "source_bytes": 2081
+}

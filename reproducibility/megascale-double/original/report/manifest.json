@@ -1,0 +1,112 @@
+{
+  "all_source_inventory_sha256": "fbf3d9d7fa38630497f1e703c58fb1dc898eaebcc98b042965b34182a755c698",
+  "artifacts": [
+    {
+      "name": "raw/AlphaFold_model_PDBs_train-00000-of-00001.parquet",
+      "sha256": "ac9aa702ef30cb3767c8204f82455d4522ca56b9973e6c133e119ceafb05d33c",
+      "size": 22129369
+    },
+    {
+      "name": "raw/README.md",
+      "sha256": "dbe021d92daef793bf1bb01275240a7a4a469b398b9866cfb793a7efe966cab1",
+      "size": 24784
+    },
+    {
+      "name": "raw/dataset1_train-00000-of-00002.parquet",
+      "sha256": "9b3ea8204974ee80084990a4bd3a187e59cb0192044cd981cbe33467cbb261c3",
+      "size": 286070300
+    },
+    {
+      "name": "raw/dataset1_train-00001-of-00002.parquet",
+      "sha256": "8c2048d6879419d95e38fb954591ead68d43aed4b4ddd12432be7b2b524a9b2d",
+      "size": 276317701
+    },
+    {
+      "name": "raw/dataset2_train-00000-of-00002.parquet",
+      "sha256": "407c0d310ec4018de1ec69dfaa68decd06176ce077136c32f6661e728ff0bd9b",
+      "size": 148383792
+    },
+    {
+      "name": "raw/dataset2_train-00001-of-00002.parquet",
+      "sha256": "04ada6ee2b4873432731e4c00d62156c335bcb77b77c44daf7d8cea5c88dc7be",
+      "size": 143104796
+    },
+    {
+      "name": "raw/dataset3_single_test-00000-of-00001.parquet",
+      "sha256": "3563237017dd58e5227baf640ce2f86ae8939e8ef48036afcd403241b0236dea",
+      "size": 15536868
+    },
+    {
+      "name": "raw/dataset3_single_train-00000-of-00003.parquet",
+      "sha256": "7813eb2d9267403c126760d6197991a700fe994f0cb66275bbb7938d491895bf",
+      "size": 39774719
+    },
+    {
+      "name": "raw/dataset3_single_train-00001-of-00003.parquet",
+      "sha256": "a353fcb69c74a46b5a80e3c34df6a6ee69d9d5f916b02c0cd4a1fa0ce8506f7e",
+      "size": 41244133
+    },
+    {
+      "name": "raw/dataset3_single_train-00002-of-00003.parquet",
+      "sha256": "e92364102ba5554ac1fd7e87a564694a340e89c4de371042eec89036e049c073",
+      "size": 39979841
+    },
+    {
+      "name": "raw/dataset3_single_val-00000-of-00001.parquet",
+      "sha256": "c51cff015dd7e59245c688c5e5742789d5173acd7b7a069d5e043ad5bf032022",
+      "size": 14913421
+    },
+    {
+      "name": "raw/dataset3_train-00000-of-00001.parquet",
+      "sha256": "02b805b7cecb2d895dabf249d9699745a6bd1161981c422302b7062267cbe14d",
+      "size": 233585731
+    },
+    {
+      "name": "raw/dmeta",
+      "sha256": "667d153ef81ceb1386356acc83128ba8ad36f4a98c9071fa603d5857fc3fb90d",
+      "size": 1058
+    },
+    {
+      "name": "raw/explore.md",
+      "sha256": "a5f5d86b8ee8d76378e8b8863b909e4de2faa093e4f865006d23f7671a2c3d08",
+      "size": 1791
+    },
+    {
+      "name": "raw/hf.json",
+      "sha256": "f45a71f826de5bc83adb2a9a695c98983400ddf3f793515727eba0855fbed62a",
+      "size": 21450
+    },
+    {
+      "name": "raw/ifum.html",
+      "sha256": "869c72d17b9bf6bbffafbb5bf8272e3d83bb924e2588ae01a65a32dfd484d60c",
+      "size": 243428
+    },
+    {
+      "name": "raw/paper",
+      "sha256": "3e759e2b4dc8140b6805d021c0c50ebbb543012efba5f0c701a54c072ab934ee",
+      "size": 224598
+    },
+    {
+      "name": "raw/paper_D.html",
+      "sha256": "a12aecec57cc83a3aa0ae748410bb8f74ef438c5d52e8ab4fad6d31da278bb33",
+      "size": 225896
+    },
+    {
+      "name": "raw/policy.html",
+      "sha256": "c69ad56637b3b0aee5ddc6b68a8b76135fc443e40879b3416c1e5eb0c08ad7a6",
+      "size": 2907271
+    },
+    {
+      "name": "raw/spurs.html",
+      "sha256": "ba47a0c82caf27dc43be4e5e8b2f00bf17fa0f4e1646da332827bfc0f057fb53",
+      "size": 257268
+    },
+    {
+      "name": "raw/zen_meta.json",
+      "sha256": "8e19bb73cc0f2cc2643d1bed350baa8a07717f004ecf660cad8efe3c43b43f2a",
+      "size": 4984
+    }
+  ],
+  "n_cif": 143,
+  "public_table_bytes": 1261040671
+}

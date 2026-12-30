@@ -1,0 +1,12 @@
+{
+  "agent_seconds": 660.1254389286041,
+  "best": "19c",
+  "best_S": 0.4551962634228546,
+  "finished": "2026-12-29T03:35:55+00:00",
+  "leader": "19c",
+  "leader_S": 0.4551962634228546,
+  "plan": "Can a kernel on interpretable joint coordinates recover interactions missed by hand-specified terms?",
+  "round": 19,
+  "round_wall": 3.849547670999982,
+  "stale": 0
+}

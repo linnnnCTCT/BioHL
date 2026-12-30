@@ -1,0 +1,42 @@
+def verify_results(doc):
+    sc=doc['scores']
+    must(set(sc)=={'D','E0','E1',*BASE} and doc['e1_stage']==15)
+    ref={}
+    for method,groups in sc.items():
+        must(set(groups)==({'panel'} if method=='D' else set(SIZES)))
+        for scope,x in groups.items():
+            must((x['chains'],x['groups'],x['n'])==SIZES[scope])
+            truth=cell(x)
+            must(truth==ref.setdefault(scope,truth))
+            if scope!='test':
+                must('strata' not in x)
+                continue
+            ss=x['strata']
+            must(set(ss)=={'background_focal','background_other','structure_A','structure_B','structure_M','length_S','length_M','length_L'})
+            for k,s in ss.items():
+                v=cell(s)
+                must(ref.setdefault(k,v)==v and 'strata' not in s)
+            for axis in ('length','structure','background'):
+                cells=[s for k,s in ss.items() if k.startswith(axis+'_')]
+                must(sum(s['chains'] for s in cells)==x['chains'])
+                for i in range(3):
+                    for j in range(4):
+                        must(sum(s['confusion_HEC_by_HEC_invalid'][i][j] for s in cells)==x['confusion_HEC_by_HEC_invalid'][i][j])
+                for k in ('protein_q3','protein_f1','protein_context_gain'):
+                    same(sum(s[k]*s['chains'] for s in cells)/x['chains'],x[k],0.0000011)
+    pairs=doc['comparisons']
+    want=[('D','E0'),('D','E1'),('E1','E0')]+[(m,b) for m in ('D','E0','E1') for b in BASE]
+    must(set(pairs)=={a+'-minus-'+b for a,b in want})
+    for a,b in want:
+        cmp=pairs[a+'-minus-'+b]
+        must(set(cmp)==({'panel'} if a=='D' else {'panel','test'}))
+        for scope,t in cmp.items():
+            must(set(t)=={'protein_q3','protein_f1','protein_context_gain'})
+            for k,v in t.items():
+                same(v['delta'],sc[a][scope][k]-sc[b][scope][k],0.0000011)
+                must(sum(v['group_WTL'])==SIZES[scope][1] and len(v['group_WTL'])==3)
+                must(v['ci95'][0]<=v['ci95'][1])
+    must([i['round'] for i in doc['dev_checks']]==list(range(1,16)))
+    for i in doc['dev_checks']:
+        must(i['direction'] in ('strict increase','strict decrease'))
+        must(i['supported']==(i['current']>i['prior'] if i['direction']=='strict increase' else i['current']<i['prior']))

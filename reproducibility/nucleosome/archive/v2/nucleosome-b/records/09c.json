@@ -1,0 +1,95 @@
+{
+  "began": "2026-12-29T03:31:16+00:00",
+  "cv": 0.40632498859928995,
+  "dev": 0.46563072172259345,
+  "elapsed_s": 379.17,
+  "evaluations": [
+    {
+      "chromosomes": [
+        3,
+        5
+      ],
+      "complexity": {
+        "features": 150,
+        "slopes": 150
+      },
+      "fit_cpu_s": 0.225685,
+      "fit_wall_s": 0.225669,
+      "model_bytes": 2848,
+      "n": 2845,
+      "pearson": 0.39801556492839074,
+      "predict_cpu_s": 0.082284,
+      "predict_wall_s": 0.082248,
+      "rmse": 0.7721338351723681,
+      "spearman": 0.3864267713467588
+    },
+    {
+      "chromosomes": [
+        2,
+        4,
+        11
+      ],
+      "complexity": {
+        "features": 150,
+        "slopes": 150
+      },
+      "fit_cpu_s": 0.220654,
+      "fit_wall_s": 0.220636,
+      "model_bytes": 2848,
+      "n": 2647,
+      "pearson": 0.4273449564750621,
+      "predict_cpu_s": 0.079042,
+      "predict_wall_s": 0.079023,
+      "rmse": 0.7613169497049167,
+      "spearman": 0.42168488555521566
+    },
+    {
+      "chromosomes": [
+        9,
+        10,
+        12,
+        15
+      ],
+      "complexity": {
+        "features": 150,
+        "slopes": 150
+      },
+      "fit_cpu_s": 0.235925,
+      "fit_wall_s": 0.235922,
+      "model_bytes": 2848,
+      "n": 2855,
+      "pearson": 0.40078177156952793,
+      "predict_cpu_s": 0.086888,
+      "predict_wall_s": 0.086869,
+      "rmse": 0.7937855960960418,
+      "spearman": 0.41086330889589556
+    },
+    {
+      "chromosomes": [
+        1,
+        7,
+        14
+      ],
+      "complexity": {
+        "features": 150,
+        "slopes": 150
+      },
+      "fit_cpu_s": 0.362905,
+      "fit_wall_s": 0.362917,
+      "model_bytes": 2848,
+      "n": 1849,
+      "pearson": 0.4578766958638754,
+      "predict_cpu_s": 0.075628,
+      "predict_wall_s": 0.075609,
+      "rmse": 0.7677855308629036,
+      "spearman": 0.46563072172259345
+    }
+  ],
+  "finished": "2026-12-29T03:31:19+00:00",
+  "hypothesis": "All strand-collapsed spaced pairs at separations 2 to 12",
+  "id": "09c",
+  "program_sha256": "9973aba2efe08983dbeabf67d4e65f5cd5dde456ef5d825a7b218cc12d196caa",
+  "rss_kib": 209008,
+  "score": 0.4260935663070578,
+  "source_bytes": 12018
+}

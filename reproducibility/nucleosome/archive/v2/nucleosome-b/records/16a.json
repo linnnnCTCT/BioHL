@@ -1,0 +1,99 @@
+{
+  "began": "2026-12-29T03:33:39+00:00",
+  "cv": 0.37836230490857536,
+  "dev": 0.4228381119592438,
+  "elapsed_s": 521.73,
+  "evaluations": [
+    {
+      "chromosomes": [
+        3,
+        5
+      ],
+      "complexity": {
+        "covariance_entries": 8000,
+        "features": 40,
+        "groups": 5
+      },
+      "fit_cpu_s": 0.196098,
+      "fit_wall_s": 0.196174,
+      "model_bytes": 69498,
+      "n": 2845,
+      "pearson": 0.34857085662077175,
+      "predict_cpu_s": 0.080632,
+      "predict_wall_s": 0.080636,
+      "rmse": 0.8612094912993805,
+      "spearman": 0.35884010374105374
+    },
+    {
+      "chromosomes": [
+        2,
+        4,
+        11
+      ],
+      "complexity": {
+        "covariance_entries": 8000,
+        "features": 40,
+        "groups": 5
+      },
+      "fit_cpu_s": 0.177015,
+      "fit_wall_s": 0.177134,
+      "model_bytes": 69498,
+      "n": 2647,
+      "pearson": 0.3936207637546134,
+      "predict_cpu_s": 0.067765,
+      "predict_wall_s": 0.067752,
+      "rmse": 0.8347133871813737,
+      "spearman": 0.4043698860782489
+    },
+    {
+      "chromosomes": [
+        9,
+        10,
+        12,
+        15
+      ],
+      "complexity": {
+        "covariance_entries": 8000,
+        "features": 40,
+        "groups": 5
+      },
+      "fit_cpu_s": 0.163412,
+      "fit_wall_s": 0.16351,
+      "model_bytes": 69498,
+      "n": 2855,
+      "pearson": 0.34610322820948625,
+      "predict_cpu_s": 0.070744,
+      "predict_wall_s": 0.070725,
+      "rmse": 0.8584863914721071,
+      "spearman": 0.37187692490642354
+    },
+    {
+      "chromosomes": [
+        1,
+        7,
+        14
+      ],
+      "complexity": {
+        "covariance_entries": 8000,
+        "features": 40,
+        "groups": 5
+      },
+      "fit_cpu_s": 0.275235,
+      "fit_wall_s": 0.277544,
+      "model_bytes": 69498,
+      "n": 1849,
+      "pearson": 0.4065362553203687,
+      "predict_cpu_s": 0.044423,
+      "predict_wall_s": 0.044411,
+      "rmse": 0.8544217004020663,
+      "spearman": 0.4228381119592438
+    }
+  ],
+  "finished": "2026-12-29T03:33:41+00:00",
+  "hypothesis": "Five response-density slices with regularized covariance",
+  "id": "16a",
+  "program_sha256": "1dd10533c505d39f56619f80a790a449ef1d3f2b243592c0ef500a10bde030e4",
+  "rss_kib": 207224,
+  "score": 0.39318757392546483,
+  "source_bytes": 23551
+}

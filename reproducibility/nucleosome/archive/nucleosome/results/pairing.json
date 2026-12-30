@@ -1,0 +1,20 @@
+{
+  "dev": {
+    "collapsed_discordant": 0,
+    "collapsed_groups": 0,
+    "measured": 1849,
+    "soft_abs_max": 0.0
+  },
+  "test": {
+    "collapsed_discordant": 0,
+    "collapsed_groups": 5,
+    "measured": 2412,
+    "soft_abs_max": 0.0
+  },
+  "train": {
+    "collapsed_discordant": 0,
+    "collapsed_groups": 29,
+    "measured": 8385,
+    "soft_abs_max": 0.0
+  }
+}

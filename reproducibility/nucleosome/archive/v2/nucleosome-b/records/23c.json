@@ -1,0 +1,95 @@
+{
+  "began": "2026-12-29T03:35:54+00:00",
+  "cv": 0.41889463100860147,
+  "dev": 0.4828027015667307,
+  "elapsed_s": 658.39,
+  "evaluations": [
+    {
+      "chromosomes": [
+        3,
+        5
+      ],
+      "complexity": {
+        "features": 239,
+        "slopes": 239
+      },
+      "fit_cpu_s": 0.439289,
+      "fit_wall_s": 0.439281,
+      "model_bytes": 1764937,
+      "n": 2845,
+      "pearson": 0.41287781648586447,
+      "predict_cpu_s": 0.211091,
+      "predict_wall_s": 0.21114,
+      "rmse": 0.7663664721634796,
+      "spearman": 0.40401246654545253
+    },
+    {
+      "chromosomes": [
+        2,
+        4,
+        11
+      ],
+      "complexity": {
+        "features": 239,
+        "slopes": 239
+      },
+      "fit_cpu_s": 0.435563,
+      "fit_wall_s": 0.435579,
+      "model_bytes": 1828297,
+      "n": 2647,
+      "pearson": 0.439541720820681,
+      "predict_cpu_s": 0.201985,
+      "predict_wall_s": 0.201977,
+      "rmse": 0.7563683149615413,
+      "spearman": 0.4310109676781192
+    },
+    {
+      "chromosomes": [
+        9,
+        10,
+        12,
+        15
+      ],
+      "complexity": {
+        "features": 239,
+        "slopes": 239
+      },
+      "fit_cpu_s": 0.522872,
+      "fit_wall_s": 0.522921,
+      "model_bytes": 1761737,
+      "n": 2855,
+      "pearson": 0.4159225270958378,
+      "predict_cpu_s": 0.21382,
+      "predict_wall_s": 0.213794,
+      "rmse": 0.7873793727676186,
+      "spearman": 0.42166045880223274
+    },
+    {
+      "chromosomes": [
+        1,
+        7,
+        14
+      ],
+      "complexity": {
+        "features": 239,
+        "slopes": 239
+      },
+      "fit_cpu_s": 0.771311,
+      "fit_wall_s": 0.771501,
+      "model_bytes": 2675337,
+      "n": 1849,
+      "pearson": 0.47674557613267393,
+      "predict_cpu_s": 0.142903,
+      "predict_wall_s": 0.142883,
+      "rmse": 0.7591786725826306,
+      "spearman": 0.4828027015667307
+    }
+  ],
+  "finished": "2026-12-29T03:35:58+00:00",
+  "hypothesis": "Coordinate-wise quartics on the rank sphere",
+  "id": "23c",
+  "program_sha256": "88ef96aaabb5f7d5922074089fcd033173b94b9b9cc5d7733f33006a3f32fc60",
+  "rss_kib": 261864,
+  "score": 0.44019732119464455,
+  "source_bytes": 32171
+}

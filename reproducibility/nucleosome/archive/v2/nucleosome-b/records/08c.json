@@ -1,0 +1,95 @@
+{
+  "began": "2026-12-29T03:30:55+00:00",
+  "cv": 0.41043712250579106,
+  "dev": 0.474892603599885,
+  "elapsed_s": 359.29,
+  "evaluations": [
+    {
+      "chromosomes": [
+        3,
+        5
+      ],
+      "complexity": {
+        "features": 60,
+        "slopes": 60
+      },
+      "fit_cpu_s": 0.327177,
+      "fit_wall_s": 0.327563,
+      "model_bytes": 1409,
+      "n": 2845,
+      "pearson": 0.405491730841551,
+      "predict_cpu_s": 0.149714,
+      "predict_wall_s": 0.149971,
+      "rmse": 0.7690299032216849,
+      "spearman": 0.3942924889811176
+    },
+    {
+      "chromosomes": [
+        2,
+        4,
+        11
+      ],
+      "complexity": {
+        "features": 60,
+        "slopes": 60
+      },
+      "fit_cpu_s": 0.347487,
+      "fit_wall_s": 0.347816,
+      "model_bytes": 1409,
+      "n": 2647,
+      "pearson": 0.4280387050886825,
+      "predict_cpu_s": 0.161771,
+      "predict_wall_s": 0.162167,
+      "rmse": 0.7611076520746101,
+      "spearman": 0.42315839789272214
+    },
+    {
+      "chromosomes": [
+        9,
+        10,
+        12,
+        15
+      ],
+      "complexity": {
+        "features": 60,
+        "slopes": 60
+      },
+      "fit_cpu_s": 0.330135,
+      "fit_wall_s": 0.330603,
+      "model_bytes": 1409,
+      "n": 2855,
+      "pearson": 0.4018336978004439,
+      "predict_cpu_s": 0.177918,
+      "predict_wall_s": 0.178236,
+      "rmse": 0.7927651674298813,
+      "spearman": 0.4138604806435336
+    },
+    {
+      "chromosomes": [
+        1,
+        7,
+        14
+      ],
+      "complexity": {
+        "features": 60,
+        "slopes": 60
+      },
+      "fit_cpu_s": 0.505951,
+      "fit_wall_s": 0.506896,
+      "model_bytes": 1409,
+      "n": 1849,
+      "pearson": 0.4667763094394305,
+      "predict_cpu_s": 0.08744,
+      "predict_wall_s": 0.087423,
+      "rmse": 0.7639865603282809,
+      "spearman": 0.474892603599885
+    }
+  ],
+  "finished": "2026-12-29T03:30:59+00:00",
+  "hypothesis": "Separation-binned pair correlations over four channels",
+  "id": "08c",
+  "program_sha256": "e2342ca339c5cff209d0a152c2dc7d4f0c867ecc3cba06a4bd97de24d0e17e95",
+  "rss_kib": 254856,
+  "score": 0.431922282870489,
+  "source_bytes": 10552
+}

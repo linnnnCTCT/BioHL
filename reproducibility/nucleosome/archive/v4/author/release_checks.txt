@@ -1,0 +1,3 @@
+147 138 synthetic API cases, exact RC and reverse replay, CLI passed
+150 138 synthetic API cases, exact RC and reverse replay, CLI passed
+13 invalid API and 3 invalid CLI cases passed

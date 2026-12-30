@@ -1,0 +1,27 @@
+{
+  "dev_sha256": "3d67bccaa472b012a4244f7f488f8b776bc91718c9bac2995d7f5faad440e8e8",
+  "evaluator_sha256": "972dec2ad9384701b8d1c06d96ffacbbc679ec3270cbba9034593be109000c08",
+  "ids_sha256": "4744da1a6b08670f9bcea7bf60187acd0c9e1d890362afc75a0f549ef0a7dedf",
+  "n": 1849,
+  "pearson": 0.2788363170558031,
+  "prediction_sha256": "5f8f37a57a1a22b983fab939ea0dce183b60cf6214880357cf3ea5dae1f25736",
+  "python": "3.12.14",
+  "rmse_raw": 3.344324536592209,
+  "rule_sha256": "a063a7aa7585be7091ef39c98fc9decb788dc7c9e0dfb7f4b73ae126d0ced0b4",
+  "same_acgt_rc": {
+    "concordance": 0.5242718446601942,
+    "outcome_ties": 0,
+    "pairs": 206,
+    "score_ties": 0,
+    "sequences": 336
+  },
+  "same_gc": {
+    "concordance": 0.5397651616027115,
+    "outcome_ties": 275,
+    "pairs": 49566,
+    "score_ties": 0,
+    "sequences": 1845
+  },
+  "spearman": 0.33804225488506223,
+  "symmetry_and_repeat": true
+}

@@ -1,0 +1,24 @@
+{
+  "penalty": 6.0,
+  "minimum": 5,
+  "blocks": [
+    "nn",
+    "local",
+    "turn",
+    "position",
+    "flank",
+    "couple",
+    "site",
+    "closure",
+    "segment",
+    "register",
+    "full",
+    "balance",
+    "tip",
+    "bridge3",
+    "boundary2",
+    "specific",
+    "commonFace"
+  ],
+  "target": "sideRoot"
+}

@@ -1,0 +1,95 @@
+{
+  "began": "2026-12-29T03:29:26+00:00",
+  "cv": 0.3986694061519587,
+  "dev": 0.45712519430364446,
+  "elapsed_s": 268.0,
+  "evaluations": [
+    {
+      "chromosomes": [
+        3,
+        5
+      ],
+      "complexity": {
+        "features": 51,
+        "slopes": 51
+      },
+      "fit_cpu_s": 0.082826,
+      "fit_wall_s": 0.082992,
+      "model_bytes": 1200,
+      "n": 2845,
+      "pearson": 0.38123078376554403,
+      "predict_cpu_s": 0.037797,
+      "predict_wall_s": 0.037771,
+      "rmse": 0.7779204433226559,
+      "spearman": 0.3736479787492163
+    },
+    {
+      "chromosomes": [
+        2,
+        4,
+        11
+      ],
+      "complexity": {
+        "features": 51,
+        "slopes": 51
+      },
+      "fit_cpu_s": 0.090578,
+      "fit_wall_s": 0.090713,
+      "model_bytes": 1200,
+      "n": 2647,
+      "pearson": 0.41349582672746743,
+      "predict_cpu_s": 0.035934,
+      "predict_wall_s": 0.03592,
+      "rmse": 0.7667919318757389,
+      "spearman": 0.4179439141295681
+    },
+    {
+      "chromosomes": [
+        9,
+        10,
+        12,
+        15
+      ],
+      "complexity": {
+        "features": 51,
+        "slopes": 51
+      },
+      "fit_cpu_s": 0.073274,
+      "fit_wall_s": 0.07342,
+      "model_bytes": 1200,
+      "n": 2855,
+      "pearson": 0.39213323096375857,
+      "predict_cpu_s": 0.033989,
+      "predict_wall_s": 0.033975,
+      "rmse": 0.7958906205826014,
+      "spearman": 0.4044163255770919
+    },
+    {
+      "chromosomes": [
+        1,
+        7,
+        14
+      ],
+      "complexity": {
+        "features": 51,
+        "slopes": 51
+      },
+      "fit_cpu_s": 0.112442,
+      "fit_wall_s": 0.112646,
+      "model_bytes": 1200,
+      "n": 1849,
+      "pearson": 0.4572978655443068,
+      "predict_cpu_s": 0.020744,
+      "predict_wall_s": 0.020702,
+      "rmse": 0.7687533603223504,
+      "spearman": 0.45712519430364446
+    }
+  ],
+  "finished": "2026-12-29T03:29:28+00:00",
+  "hypothesis": "Mirrored 15-nt windows with absolute differences",
+  "id": "03b",
+  "program_sha256": "2d9f39df59c126ace149d277ec5cf3a38accfe62d003bf05008627a31d93eb95",
+  "rss_kib": 158384,
+  "score": 0.4181546688691873,
+  "source_bytes": 3192
+}

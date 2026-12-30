@@ -1,0 +1,103 @@
+{
+  "began": "2026-12-29T03:36:31+00:00",
+  "cv": 0.41853015991830095,
+  "dev": 0.48576832008124615,
+  "elapsed_s": 696.43,
+  "evaluations": [
+    {
+      "chromosomes": [
+        3,
+        5
+      ],
+      "complexity": {
+        "features": 79,
+        "kernel_axes": 40,
+        "landmarks": 300,
+        "slopes": 379
+      },
+      "fit_cpu_s": 0.641284,
+      "fit_wall_s": 0.641237,
+      "model_bytes": 823977,
+      "n": 2845,
+      "pearson": 0.41343555484898953,
+      "predict_cpu_s": 0.195831,
+      "predict_wall_s": 0.195713,
+      "rmse": 0.7662367865642706,
+      "spearman": 0.4033093718515872
+    },
+    {
+      "chromosomes": [
+        2,
+        4,
+        11
+      ],
+      "complexity": {
+        "features": 79,
+        "kernel_axes": 40,
+        "landmarks": 300,
+        "slopes": 379
+      },
+      "fit_cpu_s": 0.45349,
+      "fit_wall_s": 0.453481,
+      "model_bytes": 823977,
+      "n": 2647,
+      "pearson": 0.4399131054860216,
+      "predict_cpu_s": 0.167035,
+      "predict_wall_s": 0.167018,
+      "rmse": 0.7562106777507748,
+      "spearman": 0.43143221018998223
+    },
+    {
+      "chromosomes": [
+        9,
+        10,
+        12,
+        15
+      ],
+      "complexity": {
+        "features": 79,
+        "kernel_axes": 40,
+        "landmarks": 300,
+        "slopes": 379
+      },
+      "fit_cpu_s": 0.431259,
+      "fit_wall_s": 0.431254,
+      "model_bytes": 823977,
+      "n": 2855,
+      "pearson": 0.41387571838749737,
+      "predict_cpu_s": 0.175744,
+      "predict_wall_s": 0.175736,
+      "rmse": 0.788643672462345,
+      "spearman": 0.4208488977133335
+    },
+    {
+      "chromosomes": [
+        1,
+        7,
+        14
+      ],
+      "complexity": {
+        "features": 79,
+        "kernel_axes": 40,
+        "landmarks": 300,
+        "slopes": 379
+      },
+      "fit_cpu_s": 0.66754,
+      "fit_wall_s": 0.667502,
+      "model_bytes": 823977,
+      "n": 1849,
+      "pearson": 0.4780946996149787,
+      "predict_cpu_s": 0.104683,
+      "predict_wall_s": 0.104664,
+      "rmse": 0.7585169816463823,
+      "spearman": 0.48576832008124615
+    }
+  ],
+  "finished": "2026-12-29T03:36:36+00:00",
+  "hypothesis": "Parametric logistic saturation in standardized coordinates",
+  "id": "25c",
+  "program_sha256": "4d623ffa086ab19bd9b5b3d3b3a0f8fdac57324bab3fd430f7853fcb8f700cec",
+  "rss_kib": 273328,
+  "score": 0.440942879972616,
+  "source_bytes": 35091
+}

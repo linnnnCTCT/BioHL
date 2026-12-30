@@ -1,0 +1,100 @@
+{
+  "archived_DEV_AP": 0.41450573949991987,
+  "bootstrap": {
+    "draws": 10000,
+    "quantiles": [
+      0.025,
+      0.975
+    ],
+    "rng": "PCG64",
+    "seed": 20261230,
+    "unit": "connected background group"
+  },
+  "candidate": "A29",
+  "candidate_archive_sha256": "1a21b5278a6e3b5cb4970d9c7d5035aecf3aa0c00950e53fa230720ae9b2d5d9",
+  "diagnostic_cache_used_for_inference": false,
+  "formal_consumption_record_sha256": "1678bef3f9ba708cf3784b3d517a7ae78c29d3a5991d3c8cbd84cad2aa1fc115",
+  "formal_invocations": 1,
+  "formal_selection_record_sha256": "b9b5abf5e9da441ebbef2e6b97c76d2b9468bb0721ad8d40d90f64ee58dc8085",
+  "frozen_parameter_rebuild_matches": {
+    "A11.json.gz": "dfba5f3f3a271709a4dffe54332f7e20f0b4a701214c6d98a60cdbebb5f50653",
+    "model.json.gz": "b52cf76b5d2cd4532540ca7e25898fa71a5f7926d12287fdd9bc4458a0f9b6da"
+  },
+  "historical_A11_diagnostic_cache_byte_match": false,
+  "metric_scope": "same 9275 TEST records, candidate minus archived AlphaGenome 1 AP",
+  "only_formal_candidate": "A29",
+  "original_FIT_sha256": "f98b7bdf49b32fe924a3a9521714eee8e7aa6775bc6801104c6105bc915599f2",
+  "original_final_aggregate_sha256": "5121d35b8e11ce087831f8373030981cb6a7c1f92ce5a8729fd5061fbd72cf06",
+  "original_scorer_sha256": "133bdf95fa6e0d22d966978b69b89a49d6a04279603272c5cafc49955d30847d",
+  "predictions": {
+    "DEV": {
+      "both_original_outputs_identical": true,
+      "order_preserved": true,
+      "original_tsv_sha256": "e50943fc2dc19edb634addaa7baf7ded4f067a5cb9ad3afa707ce567b72c489e",
+      "private_round_trip_verified": true,
+      "public_csv_sha256": "6c749b6d1e5024a8738639bfd6bae960f383076f456ff3831a7c74cbfd6ae97e",
+      "rows": 9664,
+      "score_strings_preserved": true
+    },
+    "TEST": {
+      "both_original_outputs_identical": true,
+      "order_preserved": true,
+      "original_tsv_sha256": "da8ea34c591297307782937d577b724eb8c40f94d89c9802c8a29d0c9aade0e5",
+      "private_round_trip_verified": true,
+      "public_csv_sha256": "0d7e7580bf3cc606a630146c386398a1f45bfb15efdaa7200ded0ff4db7941b2",
+      "rows": 9275,
+      "score_strings_preserved": true
+    }
+  },
+  "prior_archive_sha256": "48d6a70c024c3da899f5e3112cf77c728fb3255213ca97fc2f8ac9d830d3bd43",
+  "public_id": "KosuriLab snv_data_clean.txt id",
+  "published_archive_members_sha256": {
+    "A11.json.gz": "dfba5f3f3a271709a4dffe54332f7e20f0b4a701214c6d98a60cdbebb5f50653",
+    "a11_score.py": "2da897aefabf52ebfa446bbc59dd7c691569534a58d2e7f9e1cd100601ea8c69",
+    "a21_fit.py": "14f52298d78c922d43058f8fa4e18cc0d4ed52ef0e64123a369224ab9238a08f",
+    "a25_score.py": "6cf82cc16cbb3f32d173f3a18da10c7bc3ab8613d0fdec71d0b4de7e9cd9bdf5",
+    "components.py": "5a57545054d775b59b050b23a1db123101cf80c97036248390e5de6635287fba",
+    "contextual.py": "ba9b6072e09a5fed09527671e95a7a29620a77a5947b9f63980e6d31d4473d0f",
+    "features.py": "283a69a45aea2c005d44314d8705c169f7e0119014cc7510b7b29dd513846bea",
+    "foundation.py": "2ff08d0be56c776749f12274fe4f401570e201f0d8256b3a8a0a750f4572fb95",
+    "group.py": "581619d030bf4e0d16c5a56fabd58346995ae7903458e0aaff09474a97575b75",
+    "history.py": "36f4e09ade7cbec8483044df2ae04ee5dc5b2e5721d73d03c9341d7fbfd5e05c",
+    "incumbent.py": "28adc5f538da364a3919911f64c01001393855a0a8f5df9f1433960438fcbd2d",
+    "model.json.gz": "b52cf76b5d2cd4532540ca7e25898fa71a5f7926d12287fdd9bc4458a0f9b6da",
+    "predict.py": "58571294d6b11f5d93baaf1303ee504679e30481e35e39c1f6737fcffebfce5e",
+    "prior.py": "c47ee2bb84ace0ec951922e13c03ccdbd763757ed9d128382af7785f64a27b2f",
+    "reference.py": "f32464b7cbe9f68c5f4dee3c4bb3e42c35451af6b20e7e36431c25e12c29cc32",
+    "requirements-fit.txt": "21b6c491b8516b07ee68b0ad16ca42328d61bb8cf19536f9923f09fbfec4c93a",
+    "requirements.txt": "bf13a85ce468bae66d26c4572a2fc0d7fa5ce8e95207fc777f1dc9fca7f0cb7b",
+    "second.py": "083fa3097ea4b0e318d7afb7a857ccef5086101fde077671412b970ad8468ecf",
+    "train.py": "ee9d2cc51140c6843fcd54c9b59676253cceaf9daae3ad5103e836d045d46135"
+  },
+  "release": "MFASS V33",
+  "splits": {
+    "DEV": {
+      "N": 9664,
+      "backgrounds": 776,
+      "cluster_order_sha256": "3ee76b969a2866b8b676c335adb66e29d5831b35dc2f99f531fff248bbeeeeb9",
+      "clusters": 570,
+      "members_sha256": "eb1c6a20295e9accd206c590aef4a807a6c2e941f247ccfbb073ade640139fb2",
+      "positive": 358
+    },
+    "FIT": {
+      "N": 8565,
+      "backgrounds": 659,
+      "cluster_order_sha256": "c40cab1a38fd5063dd29a7ec5f8a2dd5d7f8c1b00a3d624af9c699d17fc3a3f1",
+      "clusters": 436,
+      "members_sha256": "fb044c2c19d89f40260f97d26ba8220e74a8f92c07092e3ff0d4a40f7e80ec77",
+      "positive": 301,
+      "public_id_fields_sha256": "73f03f554358fcf53370fe585c17c6b19d2463fd12e9b41a06eb54d37cea94c2"
+    },
+    "TEST": {
+      "N": 9275,
+      "backgrounds": 735,
+      "cluster_order_sha256": "04554e368ebba8f5d8eb66fd7aa25bb251ed874b8a8522b56f6c52d906d58635",
+      "clusters": 526,
+      "members_sha256": "b8dc10bd3b02460ba8febb88334b122b55ab7cf2acd1a24f619d93a045ffa0b1",
+      "positive": 381
+    }
+  }
+}

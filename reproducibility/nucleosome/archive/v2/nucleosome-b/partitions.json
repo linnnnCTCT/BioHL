@@ -1,0 +1,30 @@
+{
+  "dev": {
+    "blocks": 181,
+    "chromosomes": {
+      "1": 201,
+      "7": 812,
+      "14": 836
+    },
+    "data_sha256": "c97f4b675405948d26421f26c6ddd6bd7bbfdc4c9be606d599c5fcfc07397eb0",
+    "n": 1849,
+    "partition_sha256": "c717787cd844ec27b9eac035fdeddbd2dc76d94e572b1cd53d75de623d90aa86"
+  },
+  "train": {
+    "blocks": 621,
+    "chromosomes": {
+      "2": 810,
+      "3": 2344,
+      "4": 1236,
+      "5": 501,
+      "9": 374,
+      "10": 663,
+      "11": 601,
+      "12": 962,
+      "15": 856
+    },
+    "data_sha256": "ba13ccab9f7a46c1a3fee98ebb35c9e703751617754a9749641124242e9d297e",
+    "n": 8347,
+    "partition_sha256": "6cc40970ce44da2e90b2d2d6547b68f0ce3dd40e780e6b950af767be175b302c"
+  }
+}

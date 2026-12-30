@@ -1,0 +1,37 @@
+{
+  "all_finite": true,
+  "entry": "python3 -I -B .../launch.py inputs.csv out, invoking unmodified inference.py inputs.csv out --model all",
+  "fit_dev_overlap": 0,
+  "gate_sha256": "ecc35b2033197f6be6ecb81c3ed71d6c82cbc3cf552104229e02e1624b587e59",
+  "inference_start_utc": "2026-12-30T11:22:55.787941+00:00",
+  "labels_opened_in_this_assessment": false,
+  "models": [
+    "46",
+    "41",
+    "Compact88",
+    "K88",
+    "K88_ref",
+    "Rich88",
+    "V75",
+    "V75_ref",
+    "V88",
+    "V88_ref"
+  ],
+  "n": 1438,
+  "prediction_sha256": {
+    "41": "75f0ee89d73a6cfb30fbcff39648e60b195ffe5edd3d428019b387aaa31b4ecd",
+    "46": "cda261b3cc2426c28825ab11542fcf3977c9e4c2713d40ce7b3ff8299f19188c",
+    "Compact88": "be51635ea848fa83d5239155d799122803482e63d6dc8ad607038b5ea95e253f",
+    "K88": "6a5d51a95908e0bcf85cb7982c468ccd90a7f1ea6b57a2231c71567b2abe40df",
+    "K88_ref": "1fed95e045cccd2dfb1a235453328c8a06c5f474f914a1bcd6eab9cb0dc76d6f",
+    "Rich88": "4013cb53378d3659827f750045d45a5c8cb8b2a87c48f77ea2dd5adf6a33f79d",
+    "V75": "73648f672eb16f5bea2e9118cf9117c35d9c0b0aa24f5d956cdf79445af54818",
+    "V75_ref": "956e16b7feba61ab5f7a35401fb25aaed9244bd04d18879ae9ac5fa7c598bb29",
+    "V88": "3513725eaf49fa6c35aa16c77548a610a06e563892985bc206e0745845cd0c3a",
+    "V88_ref": "f29bc692cd71a31f9c14dd0b9dd6686d17cd2e092b681a388ad8ff04419f9952"
+  },
+  "source_sha256": "20b81c21732f333c37f078fd3825abddeae46a5fdeec8b2deb4419ba93bcacdb",
+  "unique_ids": 1438,
+  "unique_sequences": 1438,
+  "utc": "2026-12-30T11:22:57.140366+00:00"
+}

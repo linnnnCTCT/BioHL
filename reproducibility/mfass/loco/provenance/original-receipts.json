@@ -1,0 +1,122 @@
+{
+  "scope": "Selected fields transcribed from the original receipts. Digests identify the original local locks and packages. Their existence does not make the old score arrays available.",
+  "original_audit_sha256": "0098774c576e17518834ea950e897971456683c244ac6f6e9509e683330ac203",
+  "original_diagnostic_sha256": "9fa20b7fa23e3d92cfceff3048b20c1bdbc2b9f87510dc0c6212c74f8f0a0d4a",
+  "original_handoff_sha256": "80092dc16e41a0a4cb7ed90b738e51e3f1226e0e986c80dc19574f7b101af1c3",
+  "R1": {
+    "strict": "failed",
+    "technical_exception_joint": "failed",
+    "status": "HOLD",
+    "evaluation": "not_run",
+    "criteria_unchanged": true
+  },
+  "R1-REF": {
+    "plan_sha256": "38cc3c1ac6f3834f33a4a946360ade5bb8ad49ae47b9b2d8d98345b8e7c84dc3",
+    "H_lock_sha256": "c5ae01de547829379d5499269a23a7b5eeb799c99e8336b63c66a5933970be5e",
+    "LOCO_lock_sha256": "d726311d32068eae21a56901557b8ad856fe09bcd9c978c6fe9e394450b30607",
+    "aggregation_utc": "2026-12-30T15:26:41.344141+00:00"
+  },
+  "registered_utc": "2026-12-30T15:13:10.397072+00:00",
+  "H_score_lock_utc": "2026-12-30T15:14:28.272939+00:00",
+  "LOCO_labels_start_utc": "2026-12-30T15:14:40.942420+00:00",
+  "LOCO_score_lock_utc": "2026-12-30T15:26:22.508099+00:00",
+  "dev_n": 6540,
+  "technical_exception": {
+    "max_abs_DEV_AP_delta": 0.001,
+    "min_DEV_spearman": 0.999,
+    "preserve_winner": true
+  },
+  "author_replay": "Intel Xeon Platinum 8573C / AVX-512, OpenBLAS 0.3.30 SkylakeX",
+  "reference": {
+    "cpu": "AMD EPYC 7763 64-Core Processor",
+    "simd": "AVX2",
+    "blas": "OpenBLAS 0.3.30 Haswell",
+    "threads": 1
+  },
+  "dev": {
+    "A26": {
+      "same_host_both_directions_and_mean_exact": true,
+      "strict_byte_match": false,
+      "author_mean_sha256": "bdead5c29154d58efd56efed3cab9952a3a82247f3b5be9b5491c9aa9f13c111",
+      "reference_mean_sha256": "8448a01d15b2dcc834d2f8bc8e5c0add3a509d431e955ea4f6fbd6e8ed883b45",
+      "author_DEV_AP": 0.32355945931432056,
+      "reference_DEV_AP": 0.32372455123470795,
+      "DEV_AP_difference": 0.00016509192038738352,
+      "DEV_spearman": {
+        "mean": 0.9988494160007627,
+        "forward": 0.9991301959915765,
+        "reverse": 0.998993009142017
+      },
+      "DEV_max_abs_mean_difference": 0.015748587940595027,
+      "historical_runner_up": "A29",
+      "historical_runner_up_AP": 0.32115894674315865,
+      "historical_gap": 0.002400512571161917,
+      "exception_pass": false,
+      "prior_compatibility_spearman": 0.9986285366433473
+    },
+    "B30": {
+      "same_host_both_directions_and_mean_exact": true,
+      "strict_byte_match": false,
+      "author_mean_sha256": "999f565cb4c49b2f3e84f68c5170cd73c9bc3b87670c875a5e66ff304e8e9c3c",
+      "reference_mean_sha256": "0f2cae199d8adab7a440a5dd509d761dd197dfa478e2d935d6e3258276185494",
+      "author_DEV_AP": 0.25947184591855077,
+      "reference_DEV_AP": 0.25947184591855077,
+      "DEV_AP_difference": 0.0,
+      "DEV_spearman": {
+        "mean": 0.9999999999999999,
+        "forward": 1.0,
+        "reverse": 1.0
+      },
+      "DEV_max_abs_mean_difference": 1.6653345369377348e-16,
+      "historical_runner_up": "B29",
+      "historical_runner_up_AP": 0.24917089838832887,
+      "historical_gap": 0.010300947530221899,
+      "exception_pass": true,
+      "prior_compatibility_spearman": 0.9999999999999999
+    }
+  },
+  "recovered_inputs": {
+    "A26": {
+      "frozen_sha256": "cec2def9fa3c7240b97e961d6b5e851dafc8f3bdc35a9f89dc3a065a5a4e0d4b",
+      "author_package_sha256": "bf9749829003142491bc1ce0bc7eaf301cd119305b774e4863321960ec03cf8d",
+      "retained_original_files": {
+        "LAB_NOTES.md": "d6077bda248e837d5e20ed2e25a37f032093d25eafa76671ea63b6850cdcb553",
+        "LOCK.json": "599f9b94fc54b6d730ae932e263cae5326ecbf18815188bb7bcc5bf8adc01ee3",
+        "METHOD.md": "49e387f1f7ea899806408a01efe667854bcf7d6b78404ba6dcb5de67ef416287",
+        "entry.py": "4f05a43c9ca3d3f4b85400a099177d0560ad607c4d57362d11da4a9c71c65550",
+        "ledger.csv": "99f17dbe01be7318f865c08790959e7934b3427f31c8ab74e7b2c4b8b97beb6b",
+        "requirements.txt": "5c48d653751b7edc260cb925b00708a2f33f2b59988b46cb0766a7fd3a78ce57",
+        "audit/registrations.json": "f5747d2c3bca3ebd6c6ee84c9772715cc3a7988f042a236d0df398c3d4e663a9",
+        "audit/diagnostics.json": "ad2382e36d4675c5d78c4967624283ed4c5b55fbf3614d2920102e95ef6bf709",
+        "reproduce.py": "989e55b0da34419d23bb46602ddce88dac108f22db4d45ad6888fbcd987e036e",
+        "audit/contract.json": "537d46ce92855e36813206f9a95f0032df2d7818773c4edb28e4a4f009a4ab65",
+        "audit/replay.json": "a66e13ce6f9044815683e43e8e1add3acbf2da16b40aa7030e6e385392f93234",
+        "audit/resources.csv": "7754c3b95c4f894fe62c3d625b389de20d5b279988e425f029aeee31860847c8"
+      }
+    },
+    "B30": {
+      "frozen_sha256": "757b77c62857eb0deccaad2dd57443886b1ddce53fbe0bae038128d6b0ce6e08",
+      "author_package_sha256": "99e2dedda1e6c69498be66d402002e4de4d9ca6cb0cc56ba005c38f3ac7f9f6a",
+      "retained_original_files": {
+        "BATCHES.md": "79d0855bb3b2ade82ce156c87a79e24a34731cbeee0d59ddedad0b5785acea54",
+        "CANDIDATES.md": "a3ea040eb3ca7bc3aa706c874eccba7e8dc92c14fdd50d18ff669f8d53274278",
+        "LEDGER.csv": "d08c21717c359dec637db1a7b48f388f99c91287576869e41621eb53d7016d05",
+        "LOCK.json": "ac1fd7eab69663b5e9b5690bb580ef5a8b634180ad91e2ca65d31585b1614ecc",
+        "MODEL.md": "fab02c1921236b09e99462bee50af8d431c7305e2ed6822967e54b5b9166847c",
+        "entry.py": "cae532c99562785d9637b2b26912747e140e719f11d1dc6dcff89a89b15dc84e",
+        "requirements.txt": "f2872d684d500097760266c5eb6598e21c65178b1afe15bf3443d4bc31f37c03",
+        "reproduce.py": "b88d7b3078424b01e2a4fee92d045797238b806cf0cdfeba135952e80615d1f4",
+        "SUMMARY.md": "cc86efa9f6f39c3a11100f07acf82102c3a0f0dc20ec897b3a92c9b7f0fb0547"
+      }
+    }
+  },
+  "original_reference_cohort_archive_hash_available": false,
+  "numerical_observation": {
+    "evidence": "same AMD appliance, two numerical paths on DEV only, not a direct Intel intermediate comparison",
+    "A26_same_machine_fit_matrix_changed_columns": 3,
+    "A26_same_machine_different_tree_split_rules": 125,
+    "A26_trees": 150,
+    "compatibility": "Nehalem/SSE4.2 diagnostic only, never used for R1-REF"
+  },
+  "original_metrics_sha256": "1dc5b78dc47a6be753ad71273d6fc2a8fbd03e4ddde33b5a0b86ab9bf8d7f0e5"
+}

@@ -1,0 +1,95 @@
+{
+  "began": "2026-12-29T03:38:00+00:00",
+  "cv": 0.4213928910807357,
+  "dev": 0.4871957470309703,
+  "elapsed_s": 786.27,
+  "evaluations": [
+    {
+      "chromosomes": [
+        3,
+        5
+      ],
+      "complexity": {
+        "features": 1015,
+        "slopes": 1015
+      },
+      "fit_cpu_s": 0.910733,
+      "fit_wall_s": 0.911853,
+      "model_bytes": 1777397,
+      "n": 2845,
+      "pearson": 0.41460073681990556,
+      "predict_cpu_s": 0.27707,
+      "predict_wall_s": 0.277204,
+      "rmse": 0.7663401577800765,
+      "spearman": 0.4078482786963765
+    },
+    {
+      "chromosomes": [
+        2,
+        4,
+        11
+      ],
+      "complexity": {
+        "features": 1015,
+        "slopes": 1015
+      },
+      "fit_cpu_s": 0.75789,
+      "fit_wall_s": 0.759171,
+      "model_bytes": 1840757,
+      "n": 2647,
+      "pearson": 0.4404624071655855,
+      "predict_cpu_s": 0.218341,
+      "predict_wall_s": 0.218621,
+      "rmse": 0.7560721105990194,
+      "spearman": 0.4316017232332021
+    },
+    {
+      "chromosomes": [
+        9,
+        10,
+        12,
+        15
+      ],
+      "complexity": {
+        "features": 1015,
+        "slopes": 1015
+      },
+      "fit_cpu_s": 0.742428,
+      "fit_wall_s": 0.743307,
+      "model_bytes": 1774197,
+      "n": 2855,
+      "pearson": 0.4177098433576119,
+      "predict_cpu_s": 0.231211,
+      "predict_wall_s": 0.231354,
+      "rmse": 0.7873622333257261,
+      "spearman": 0.42472867131262837
+    },
+    {
+      "chromosomes": [
+        1,
+        7,
+        14
+      ],
+      "complexity": {
+        "features": 1015,
+        "slopes": 1015
+      },
+      "fit_cpu_s": 0.919547,
+      "fit_wall_s": 0.919982,
+      "model_bytes": 2687797,
+      "n": 1849,
+      "pearson": 0.48045641070220135,
+      "predict_cpu_s": 0.12211,
+      "predict_wall_s": 0.122349,
+      "rmse": 0.7573783657431645,
+      "spearman": 0.4871957470309703
+    }
+  ],
+  "finished": "2026-12-29T03:38:06+00:00",
+  "hypothesis": "Joint feature set with exact quadratic angular expansion",
+  "id": "30b",
+  "program_sha256": "1350b412e370e14a37e4a7d2040aab0bbe91a5e3c8315c0fae2a6618da89b6a9",
+  "rss_kib": 413148,
+  "score": 0.4433271763974806,
+  "source_bytes": 39804
+}

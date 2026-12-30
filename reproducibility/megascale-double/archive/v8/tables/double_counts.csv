@@ -1,0 +1,4 @@
+role,raw,distinct_codes,first_check,both_check,both_refs,also_two_singles,paired_refs
+train,125511,122208,115501,109280,116,100849,116
+test,22081,20851,19671,18574,20,16923,20
+val,11459,11454,10836,10282,17,9704,17

@@ -1,0 +1,103 @@
+{
+  "began": "2026-12-29T03:38:00+00:00",
+  "cv": 0.42064732749424677,
+  "dev": 0.4885087085109707,
+  "elapsed_s": 785.88,
+  "evaluations": [
+    {
+      "chromosomes": [
+        3,
+        5
+      ],
+      "complexity": {
+        "features": 155,
+        "kernel_axes": 40,
+        "landmarks": 300,
+        "slopes": 455
+      },
+      "fit_cpu_s": 0.683259,
+      "fit_wall_s": 0.684671,
+      "model_bytes": 842172,
+      "n": 2845,
+      "pearson": 0.4147160348402328,
+      "predict_cpu_s": 0.258789,
+      "predict_wall_s": 0.259237,
+      "rmse": 0.7658415480303231,
+      "spearman": 0.40709212974045483
+    },
+    {
+      "chromosomes": [
+        2,
+        4,
+        11
+      ],
+      "complexity": {
+        "features": 155,
+        "kernel_axes": 40,
+        "landmarks": 300,
+        "slopes": 455
+      },
+      "fit_cpu_s": 0.597862,
+      "fit_wall_s": 0.598271,
+      "model_bytes": 842172,
+      "n": 2647,
+      "pearson": 0.4401309612384276,
+      "predict_cpu_s": 0.237286,
+      "predict_wall_s": 0.237434,
+      "rmse": 0.7561483304803636,
+      "spearman": 0.4311477168289351
+    },
+    {
+      "chromosomes": [
+        9,
+        10,
+        12,
+        15
+      ],
+      "complexity": {
+        "features": 155,
+        "kernel_axes": 40,
+        "landmarks": 300,
+        "slopes": 455
+      },
+      "fit_cpu_s": 0.585056,
+      "fit_wall_s": 0.586149,
+      "model_bytes": 842172,
+      "n": 2855,
+      "pearson": 0.41668524890007436,
+      "predict_cpu_s": 0.252698,
+      "predict_wall_s": 0.252844,
+      "rmse": 0.7874789828029622,
+      "spearman": 0.4237021359133503
+    },
+    {
+      "chromosomes": [
+        1,
+        7,
+        14
+      ],
+      "complexity": {
+        "features": 155,
+        "kernel_axes": 40,
+        "landmarks": 300,
+        "slopes": 455
+      },
+      "fit_cpu_s": 0.852596,
+      "fit_wall_s": 0.853536,
+      "model_bytes": 842172,
+      "n": 1849,
+      "pearson": 0.48130926199745827,
+      "predict_cpu_s": 0.131719,
+      "predict_wall_s": 0.13171,
+      "rmse": 0.75699629088998,
+      "spearman": 0.4885087085109707
+    }
+  ],
+  "finished": "2026-12-29T03:38:05+00:00",
+  "hypothesis": "Joint feature set with compressed quantile geometry",
+  "id": "30a",
+  "program_sha256": "1350b412e370e14a37e4a7d2040aab0bbe91a5e3c8315c0fae2a6618da89b6a9",
+  "rss_kib": 277292,
+  "score": 0.4432677878331548,
+  "source_bytes": 39804
+}

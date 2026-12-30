@@ -1,0 +1,103 @@
+{
+  "began": "2026-12-29T03:34:33+00:00",
+  "cv": 0.4186251451869529,
+  "dev": 0.48504355245061853,
+  "elapsed_s": 578.19,
+  "evaluations": [
+    {
+      "chromosomes": [
+        3,
+        5
+      ],
+      "complexity": {
+        "features": 79,
+        "kernel_axes": 40,
+        "landmarks": 300,
+        "slopes": 379
+      },
+      "fit_cpu_s": 0.514921,
+      "fit_wall_s": 0.515301,
+      "model_bytes": 2584612,
+      "n": 2845,
+      "pearson": 0.4166751050752365,
+      "predict_cpu_s": 0.21284,
+      "predict_wall_s": 0.213125,
+      "rmse": 0.7646730787087754,
+      "spearman": 0.4046135844617127
+    },
+    {
+      "chromosomes": [
+        2,
+        4,
+        11
+      ],
+      "complexity": {
+        "features": 79,
+        "kernel_axes": 40,
+        "landmarks": 300,
+        "slopes": 379
+      },
+      "fit_cpu_s": 0.479765,
+      "fit_wall_s": 0.479751,
+      "model_bytes": 2647972,
+      "n": 2647,
+      "pearson": 0.4394432653072456,
+      "predict_cpu_s": 0.174902,
+      "predict_wall_s": 0.174889,
+      "rmse": 0.7564924098275762,
+      "spearman": 0.4304102345255717
+    },
+    {
+      "chromosomes": [
+        9,
+        10,
+        12,
+        15
+      ],
+      "complexity": {
+        "features": 79,
+        "kernel_axes": 40,
+        "landmarks": 300,
+        "slopes": 379
+      },
+      "fit_cpu_s": 0.446908,
+      "fit_wall_s": 0.448367,
+      "model_bytes": 2581412,
+      "n": 2855,
+      "pearson": 0.4131105973126176,
+      "predict_cpu_s": 0.195365,
+      "predict_wall_s": 0.195346,
+      "rmse": 0.7881457305027707,
+      "spearman": 0.4208516165735743
+    },
+    {
+      "chromosomes": [
+        1,
+        7,
+        14
+      ],
+      "complexity": {
+        "features": 79,
+        "kernel_axes": 40,
+        "landmarks": 300,
+        "slopes": 379
+      },
+      "fit_cpu_s": 0.735535,
+      "fit_wall_s": 0.73555,
+      "model_bytes": 3495012,
+      "n": 1849,
+      "pearson": 0.47912846199465275,
+      "predict_cpu_s": 0.134287,
+      "predict_wall_s": 0.134268,
+      "rmse": 0.758289400604903,
+      "spearman": 0.48504355245061853
+    }
+  ],
+  "finished": "2026-12-29T03:34:38+00:00",
+  "hypothesis": "Gaussianized marginals followed by spherical projection",
+  "id": "19b",
+  "program_sha256": "285eecdf45c9716f37f00a8cbffebd7d1483b8d1000e21d94ec063e0be41de33",
+  "rss_kib": 275176,
+  "score": 0.4407646142748414,
+  "source_bytes": 27173
+}

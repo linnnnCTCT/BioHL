@@ -1,0 +1,2 @@
+# V33-P 1.0.0 uses the Python standard library only.
+# Reference interpreter: CPython 3.12.14. No packages to install.

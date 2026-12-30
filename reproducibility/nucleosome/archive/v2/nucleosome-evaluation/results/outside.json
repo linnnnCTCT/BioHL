@@ -1,0 +1,43 @@
+{
+  "annotation_rows": 26620,
+  "annotation_sha256": "bee04f94321a42320c62feae646e230025ff15d040a43419d19aa944acead203",
+  "any_shared40_rows": 0,
+  "candidate_pairs": 23069,
+  "full_edit_le15": 0,
+  "grouping": {
+    "all37": {
+      "groups": 31,
+      "n": 37,
+      "size_histogram": {
+        "1": 30,
+        "7": 1
+      }
+    },
+    "natural29": {
+      "groups": 29,
+      "n": 29,
+      "size_histogram": {
+        "1": 29
+      }
+    },
+    "without601": {
+      "groups": 30,
+      "n": 36,
+      "size_histogram": {
+        "1": 29,
+        "7": 1
+      }
+    }
+  },
+  "lengths": {
+    "147": 37,
+    "187": 2,
+    "199": 1,
+    "211": 1,
+    "212": 1,
+    "272": 1,
+    "288": 1,
+    "300": 3
+  },
+  "workbook_sha256": "d5f60af56b64019b792735c6b259b16152433402c7526b7a80c1f72daec90be2"
+}

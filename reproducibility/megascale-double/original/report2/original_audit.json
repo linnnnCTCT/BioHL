@@ -1,0 +1,30 @@
+{
+  "pairs_recalculated": 2145,
+  "different_edges": 0,
+  "families": 31,
+  "family_and_structure": 23,
+  "sequence_only_graph_components": 2,
+  "union_components": 1,
+  "criterion_counts": {
+    "family": 140,
+    "cluster": 46,
+    "accession": 33,
+    "model": 148,
+    "exp": 133,
+    "sequence": 205
+  },
+  "global": 178,
+  "local": 102,
+  "run13": 36,
+  "edges": 271,
+  "sequence_only_edges": 120,
+  "between_structure_components": 116,
+  "above_threshold_but_global_nonpositive": 60,
+  "bridges": 4,
+  "cut_vertices": 4,
+  "without_all_bridges": 5,
+  "without_all_cut_vertices": 4,
+  "max_directly_disjoint": 23,
+  "max_design_at_capacity": 2,
+  "max_disjoint_with_3_design": 20
+}

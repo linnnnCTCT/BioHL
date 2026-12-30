@@ -1,0 +1,12 @@
+{
+  "agent_seconds": 550.9786810874939,
+  "best": "13c",
+  "best_S": 0.4449713255591574,
+  "finished": "2026-12-29T03:34:05+00:00",
+  "leader": "13c",
+  "leader_S": 0.4449713255591574,
+  "plan": "Can strand-odd motif imbalances supply useful even invariants without breaking RC symmetry?",
+  "round": 13,
+  "round_wall": 3.5577271299999893,
+  "stale": 0
+}

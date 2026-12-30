@@ -1,0 +1,12 @@
+{
+  "agent_seconds": 956.2593848705292,
+  "best": "30b",
+  "best_S": 0.45806975008105044,
+  "finished": "2026-12-29T03:40:51+00:00",
+  "leader": "30b",
+  "leader_S": 0.45806975008105044,
+  "plan": "Last budgeted challenge. Can actuation by slope, order or sparse regions complement the global robust fit?",
+  "round": 30,
+  "round_wall": 14.237442546000011,
+  "stale": 0
+}

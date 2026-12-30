@@ -1,0 +1,103 @@
+{
+  "began": "2026-12-29T03:37:45+00:00",
+  "cv": 0.4204282890454238,
+  "dev": 0.4868262604981918,
+  "elapsed_s": 770.37,
+  "evaluations": [
+    {
+      "chromosomes": [
+        3,
+        5
+      ],
+      "complexity": {
+        "features": 136,
+        "kernel_axes": 40,
+        "landmarks": 300,
+        "slopes": 436
+      },
+      "fit_cpu_s": 0.710674,
+      "fit_wall_s": 0.711072,
+      "model_bytes": 2586479,
+      "n": 2845,
+      "pearson": 0.4131238835667968,
+      "predict_cpu_s": 0.224007,
+      "predict_wall_s": 0.22459,
+      "rmse": 0.7664833294584915,
+      "spearman": 0.40573648487256186
+    },
+    {
+      "chromosomes": [
+        2,
+        4,
+        11
+      ],
+      "complexity": {
+        "features": 136,
+        "kernel_axes": 40,
+        "landmarks": 300,
+        "slopes": 436
+      },
+      "fit_cpu_s": 0.640384,
+      "fit_wall_s": 0.641571,
+      "model_bytes": 2649839,
+      "n": 2647,
+      "pearson": 0.43960676713176344,
+      "predict_cpu_s": 0.218468,
+      "predict_wall_s": 0.218624,
+      "rmse": 0.7563676964395012,
+      "spearman": 0.43075559896321697
+    },
+    {
+      "chromosomes": [
+        9,
+        10,
+        12,
+        15
+      ],
+      "complexity": {
+        "features": 136,
+        "kernel_axes": 40,
+        "landmarks": 300,
+        "slopes": 436
+      },
+      "fit_cpu_s": 0.624366,
+      "fit_wall_s": 0.624781,
+      "model_bytes": 2583279,
+      "n": 2855,
+      "pearson": 0.41740960055847093,
+      "predict_cpu_s": 0.216718,
+      "predict_wall_s": 0.21685,
+      "rmse": 0.7869882364128006,
+      "spearman": 0.4247927833004925
+    },
+    {
+      "chromosomes": [
+        1,
+        7,
+        14
+      ],
+      "complexity": {
+        "features": 136,
+        "kernel_axes": 40,
+        "landmarks": 300,
+        "slopes": 436
+      },
+      "fit_cpu_s": 0.83466,
+      "fit_wall_s": 0.835466,
+      "model_bytes": 3496879,
+      "n": 1849,
+      "pearson": 0.48031333731099246,
+      "predict_cpu_s": 0.121767,
+      "predict_wall_s": 0.122085,
+      "rmse": 0.7574629223416298,
+      "spearman": 0.4868262604981918
+    }
+  ],
+  "finished": "2026-12-29T03:37:50+00:00",
+  "hypothesis": "Remove pair residuals, keep lag and triple residuals",
+  "id": "29b",
+  "program_sha256": "22f13a19f01b541b9f85a22c9bfe136360375e59102ce91b0cf97eb572c7afb7",
+  "rss_kib": 275948,
+  "score": 0.44256094619634645,
+  "source_bytes": 39358
+}

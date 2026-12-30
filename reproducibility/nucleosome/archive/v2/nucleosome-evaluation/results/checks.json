@@ -1,0 +1,14 @@
+{
+  "independent": {
+    "dev_max_abs_error": 2.220446049250313e-16,
+    "dev_models": 33,
+    "test_chromosomes": 4,
+    "test_max_abs_error": 2.4424906541753444e-15,
+    "test_models": 9
+  },
+  "joint_prediction_and_target_match": true,
+  "stage1_exact_matches": {
+    "dev_sha256": 33,
+    "state_sha256": 33
+  }
+}

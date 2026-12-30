@@ -1,0 +1,10 @@
+.local/
+__pycache__/
+*.pyc
+.ruff_cache/
+.env
+*.npy
+*.npz
+*.pkl
+*.tsv
+*.gz

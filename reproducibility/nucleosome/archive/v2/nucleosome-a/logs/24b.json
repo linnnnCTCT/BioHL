@@ -1,0 +1,74 @@
+{
+  "S": 0.45376276254062053,
+  "code": {
+    "PROTOCOL.md": "dd4f6fce2992658f4b1064de656fe971ce94f6dd0868a69d4bbe94852128871f",
+    "data-lock.json": "bcf5e94dbbb75b189b9ceb9e6292b1409635096e8d39cfc963f906405fe816e3",
+    "features.py": "5e9b8ed586532bcdb57200de156729f17c098aaffbf29a459613b4500f650cd9",
+    "learn.py": "996e15b9924b2dfbe47d8a8d34442e539543862d302c8183e57d678ef117ea04",
+    "metrics.py": "ce5a9ba6cdfc6a66be0a65918307de5a8ded41dbd04c686fc36281d2e41af3d8",
+    "rounds/r24.py": "aa3f17e506e304387141685ef6af6d2f6cca23f28652fdd318f6c9801036765c",
+    "search.py": "1a73dbd8ed79f1aee3027c862e6afd655065342b10065b03b358cd62c406264d"
+  },
+  "cv": {
+    "pearson": 0.42080591727311273,
+    "rho": 0.41822452329175297,
+    "rmse": 0.7706665512364652
+  },
+  "dev": {
+    "pearson": 0.479798016183828,
+    "rho": 0.48930100178948815,
+    "rmse": 0.7577525979523599
+  },
+  "finished": "2026-12-29T03:37:56+00:00",
+  "folds": [
+    {
+      "pearson": 0.4110398794973547,
+      "rho": 0.4026079187042313,
+      "rmse": 0.766922583633151
+    },
+    {
+      "pearson": 0.4391348899386547,
+      "rho": 0.4370363831743823,
+      "rmse": 0.7565679037502187
+    },
+    {
+      "pearson": 0.41224298238332896,
+      "rho": 0.41502926799664536,
+      "rmse": 0.7885091663260261
+    }
+  ],
+  "id": "24b",
+  "nbytes": 2279,
+  "ncols": 203,
+  "peak_kib": 199392,
+  "resources": {
+    "cv_fit_predict": {
+      "cpu": 0.14660825900000019,
+      "wall": 0.14660433599999578
+    },
+    "dev_features": {
+      "cpu": 0.09670998399999986,
+      "wall": 0.09671605699998054
+    },
+    "fit": {
+      "cpu": 0.06258750300000004,
+      "wall": 0.06258088499998848
+    },
+    "predict": {
+      "cpu": 0.002669540999999942,
+      "wall": 0.0026651430000583787
+    },
+    "train_features": {
+      "cpu": 0.7073253239999999,
+      "wall": 0.7091099149999991
+    }
+  },
+  "scalars": 256,
+  "spec": {
+    "alpha": 100,
+    "blocks": "g ramp patch5 word2 word3 gc_spline gc_tri:2200 gc_runs:500 entropy:700 simplex:1400 end_contrast:950 ramp_tensor:1200 sat_ramp:1250",
+    "fit": "pls",
+    "idea": "Supervised Krylov latent-factor regression"
+  },
+  "started": "2026-12-29T03:37:55+00:00"
+}

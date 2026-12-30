@@ -1,0 +1,74 @@
+{
+  "S": 0.4492433244541224,
+  "code": {
+    "PROTOCOL.md": "dd4f6fce2992658f4b1064de656fe971ce94f6dd0868a69d4bbe94852128871f",
+    "data-lock.json": "bcf5e94dbbb75b189b9ceb9e6292b1409635096e8d39cfc963f906405fe816e3",
+    "features.py": "b870a1d5b8411326f942f666f21bcee0f3b8fb46210482716c54e44ce436fc7c",
+    "learn.py": "fb03fdbace52db5fd69486c604d80dc8ace5525fd69ed6140bc61d347f47181d",
+    "metrics.py": "ce5a9ba6cdfc6a66be0a65918307de5a8ded41dbd04c686fc36281d2e41af3d8",
+    "rounds/r17.py": "7e03959bac4a35faddbea1bae77f364879fb182758e85c094a5610ddafb37b98",
+    "search.py": "1a73dbd8ed79f1aee3027c862e6afd655065342b10065b03b358cd62c406264d"
+  },
+  "cv": {
+    "pearson": 0.42095066673051634,
+    "rho": 0.415775058225748,
+    "rmse": 0.7703679055092821
+  },
+  "dev": {
+    "pearson": 0.4818170543313609,
+    "rho": 0.48271159068249675,
+    "rmse": 0.757326228837151
+  },
+  "finished": "2026-12-29T03:35:07+00:00",
+  "folds": [
+    {
+      "pearson": 0.4113731780081799,
+      "rho": 0.40085510713022193,
+      "rmse": 0.7665063352258668
+    },
+    {
+      "pearson": 0.43714503162136253,
+      "rho": 0.43120742130210077,
+      "rmse": 0.7575367469737155
+    },
+    {
+      "pearson": 0.4143337905620066,
+      "rho": 0.4152626462449213,
+      "rmse": 0.7870606343282643
+    }
+  ],
+  "id": "17a",
+  "nbytes": 4250,
+  "ncols": 163,
+  "peak_kib": 207700,
+  "resources": {
+    "cv_fit_predict": {
+      "cpu": 0.2925469730000001,
+      "wall": 0.29255148400000053
+    },
+    "dev_features": {
+      "cpu": 0.06827929800000021,
+      "wall": 0.06827432099998987
+    },
+    "fit": {
+      "cpu": 0.13213848000000006,
+      "wall": 0.13213294399997721
+    },
+    "predict": {
+      "cpu": 0.00047688000000012387,
+      "wall": 0.0004758050000646108
+    },
+    "train_features": {
+      "cpu": 0.5037343040000002,
+      "wall": 0.5039308890000029
+    }
+  },
+  "scalars": 492,
+  "spec": {
+    "alpha": 160,
+    "blocks": "g word2 word3 patch5 gc_spline gc_tri:2200 gc_runs:500 entropy:700 simplex:1400 end_contrast:950",
+    "fit": "experts",
+    "idea": "Kernel-weighted fits on spatial features"
+  },
+  "started": "2026-12-29T03:35:06+00:00"
+}

@@ -1,0 +1,86 @@
+def digest(role,*items):
+ return hmac.new(seed,'\0'.join([role,*map(str,items)]).encode(),hashlib.sha256).hexdigest()
+def anon(role,k):return digest('anon-'+role,k)[:20]
+def graph(ids,edges):
+ p={x:x for x in ids}
+ def find(x):
+  if x!=p[x]:p[x]=find(p[x])
+  return p[x]
+ for u,v in edges:
+  a,b=sorted([find(u),find(v)]);p[b]=a
+ return {x:find(x) for x in ids}
+def read_meta():
+ y=pd.read_csv('work/both_cycles.csv.gz')
+ m=pd.read_csv('work/both_measured.csv.gz',usecols=['uid','code','ref','seq','mut_n'])
+ e=pd.read_csv('work/edges.csv',keep_default_na=False)
+ ids=sorted(set(y.ref));e=e[e.a.isin(ids)&e.b.isin(ids)]
+ st=graph(ids,[(r.a,r.b) for r in e.itertuples() if r.reasons and r.reasons!='sequence'])
+ h=graph(ids,[(r.a,r.b) for r in e.itertuples() if r.gid>=.5 or (r.lid>=.5 and r.local_cov>=.7) or r.exact>=13 or 'accession' in r.reasons])
+ assert len(set(st.values()))==23 and len(ids)==66
+ return y,m,st,h
+def run():
+ y,m,st,h=read_meta()
+ blocks=y.groupby(['ref','block','p','q']).size().reset_index(name='n')
+ blocks=blocks[blocks.n>=20].copy()
+ reps=defaultdict(list);comp={}
+ for ref,z in blocks.groupby('ref'):
+  pos=graph(set(z.p)|set(z.q),zip(z.p,z.q));nc=len(set(pos.values()))
+  for b in z.itertuples():comp[b.block]=ref+'_'+str(pos[b.p])
+  reps[h[ref]].append((-nc,-len(z),-int(z.n.sum()),sha(('S1-rep'+ref).encode()),ref))
+ keep=set(min(v)[-1] for v in reps.values())
+ b=blocks[blocks.ref.isin(keep)].copy()
+ b['component']=b.block.map(comp);b['cluster']=b.ref.map(st)
+ c=b.groupby('ref').component.nunique()
+ assert (len(keep),len(b),b.component.nunique(),int(b.n.sum()))==(48,157,102,32737)
+ names=['fit','dev','test']
+ roles={}
+ for r,n in sorted(c.items()):
+  comp_ids=sorted(set(b.loc[b.ref==r,'component']),key=lambda x:digest('component',x))
+  if n>=3:
+   extra=sorted(names,key=lambda u:digest('extra',r,u))
+   slots=names+extra*((n-3+2)//3)
+  else:
+   j=sorted(c[c==n].index,key=lambda x:digest('stratum',n,x)).index(r)
+   slots=(['fit',['test','dev'][j%2]] if n==2 else [['test','dev','fit'][j%3]])
+  roles.update(dict(zip(comp_ids,slots)))
+ b['split']=b.component.map(roles)
+ assert b.split.notna().all() and b.groupby('component').split.nunique().max()==1
+ y=y.merge(b[['block','component','cluster','split']],on='block',validate='many_to_one')
+ loc={};abrole=dict(zip(y.ab,y.split));assert y.ab.is_unique
+ for t in b.itertuples():
+  for j in (t.p,t.q):
+   assert loc.setdefault((t.ref,j),t.split)==t.split
+ singles=m[(m.mut_n==1)&m.ref.isin(keep)].copy()
+ singles['pos']=singles.code.str[1:-1].astype(int)
+ singles['split']=[loc.get((t.ref,t.pos)) for t in singles.itertuples()]
+ outside=singles[singles.split.isna()].copy()
+ outside['rank']=outside.uid.map(lambda x:digest('extra-single',x))
+ extra=outside.sort_values('rank').groupby('ref').head(128)
+ singles.loc[singles.uid.isin(extra.uid),'split']='fit'
+ singles=singles.dropna(subset=['split'])
+ srole=dict(zip(singles.uid,singles.split));role={**srole,**abrole}
+ assert all(role[t.a]==role[t.b]==role[t.ab]==t.split for t in y.itertuples())
+ idx=m[m.uid.isin(role)].copy()
+ idx['split']=idx.uid.map(role);idx['cluster']=idx.ref.map(st);idx['id']=idx.uid.map(lambda u:anon('var',u))
+ idx['background']=idx.ref.map(lambda u:anon('bg',u))
+ assert idx.id.is_unique and idx.uid.is_unique and idx.seq.is_unique
+ seq=m[m.mut_n==0].set_index('ref').seq.to_dict()
+ assert not set(idx.seq)&set(seq.values())
+ loci=defaultdict(set);windows=defaultdict(set)
+ for r in idx.itertuples():
+  s=seq[r.ref];d=[k+1 for k,(u,v) in enumerate(zip(s,r.seq)) if u!=v]
+  assert len(d)==r.mut_n and len(s)==len(r.seq)
+  for j in d:
+   loci[r.ref,j].add(r.split)
+   if 6<=j<=len(s)-5:windows[s[j-6:j+5]].add(r.split)
+ cross_sites=sum(len(ss)>1 for ss in loci.values())
+ cross_windows=sum(len(ss)>1 for ss in windows.values())
+ lineage=pd.read_csv('work/lineage.tsv.gz',sep='\t',usecols=['uid','raw_name','dna_hash','name'])
+ lineage=lineage[lineage.uid.isin(role)].copy();lineage['split']=lineage.uid.map(role)
+ cross_raw=int((lineage.groupby(['raw_name','dna_hash']).split.nunique()>1).sum())
+ cross_dna=int((lineage.groupby('dna_hash').split.nunique()>1).sum())
+ v=singles[singles.split=='fit'].groupby('ref').agg(n=('uid','size'),positions=('pos','nunique'))
+ assert keep==set(v.index)
+ info={'population':dict(references=len(keep),blocks=len(b),components=len(roles),cycles=len(y),structure_clusters=b.cluster.nunique()),'disjoint':dict(crossing_sites=cross_sites,cross_11mer=cross_windows,cross_raw=cross_raw,cross_DNA=cross_dna,duplicate_variants=int(idx.seq.duplicated().sum()),cross_constituents=int(sum(srole[r.a]!=r.split or srole[r.b]!=r.split for r in y.itertuples())),cross_components=int((b.groupby('component').split.nunique()>1).sum()),cross_blocks=int((y.groupby('block').split.nunique()>1).sum())),'fit_per_ref_min':dict(n=int(v.n.min()),positions=int(v.positions.min()))}
+ for fold in names:
+  z=b[b.split==fold];i=idx[idx.split==fold];ys=y[y.split==fold]

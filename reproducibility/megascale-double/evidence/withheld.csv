@@ -1,0 +1,40 @@
+artifact,status,source,sha256,bytes,verification
+A0.zip,custodian only,prediction seal,34a7196d1725648b50d4689752b2b97c941c4956aa1be7d192dc51f21af476a5,34836,Submission archive hash before hidden scoring
+A0.zip/prior/predict.py,restricted predictor,original author submission,a3395f27761ca06ffa1007e663fad566cfa46630e0dffa7ee7511b763059b932,4646,Submission seal and blind prediction manifest
+A0 artifact manifest,empty at freeze,original author submission,e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855,0,Digest covers the empty manifest. Source constants remain restricted.
+A0 blind predictions,private predictions,prediction seal,7d9cdf40a8118b57b01a093d4e19c2ed70b87dfd97e84cad2553ef612b821040,,Whole-file commitment covering 12679 rows
+A1.zip,custodian only,prediction seal,fec729a9a1a730b6121c0d01a66e74e663df83cb63f1d1f38ef4b43550b42c5f,30136354,Submission archive hash before hidden scoring
+A1.zip/submission/predict.py,restricted predictor,original author submission,a70f7a9707bcb7acdd90acc7ef6a70ce7e6186efbcb0a2883048f4bf0eca5914,8625,Submission seal and blind prediction manifest
+A1.zip/submission/frozen/model.json,restricted estimated artifact,original author submission,f8c3f93a7e2d1bc5cf850bc20f752b5d96c5e90fddc257f66371b64b3f5ac9e0,2131,Recorded model SHA-256 and directory fingerprint
+A1 blind predictions,private predictions,prediction seal,0298d59fdd5fe128105d519511a64f3c2fa900823db3df9426240fcbecca72de,,Whole-file commitment covering 12679 rows
+B0.zip,custodian only,prediction seal,f5c476926c007ce83a0ca39463ec37fd05abcd780f16070a44dca3cbc76be714,42220,Submission archive hash before hidden scoring
+B0.zip/prior/predict.py,restricted predictor,original author submission,800fda7ec4f839e15d8f84c0fb95edcd7db99c8e5cf37838025152d7d946c83a,4629,Submission seal and blind prediction manifest
+B0 artifact manifest,empty at freeze,original author submission,e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855,0,Digest covers the empty manifest. Source constants remain restricted.
+B0 blind predictions,private predictions,prediction seal,2b90f8bdff869e8854f71f58d8d4a059a14fa073401d408d1f6cb97ca5ba2e6d,,Whole-file commitment covering 12679 rows
+B1.zip,custodian only,prediction seal,1f0087f5bfab39b0d8f4cb90dbe51a40f0121fd08680d8f8b4c3d3f058f7db09,387940,Submission archive hash before hidden scoring
+B1.zip/best/predict.py,restricted predictor,original author submission,de4c65a15b176c81774eac8e02e59d826e2bd8ac0dd4ffb8f75663323f3be15d,5290,Submission seal and blind prediction manifest
+B1 artifact manifest,empty at freeze,original author submission,e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855,0,Digest covers the empty manifest. Source constants remain restricted.
+B1 blind predictions,private predictions,prediction seal,ce58afb3ec7e01c8ab1d35321db845c54fd4dcbaf63f858aa1ce511b8cb8ba7b,,Whole-file commitment covering 12679 rows
+S1-author-feedback.zip,"sealed, excluded from GitHub",archive manifest,009207c3ba95a62e5307cc3b91c842a66575b6648281c0626d5252aa1e90e9b1,1692844,Custodial ZIP receipt
+S1-author-feedback.zip/feedback/dev.csv,restricted rows,archive manifest,ec4e762eadae2d04a3c41642f391b598ee05e8a071113f671f0fbedd32bfd54f,1452697,Whole-member commitment
+S1-author-feedback.zip/feedback/fit.csv,restricted rows,archive manifest,cabdb20e6dcaee64d69f67f2b2f2bed1a4b5a4cb306c6be2a03ff521194b1ece,1870245,Whole-member commitment
+S1-author-zero.zip,"sealed, excluded from GitHub",archive manifest,8d57e5b2936e6e22092125eef8b20a5871a3ff33d7e6071b3c9ae8162c2721d7,1223370,Custodial ZIP receipt
+S1-author-zero.zip/data/dev.csv,restricted rows,archive manifest,58e45c07617feb7d01fd32e0a906f26fa5f0dfe91bd4c6f4514920008905a517,2636427,Whole-member commitment
+S1-author-zero.zip/data/fit.csv,restricted rows,archive manifest,4956e3bb8cb3414885deb9e5e74829f2e083820bfdf11a8cedf87de7b96b989c,3498044,Whole-member commitment
+sealed-holdout.zip,"sealed, excluded from GitHub",archive manifest,88871c5f332aece294da450db401a5b0183b14948e5080501b494df54f53b917,1306016,Custodial ZIP receipt
+sealed-holdout.zip/data/private.csv,restricted rows,archive manifest,53ef96a555e05ccc97427e4176ff3106f347d463eda0462e9262af249fbe8317,2720136,Whole-member commitment
+sealed-holdout.zip/truth/private.csv,restricted rows,archive manifest,a676942eb3de2ebddc39549434db688a461735e3db85e81d2d38e96fa600a061,1489589,Whole-member commitment
+locked assignment.csv,restricted membership,original/report2/assignment.json,76db6d3208119132b42695cf5b9bb484e96f49c026606844314b3695695ce5b3,,Full table digest
+locked blocks.csv,restricted membership,original/report2/assignment.json,2248e1359249b8182104a5f005cffd16cb3afb59ac906eee640dc9776c97baa2,,Full table digest
+locked cycles.csv,restricted membership,original/report2/assignment.json,f98193364fdbfe00b9f90b9df512d5d001e3d522e2a8e351a4aa840c96213857,,Full table digest
+scripts/audit.py,embedded reference identifiers,custody Git,f887bb8faca3f4eb7b04cd75fe22f5b86e5ea28d03ae392b79379ff631b62808,7599,Whole-file digest from the V6-S1 custody snapshot
+scripts2/assign.py,private allocation context and embedded reference identifiers,custody Git,ff1b49d037998fdce0efc974d39215da64b955cefca966e91fcfd25682d4ff90,6924,Whole-file digest from the V6-S1 custody snapshot
+scripts2/check_original.py,embedded reference identifiers,custody Git,c4fd3f0cfec27fdae215662bf8eeac9c21da12012f30c7efb8161016bddf2e95,4943,Whole-file digest from the V6-S1 custody snapshot
+evaluation/outcomes.py,private release path and reference identifiers,custody Git,b3efe1d6fb98f773c9930937e74340f1d0c5ce1d43690b3294b4f8eaec715877,3446,Whole-file digest from the V6-S1 custody snapshot
+evaluation/prediction_seal.json,private run paths and control inventory,custody Git,eecedf0ce76e42e7dca2a45215145a60c95c575718d35d5cb310206cc9db0def,5347,Whole-file digest from the V6-S1 custody snapshot
+report2/archive_manifest.json,private package manifest,custody Git,671f2b4fa319aa34c23c0754110a756ff68ffc802e429607248044ff7b57786c,2061,Whole-file digest from the V6-S1 custody snapshot
+report2/commitment.json,private key commitment file,custody Git,910cc220716d91733a85905b9c519a5ed2464a52023a25b36cdd55da5af7eaac,174,Whole-file digest from the V6-S1 custody snapshot
+"reviewed eligibility roster, lineage, coordinates and sample joins",restricted mapping,custodial screening,,,See original/report/manifest.json and original/report2/assignment.json for inventory and split commitments
+per-round detailed diagnostic records and private DEV outputs,restricted records,author submissions and recorded replay,,,"See evidence/iterations.csv for registration, decision, result and prediction file commitments"
+verbatim coordinator messages specific to each phase,complete transcript not documented in the eligible archive,archived project materials,,,Use the issued common files and disclosed historical rewrites separately
+"platform prompts, credentials and allocation key",excluded,,,,No reconstruction or access details provided

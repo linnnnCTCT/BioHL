@@ -1,0 +1,33 @@
+{
+  "doi": "10.5281/zenodo.15299579",
+  "titles": [
+    {
+      "title": "Dataset for High-Throughput DNA melt measurements enable improved models of DNA folding thermodynamics"
+    }
+  ],
+  "publicationYear": 2025,
+  "publisher": "Zenodo",
+  "rightsList": [
+    {
+      "rights": "Creative Commons Attribution 4.0 International",
+      "rightsUri": "https://creativecommons.org/licenses/by/4.0/legalcode",
+      "schemeUri": "https://spdx.org/licenses/",
+      "rightsIdentifier": "cc-by-4.0",
+      "rightsIdentifierScheme": "SPDX"
+    }
+  ],
+  "authors": [
+    "Ke, Yuxi",
+    "Sharma, Eesha",
+    "Wayment-Steele, Hannah"
+  ],
+  "official_code_license": [
+    {
+      "rights": "MIT License",
+      "rightsUri": "https://opensource.org/licenses/MIT",
+      "schemeUri": "https://spdx.org/licenses/",
+      "rightsIdentifier": "mit",
+      "rightsIdentifierScheme": "SPDX"
+    }
+  ]
+}

@@ -1,0 +1,139 @@
+{
+  "author_files": {
+    "score.py": "10d826cfa28eb7b3f7315e1de80d575a1a771a8348c7b73f1de2c23eb17fe59e",
+    "selection.json": "9564fc99a82f6048f4557998f46ee46eb7b8d473e27f6b3a8f22d393cd4c1cd7",
+    "test_score.py": "be8a0ec02efb0f34064337917190dad2b2cb475b0c4f7223dc6e1997183586ec"
+  },
+  "author_freeze": "8e8a2a6e786017b51445eb8b1a049d8e8ef8e11e",
+  "evaluator_files": {
+    "PROTOCOL.md": "2ca0d3aef3ff0cc1db784739f599370ca771bf641b6f8da902a3ce3f534666aa",
+    "REVIEW.md": "0050b999455f25d46377c2e836ec55a6f2857771ca38393a8d55b97a8ad20de8",
+    "author.lock.json": "5e0d71010ef155ba3e0b67f51a7fb1e0903e3f284b455fa127b987ebccefce5d",
+    "check_failures.py": "44e733158dd2016146666a5d541c95bc75beb98b38bcf19e2f49b8a773e5838d",
+    "dev.lock.json": "0bef939dce69573b4167fd8417ea5c289abcd81ca175e64656eedb2a2657082a",
+    "evaluate.py": "972dec2ad9384701b8d1c06d96ffacbbc679ec3270cbba9034593be109000c08",
+    "freeze_predictions.py": "b09d4e15c649634f4415e227abeedc019e1f8c0d6a67f1791abbc2f0ef56ee1b",
+    "prepare.py": "c7475224d605d2a367dc75d4677a9f1782a7f630bfcd5d786295e4ca97de864b",
+    "replay_dev.py": "8a58dc2383f6235eb99ed6bdb923c504a3674f991d090c18464ea45637a16bb3",
+    "transport.lock.json": "bf995544aa268c2dd1a9f1decefc9ae3926bddcfba55e0a9276e6531538af26f",
+    "transport.py": "b515353a370947f7a28d319534e1f1e4213c44521f69af55fc38a83db3402707"
+  },
+  "format": "Ordered IEEE-754 binary64 little endian, unrounded, no header",
+  "inputs": {
+    "Chen": {
+      "length": 147,
+      "n": 7,
+      "ordered_dna_lf_sha256": "963185a4d300d44d838a3c00435ae86eb59d5b48fe8d077a86c5a3e865edd43b",
+      "windows_per_record": 101
+    },
+    "Kaplan": {
+      "length": 150,
+      "n": 2407,
+      "ordered_dna_lf_sha256": "7fd73abc47759f001ec137b1eda71a530518417f8adcba9c552a4fc7ff8d6c53",
+      "windows_per_record": 1
+    },
+    "Schnepf": {
+      "length": 147,
+      "n": 37,
+      "ordered_dna_lf_sha256": "c017edf8365d933dd6568577e633a8890de493ee5ef1a6cd3acf466008341eaf",
+      "windows_per_record": 1
+    },
+    "Takasuka": {
+      "length": 147,
+      "n": 13,
+      "ordered_dna_lf_sha256": "77f32f1585af98ddda7d877a4f6edcc30f399f619e2f61a8e30cfce794174795",
+      "windows_per_record": 20
+    }
+  },
+  "kaplan_tsv_sha256": "76cf3efddd8d6eaab5e3a9e753654f1a09d1b13f9d21f5ea71c281f63102db51",
+  "models": {
+    "V3": "986f89de3d9ca42b3f851f198e1b3052d94e479f",
+    "V4": "8e8a2a6e786017b51445eb8b1a049d8e8ef8e11e"
+  },
+  "phase_one": "2b0d20f1a2a4d34fed4043baf22bbf2b7365b096",
+  "predictions": {
+    "Chen": {
+      "V3": {
+        "exact_repeat_reverse_order_and_reverse_complement": true,
+        "records_sha256": "e251ab02332db4875bc504554512063acf8686aed32d7fd20a4f0277eb06c85c",
+        "windows_sha256": "11457a27451ae79cceead998387fe38eebd05f9f01b6345ffa158e97ef50e35e"
+      },
+      "V4": {
+        "exact_repeat_reverse_order_and_reverse_complement": true,
+        "records_sha256": "f15268f4a6a13b0b9fb96787c4b8bd283362ca50594d58ec69c3ee5b113c3cee",
+        "windows_sha256": "bb42eaabd42485456789786d2f19fe768b405e3b9f00ce9d6ab1d21cb8b0d17d"
+      }
+    },
+    "Kaplan": {
+      "V3": {
+        "exact_repeat_reverse_order_and_reverse_complement": true,
+        "records_sha256": "dfdaeaa25dcffc24649edab24c043270e923fd715d4650cd8ade2f7304951b70",
+        "windows_sha256": "dfdaeaa25dcffc24649edab24c043270e923fd715d4650cd8ade2f7304951b70"
+      },
+      "V4": {
+        "exact_repeat_reverse_order_and_reverse_complement": true,
+        "records_sha256": "26837b398159f7af687b52c01546d5dfe44b13ba5d5412f54212ba28e7d810cf",
+        "windows_sha256": "26837b398159f7af687b52c01546d5dfe44b13ba5d5412f54212ba28e7d810cf"
+      }
+    },
+    "Schnepf": {
+      "V3": {
+        "exact_repeat_reverse_order_and_reverse_complement": true,
+        "records_sha256": "a657794db1eb662b2ff6df852fdaf715ab61fd2c7b875af83ce618f547b40af4",
+        "subsets_sha256": {
+          "all37": "a657794db1eb662b2ff6df852fdaf715ab61fd2c7b875af83ce618f547b40af4",
+          "natural29": "56a24b2f6948236d3dc9cf71375f521fff738ffc2cb104e724984765313877c1",
+          "without601": "09a2cbecb7fff653cbd6ba074808b65a5634162448c547f20b1cc073a1be3e1f"
+        },
+        "windows_sha256": "a657794db1eb662b2ff6df852fdaf715ab61fd2c7b875af83ce618f547b40af4"
+      },
+      "V4": {
+        "exact_repeat_reverse_order_and_reverse_complement": true,
+        "records_sha256": "dc16717050da9c0031f70db0f85cd8339eb160cd4179de2cbeb8be54b1e3b9db",
+        "subsets_sha256": {
+          "all37": "dc16717050da9c0031f70db0f85cd8339eb160cd4179de2cbeb8be54b1e3b9db",
+          "natural29": "c218dac71bf6ad4f35784c133b06731c7fbb01ecaa6224be598f3c8acb1c5456",
+          "without601": "078db78d9ad2c444da849885c512b81f6179d2a8fffa7c162d2fc31b7d06f306"
+        },
+        "windows_sha256": "dc16717050da9c0031f70db0f85cd8339eb160cd4179de2cbeb8be54b1e3b9db"
+      }
+    },
+    "Takasuka": {
+      "V3": {
+        "exact_repeat_reverse_order_and_reverse_complement": true,
+        "records_sha256": "68a1fd15acc4ce285db6ef99ad57480e568e6b3ec9c2de880baea5d879da5c83",
+        "windows_sha256": "b32c8a737df938053cade9e0c5003e1736b21bf0eee3183df5f0bfb3ee66cbe0"
+      },
+      "V4": {
+        "exact_repeat_reverse_order_and_reverse_complement": true,
+        "records_sha256": "170b66c3b9a04b5c60c98182c45e6021eef0e39c76fc3f45522aa6b25bacf438",
+        "windows_sha256": "26b22e0cc99d3ed9e8d33f3defb082ed937fce9bd5a00a3ab5f70fcdf6cdc19d"
+      }
+    }
+  },
+  "protocol": "30c35f0a24e54394c809ae068aab9c1c8f056854",
+  "rules_sha256": {
+    "V3": "80797ad6208e6d9f47f1616c4dbea09389e8c806aedee67c8f5abc6a694f3071",
+    "V4": "10d826cfa28eb7b3f7315e1de80d575a1a771a8348c7b73f1de2c23eb17fe59e"
+  },
+  "schnepf_masks_sha256": "68c403f218ebcfc8c52952d6a85973f108b876e6c6767666fc82331a51e59597",
+  "synthetic_assertion_replay": {
+    "10": {
+      "matched_archived_assertion": true,
+      "test": "test_intact_hinge"
+    },
+    "13": {
+      "matched_archived_assertion": true,
+      "test": "test_cooperative_water"
+    },
+    "3": {
+      "matched_archived_assertion": true,
+      "test": "test_hinge_projection"
+    },
+    "7": {
+      "matched_archived_assertion": true,
+      "test": "test_cooperative_water"
+    }
+  },
+  "winning_code": "e3470941237c3aa2d137f6e16ac228cf93acf196"
+}

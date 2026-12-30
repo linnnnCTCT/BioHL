@@ -1,0 +1,74 @@
+{
+  "S": 0.45365815688335365,
+  "code": {
+    "PROTOCOL.md": "dd4f6fce2992658f4b1064de656fe971ce94f6dd0868a69d4bbe94852128871f",
+    "data-lock.json": "bcf5e94dbbb75b189b9ceb9e6292b1409635096e8d39cfc963f906405fe816e3",
+    "features.py": "9e3c332c31a224952bb800c78da02f6172f1f064bc0055b5613ec4efa5deeef5",
+    "learn.py": "fb03fdbace52db5fd69486c604d80dc8ace5525fd69ed6140bc61d347f47181d",
+    "metrics.py": "ce5a9ba6cdfc6a66be0a65918307de5a8ded41dbd04c686fc36281d2e41af3d8",
+    "rounds/r18.py": "1d7f0e74572a3eb630008f658765c08c14ac3e7c13a5a7d6993ff13666550abb",
+    "search.py": "1a73dbd8ed79f1aee3027c862e6afd655065342b10065b03b358cd62c406264d"
+  },
+  "cv": {
+    "pearson": 0.42226108825972775,
+    "rho": 0.41718157083507296,
+    "rmse": 0.7699624095526983
+  },
+  "dev": {
+    "pearson": 0.4859115856587993,
+    "rho": 0.49013474293163434,
+    "rmse": 0.7551230880605155
+  },
+  "finished": "2026-12-29T03:35:28+00:00",
+  "folds": [
+    {
+      "pearson": 0.41089585105458604,
+      "rho": 0.4005962313372528,
+      "rmse": 0.7668627359951394
+    },
+    {
+      "pearson": 0.4408121790886195,
+      "rho": 0.4335544501205236,
+      "rmse": 0.7559638012883984
+    },
+    {
+      "pearson": 0.4150752346359776,
+      "rho": 0.4173940310474424,
+      "rmse": 0.7870606913745568
+    }
+  ],
+  "id": "18a",
+  "nbytes": 1782,
+  "ncols": 200,
+  "peak_kib": 207936,
+  "resources": {
+    "cv_fit_predict": {
+      "cpu": 0.07708070200000017,
+      "wall": 0.07707795700002862
+    },
+    "dev_features": {
+      "cpu": 0.06410204299999989,
+      "wall": 0.06411295099997005
+    },
+    "fit": {
+      "cpu": 0.02762127000000003,
+      "wall": 0.027645362999919598
+    },
+    "predict": {
+      "cpu": 0.00010941000000008749,
+      "wall": 0.00010903199995482282
+    },
+    "train_features": {
+      "cpu": 0.5090872629999998,
+      "wall": 0.5095054820000087
+    }
+  },
+  "scalars": 201,
+  "spec": {
+    "alpha": 100,
+    "blocks": "word2 word3 patch5 gc_spline gc_tri:2200 gc_runs:500 entropy:700 simplex:1400 end_contrast:950 ramp_tensor:1200 sat_ramp:1250",
+    "fit": "ridge",
+    "idea": "Joint ramp and nonlinear gradient strength"
+  },
+  "started": "2026-12-29T03:35:27+00:00"
+}

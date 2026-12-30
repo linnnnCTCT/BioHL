@@ -1,0 +1,103 @@
+{
+  "began": "2026-12-29T03:37:29+00:00",
+  "cv": 0.4192927552883317,
+  "dev": 0.48852249345895143,
+  "elapsed_s": 755.05,
+  "evaluations": [
+    {
+      "chromosomes": [
+        3,
+        5
+      ],
+      "complexity": {
+        "features": 159,
+        "kernel_axes": 40,
+        "landmarks": 300,
+        "slopes": 459
+      },
+      "fit_cpu_s": 0.677883,
+      "fit_wall_s": 0.678371,
+      "model_bytes": 2587244,
+      "n": 2845,
+      "pearson": 0.409738381027852,
+      "predict_cpu_s": 0.268859,
+      "predict_wall_s": 0.268983,
+      "rmse": 0.7685268210502022,
+      "spearman": 0.40415990452053807
+    },
+    {
+      "chromosomes": [
+        2,
+        4,
+        11
+      ],
+      "complexity": {
+        "features": 159,
+        "kernel_axes": 40,
+        "landmarks": 300,
+        "slopes": 459
+      },
+      "fit_cpu_s": 0.668173,
+      "fit_wall_s": 0.668719,
+      "model_bytes": 2650604,
+      "n": 2647,
+      "pearson": 0.43999438510146677,
+      "predict_cpu_s": 0.273876,
+      "predict_wall_s": 0.274013,
+      "rmse": 0.7562093157215899,
+      "spearman": 0.430808147556926
+    },
+    {
+      "chromosomes": [
+        9,
+        10,
+        12,
+        15
+      ],
+      "complexity": {
+        "features": 159,
+        "kernel_axes": 40,
+        "landmarks": 300,
+        "slopes": 459
+      },
+      "fit_cpu_s": 0.583911,
+      "fit_wall_s": 0.586047,
+      "model_bytes": 2584044,
+      "n": 2855,
+      "pearson": 0.41652202363243657,
+      "predict_cpu_s": 0.238577,
+      "predict_wall_s": 0.238658,
+      "rmse": 0.787537053981811,
+      "spearman": 0.42291021378753113
+    },
+    {
+      "chromosomes": [
+        1,
+        7,
+        14
+      ],
+      "complexity": {
+        "features": 159,
+        "kernel_axes": 40,
+        "landmarks": 300,
+        "slopes": 459
+      },
+      "fit_cpu_s": 1.062342,
+      "fit_wall_s": 1.063233,
+      "model_bytes": 3497644,
+      "n": 1849,
+      "pearson": 0.48074959495781805,
+      "predict_cpu_s": 0.150825,
+      "predict_wall_s": 0.150807,
+      "rmse": 0.7572577659046418,
+      "spearman": 0.48852249345895143
+    }
+  ],
+  "finished": "2026-12-29T03:37:35+00:00",
+  "hypothesis": "Combine pooled residuals with sign reversals across gaps",
+  "id": "28b",
+  "program_sha256": "6474feb44ad93cdc5125ed4efa850c1b2573afc07a7bac530f98bd1e742d2f52",
+  "rss_kib": 281132,
+  "score": 0.4423693346785383,
+  "source_bytes": 38847
+}

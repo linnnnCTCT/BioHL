@@ -1,0 +1,103 @@
+{
+  "began": "2026-12-29T03:35:33+00:00",
+  "cv": 0.41945933459378476,
+  "dev": 0.48463134994910195,
+  "elapsed_s": 638.53,
+  "evaluations": [
+    {
+      "chromosomes": [
+        3,
+        5
+      ],
+      "complexity": {
+        "features": 79,
+        "kernel_axes": 40,
+        "landmarks": 300,
+        "slopes": 379
+      },
+      "fit_cpu_s": 0.616096,
+      "fit_wall_s": 0.616104,
+      "model_bytes": 2584635,
+      "n": 2845,
+      "pearson": 0.4173649832488623,
+      "predict_cpu_s": 0.221648,
+      "predict_wall_s": 0.221612,
+      "rmse": 0.764582444046544,
+      "spearman": 0.4055687909952398
+    },
+    {
+      "chromosomes": [
+        2,
+        4,
+        11
+      ],
+      "complexity": {
+        "features": 79,
+        "kernel_axes": 40,
+        "landmarks": 300,
+        "slopes": 379
+      },
+      "fit_cpu_s": 0.629744,
+      "fit_wall_s": 0.629726,
+      "model_bytes": 2647995,
+      "n": 2647,
+      "pearson": 0.43975969028261974,
+      "predict_cpu_s": 0.202281,
+      "predict_wall_s": 0.202272,
+      "rmse": 0.7563198376361224,
+      "spearman": 0.43069342443536296
+    },
+    {
+      "chromosomes": [
+        9,
+        10,
+        12,
+        15
+      ],
+      "complexity": {
+        "features": 79,
+        "kernel_axes": 40,
+        "landmarks": 300,
+        "slopes": 379
+      },
+      "fit_cpu_s": 0.614708,
+      "fit_wall_s": 0.614699,
+      "model_bytes": 2581435,
+      "n": 2855,
+      "pearson": 0.41407688826833566,
+      "predict_cpu_s": 0.197426,
+      "predict_wall_s": 0.197418,
+      "rmse": 0.7884369082589888,
+      "spearman": 0.4221157883507515
+    },
+    {
+      "chromosomes": [
+        1,
+        7,
+        14
+      ],
+      "complexity": {
+        "features": 79,
+        "kernel_axes": 40,
+        "landmarks": 300,
+        "slopes": 379
+      },
+      "fit_cpu_s": 0.91925,
+      "fit_wall_s": 0.920225,
+      "model_bytes": 3495035,
+      "n": 1849,
+      "pearson": 0.47956388161642033,
+      "predict_cpu_s": 0.112377,
+      "predict_wall_s": 0.112468,
+      "rmse": 0.7578436615472368,
+      "spearman": 0.48463134994910195
+    }
+  ],
+  "finished": "2026-12-29T03:35:38+00:00",
+  "hypothesis": "Continuous bounded influence in the projected space",
+  "id": "22c",
+  "program_sha256": "d363ca8b9974a1fe6904e359c16b8b9d36fed41151b1162245416798b1242bf3",
+  "rss_kib": 275216,
+  "score": 0.4411833397122238,
+  "source_bytes": 30760
+}

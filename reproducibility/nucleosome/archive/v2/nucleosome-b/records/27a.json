@@ -1,0 +1,103 @@
+{
+  "began": "2026-12-29T03:37:12+00:00",
+  "cv": 0.4205059348935412,
+  "dev": 0.48808561606191003,
+  "elapsed_s": 736.77,
+  "evaluations": [
+    {
+      "chromosomes": [
+        3,
+        5
+      ],
+      "complexity": {
+        "features": 143,
+        "kernel_axes": 40,
+        "landmarks": 300,
+        "slopes": 443
+      },
+      "fit_cpu_s": 0.551591,
+      "fit_wall_s": 0.55159,
+      "model_bytes": 2586704,
+      "n": 2845,
+      "pearson": 0.4145439454993527,
+      "predict_cpu_s": 0.21881,
+      "predict_wall_s": 0.218778,
+      "rmse": 0.7659315732160011,
+      "spearman": 0.4066585824552471
+    },
+    {
+      "chromosomes": [
+        2,
+        4,
+        11
+      ],
+      "complexity": {
+        "features": 143,
+        "kernel_axes": 40,
+        "landmarks": 300,
+        "slopes": 443
+      },
+      "fit_cpu_s": 0.527083,
+      "fit_wall_s": 0.527473,
+      "model_bytes": 2650064,
+      "n": 2647,
+      "pearson": 0.44031182730408014,
+      "predict_cpu_s": 0.186376,
+      "predict_wall_s": 0.186357,
+      "rmse": 0.7560787377312964,
+      "spearman": 0.4310288989487354
+    },
+    {
+      "chromosomes": [
+        9,
+        10,
+        12,
+        15
+      ],
+      "complexity": {
+        "features": 143,
+        "kernel_axes": 40,
+        "landmarks": 300,
+        "slopes": 443
+      },
+      "fit_cpu_s": 0.522458,
+      "fit_wall_s": 0.526659,
+      "model_bytes": 2583504,
+      "n": 2855,
+      "pearson": 0.4165797802529088,
+      "predict_cpu_s": 0.226968,
+      "predict_wall_s": 0.227202,
+      "rmse": 0.7874813222620644,
+      "spearman": 0.4238303232766411
+    },
+    {
+      "chromosomes": [
+        1,
+        7,
+        14
+      ],
+      "complexity": {
+        "features": 143,
+        "kernel_axes": 40,
+        "landmarks": 300,
+        "slopes": 443
+      },
+      "fit_cpu_s": 0.872346,
+      "fit_wall_s": 0.873376,
+      "model_bytes": 3497104,
+      "n": 1849,
+      "pearson": 0.4801818533456978,
+      "predict_cpu_s": 0.117184,
+      "predict_wall_s": 0.117367,
+      "rmse": 0.757524298661472,
+      "spearman": 0.48808561606191003
+    }
+  ],
+  "finished": "2026-12-29T03:37:16+00:00",
+  "hypothesis": "Pool orientations before estimating triple expectations",
+  "id": "27a",
+  "program_sha256": "361dd8d76067b4eaac774dfc63de326c7d2a52615ad7dc20bc0590380e9ff4ce",
+  "rss_kib": 276348,
+  "score": 0.44303249528299754,
+  "source_bytes": 37936
+}

@@ -1,0 +1,103 @@
+{
+  "began": "2026-12-29T03:35:33+00:00",
+  "cv": 0.42016912769744036,
+  "dev": 0.48596577334873287,
+  "elapsed_s": 638.27,
+  "evaluations": [
+    {
+      "chromosomes": [
+        3,
+        5
+      ],
+      "complexity": {
+        "features": 79,
+        "kernel_axes": 40,
+        "landmarks": 300,
+        "slopes": 379
+      },
+      "fit_cpu_s": 0.528759,
+      "fit_wall_s": 0.528754,
+      "model_bytes": 2584633,
+      "n": 2845,
+      "pearson": 0.4149398412005875,
+      "predict_cpu_s": 0.212077,
+      "predict_wall_s": 0.212526,
+      "rmse": 0.7656260858336045,
+      "spearman": 0.40610524787337066
+    },
+    {
+      "chromosomes": [
+        2,
+        4,
+        11
+      ],
+      "complexity": {
+        "features": 79,
+        "kernel_axes": 40,
+        "landmarks": 300,
+        "slopes": 379
+      },
+      "fit_cpu_s": 0.546902,
+      "fit_wall_s": 0.546914,
+      "model_bytes": 2647993,
+      "n": 2647,
+      "pearson": 0.4396169887470266,
+      "predict_cpu_s": 0.182669,
+      "predict_wall_s": 0.18266,
+      "rmse": 0.7563513533939805,
+      "spearman": 0.43099670185866457
+    },
+    {
+      "chromosomes": [
+        9,
+        10,
+        12,
+        15
+      ],
+      "complexity": {
+        "features": 79,
+        "kernel_axes": 40,
+        "landmarks": 300,
+        "slopes": 379
+      },
+      "fit_cpu_s": 0.515972,
+      "fit_wall_s": 0.516103,
+      "model_bytes": 2581433,
+      "n": 2855,
+      "pearson": 0.4162198049449762,
+      "predict_cpu_s": 0.191476,
+      "predict_wall_s": 0.191687,
+      "rmse": 0.7875652985010603,
+      "spearman": 0.4234054333602859
+    },
+    {
+      "chromosomes": [
+        1,
+        7,
+        14
+      ],
+      "complexity": {
+        "features": 79,
+        "kernel_axes": 40,
+        "landmarks": 300,
+        "slopes": 379
+      },
+      "fit_cpu_s": 0.774271,
+      "fit_wall_s": 0.774551,
+      "model_bytes": 3495033,
+      "n": 1849,
+      "pearson": 0.47865647669881745,
+      "predict_cpu_s": 0.115762,
+      "predict_wall_s": 0.115745,
+      "rmse": 0.7582520879652298,
+      "spearman": 0.48596577334873287
+    }
+  ],
+  "finished": "2026-12-29T03:35:38+00:00",
+  "hypothesis": "Centered empirical rank regression with fit-only rescaling",
+  "id": "22a",
+  "program_sha256": "d363ca8b9974a1fe6904e359c16b8b9d36fed41151b1162245416798b1242bf3",
+  "rss_kib": 276312,
+  "score": 0.4421013429145379,
+  "source_bytes": 30760
+}

@@ -1,0 +1,95 @@
+{
+  "began": "2026-12-29T03:29:12+00:00",
+  "cv": 0.39914642534795614,
+  "dev": 0.45825792159908313,
+  "elapsed_s": 254.12,
+  "evaluations": [
+    {
+      "chromosomes": [
+        3,
+        5
+      ],
+      "complexity": {
+        "features": 21,
+        "slopes": 21
+      },
+      "fit_cpu_s": 0.051199,
+      "fit_wall_s": 0.051211,
+      "model_bytes": 700,
+      "n": 2845,
+      "pearson": 0.38626373172228146,
+      "predict_cpu_s": 0.022395,
+      "predict_wall_s": 0.022372,
+      "rmse": 0.7758558729299427,
+      "spearman": 0.37957756314891156
+    },
+    {
+      "chromosomes": [
+        2,
+        4,
+        11
+      ],
+      "complexity": {
+        "features": 21,
+        "slopes": 21
+      },
+      "fit_cpu_s": 0.043315,
+      "fit_wall_s": 0.043302,
+      "model_bytes": 700,
+      "n": 2647,
+      "pearson": 0.4117677505795696,
+      "predict_cpu_s": 0.01939,
+      "predict_wall_s": 0.019374,
+      "rmse": 0.7675022587844381,
+      "spearman": 0.4134820639561189
+    },
+    {
+      "chromosomes": [
+        9,
+        10,
+        12,
+        15
+      ],
+      "complexity": {
+        "features": 21,
+        "slopes": 21
+      },
+      "fit_cpu_s": 0.042124,
+      "fit_wall_s": 0.042195,
+      "model_bytes": 700,
+      "n": 2855,
+      "pearson": 0.3900686742891019,
+      "predict_cpu_s": 0.022223,
+      "predict_wall_s": 0.022208,
+      "rmse": 0.7966342476756858,
+      "spearman": 0.4043796489388379
+    },
+    {
+      "chromosomes": [
+        1,
+        7,
+        14
+      ],
+      "complexity": {
+        "features": 21,
+        "slopes": 21
+      },
+      "fit_cpu_s": 0.066844,
+      "fit_wall_s": 0.066832,
+      "model_bytes": 700,
+      "n": 1849,
+      "pearson": 0.4555388464342947,
+      "predict_cpu_s": 0.014368,
+      "predict_wall_s": 0.014352,
+      "rmse": 0.7696324784930959,
+      "spearman": 0.45825792159908313
+    }
+  ],
+  "finished": "2026-12-29T03:29:14+00:00",
+  "hypothesis": "Strand-equivariant first moments and skew products",
+  "id": "02c",
+  "program_sha256": "037130fbdd2c68784223abe12e427485a4d1260eb6bc536d9d128bac966effd2",
+  "rss_kib": 156132,
+  "score": 0.4188502574316651,
+  "source_bytes": 2081
+}

@@ -1,0 +1,2 @@
+# Python 3.12.14 (CPython). Standard library only.
+# argparse, csv, functools, math. No external packages or downloads.
