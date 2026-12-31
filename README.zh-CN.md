@@ -1,6 +1,6 @@
 # BioHL: 生物学启发式学习
 
-BioHL 探索通用 AI 模型能否将对生物数据的隐性理解转化为显性、可执行、可检验的算法和机制模型。我们使用 GPT-6.3 Astra，在 DNA、RNA 和蛋白质的七项生物学任务上进行启发式学习实验。项目以[翁家翌的 Heuristic Learning](https://trinkle23897.github.io/learning-beyond-gradients/)为方法基础；[life.zip](https://github.com/Open-SSI/life.zip) 是同期探索紧凑型生物学预测程序的相关工作。
+BioHL 探索前沿语言模型能否将对生物数据的隐性理解转化为显性、可执行、可检验的算法和机制模型。我们使用 GPT-6.3 Astra，在 DNA、RNA 和蛋白质的七项生物学任务上进行启发式学习实验。项目以[翁家翌的 Heuristic Learning](https://trinkle23897.github.io/learning-beyond-gradients/)为方法基础；[life.zip](https://github.com/Open-SSI/life.zip) 是同期探索紧凑型生物学预测程序的相关工作。
 
 [English](README.md) · [为什么做 BioHL？](#为什么做-biohl) · [两种策略](#两种启发式学习策略) · [七项任务](#七项任务) · [可复现材料](reproducibility/README.md)
 
@@ -8,7 +8,7 @@ BioHL 探索通用 AI 模型能否将对生物数据的隐性理解转化为显�
 
 我们训练神经网络学习生物学规律，又花大量时间解释模型学到了什么。那为什么不让 AI 直接把这些规律写出来？
 
-随着 DNA、蛋白质等原始生物数据开始进入部分通用模型的训练，我们希望探索如何通过交互，引出模型对生物数据的隐性理解（implicit understanding of biological data）。HL 让模型编写程序、根据实验测量迭代，再冻结程序进行留出评测。除了预测精度，我们也关注它能否提出新的、可证伪的生物学机制假说。
+随着 DNA、蛋白质等原始生物数据开始进入部分前沿语言模型的训练，我们希望探索如何通过交互，引出模型对生物数据的隐性理解（implicit understanding of biological data）。HL 让模型编写程序、根据实验测量迭代，再冻结程序进行留出评测。除了预测精度，我们也关注它能否提出新的、可证伪的生物学机制假说。
 
 ## 两种启发式学习策略
 

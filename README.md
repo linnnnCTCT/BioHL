@@ -1,6 +1,6 @@
 # BioHL: Heuristic Learning for Biology
 
-BioHL explores whether general-purpose AI models can turn their implicit understanding of biological data into executable algorithms and testable mechanistic models. We use GPT-6.3 Astra on seven DNA, RNA and protein benchmarks. The project builds on [Jiayi Weng’s Heuristic Learning](https://trinkle23897.github.io/learning-beyond-gradients/); [life.zip](https://github.com/Open-SSI/life.zip) is concurrent work on compact biological predictors.
+BioHL explores whether frontier language models can turn their implicit understanding of biological data into executable algorithms and testable mechanistic models. We use GPT-6.3 Astra on seven DNA, RNA and protein benchmarks. The project builds on [Jiayi Weng’s Heuristic Learning](https://trinkle23897.github.io/learning-beyond-gradients/); [life.zip](https://github.com/Open-SSI/life.zip) is concurrent work on compact biological predictors.
 
 [中文](README.zh-CN.md) · [Why BioHL?](#why-biohl) · [HL strategies](#two-strategies-for-heuristic-learning) · [Seven tasks](#benchmarks) · [Reproducibility](reproducibility/README.md)
 
@@ -8,7 +8,7 @@ BioHL explores whether general-purpose AI models can turn their implicit underst
 
 We train neural networks to learn biological patterns, then spend considerable effort interpreting what they have learned. Why not ask AI to express those patterns directly?
 
-As raw biological data such as DNA and protein sequences enter the training of some general-purpose models, HL offers a way to probe what they may have learned: write a program, revise it against experimental measurements, and evaluate the frozen program on held-out data. Our goal is to understand when explicit models can match neural predictors and when they can generate falsifiable mechanistic hypotheses.
+As raw biological data such as DNA and protein sequences enter the training of some frontier language models, HL offers a way to probe what they may have learned: write a program, revise it against experimental measurements, and evaluate the frozen program on held-out data. Our goal is to understand when explicit models can match neural predictors and when they can generate falsifiable mechanistic hypotheses.
 
 ## Two strategies for heuristic learning
 
