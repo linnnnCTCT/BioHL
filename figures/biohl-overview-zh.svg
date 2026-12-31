@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="555" viewBox="0 0 1200 555" role="img" aria-label="BioHL workflow and results">
+<rect width="1200" height="555" rx="20" fill="#F8FAFC"/><style>text{font-family:Arial,"Noto Sans CJK SC","PingFang SC",sans-serif;fill:#132638}.title{font-size:27px;font-weight:700}.meta{font-size:16px;fill:#536678}.step{font-size:19px;font-weight:700}.label{font-size:15px}.value{font-size:17px;font-weight:700}</style>
+<text x="38" y="45" class="title" >从隐性理解到可执行规则</text>
+<text x="38" y="73" class="meta" >GPT-6.3 Astra  ·  DNA / RNA / Protein  ·  7 benchmarks</text>
+<rect x="38" y="91" width="260" height="62" rx="8" fill="#E8F2EF" stroke="#B7D8D1"/>
+<text x="51" y="128" class="step" >提出算法或机制假说</text>
+<text x="304" y="127" class="step" >→</text>
+<rect x="326" y="91" width="260" height="62" rx="8" fill="#E8F2EF" stroke="#B7D8D1"/>
+<text x="339" y="128" class="step" >实验测量反馈</text>
+<text x="592" y="127" class="step" >→</text>
+<rect x="614" y="91" width="260" height="62" rx="8" fill="#E8F2EF" stroke="#B7D8D1"/>
+<text x="627" y="128" class="step" >迭代修订并冻结程序</text>
+<text x="880" y="127" class="step" >→</text>
+<rect x="902" y="91" width="260" height="62" rx="8" fill="#E8F2EF" stroke="#B7D8D1"/>
+<text x="915" y="128" class="step" >独立留出评测</text>
+<text x="38" y="182" class="meta" >A  开放式算法探索    •    B  机制驱动建模</text>
+<rect x="38" y="201" width="555" height="322" rx="12" fill="#FFFFFF" stroke="#DDE5EC"/>
+<rect x="607" y="201" width="555" height="322" rx="12" fill="#FFFFFF" stroke="#DDE5EC"/>
+<text x="58" y="235" class="step" >Array Melt · 折叠自由能</text>
+<text x="58" y="259" class="meta" >原文测试集 1,438 条发夹  ·  MAE ↓</text>
+<text x="627" y="235" class="step" >MFASS · 剪接变异效应</text>
+<text x="627" y="259" class="meta" >同一测试集 9,275 条变异  ·  AP ↑</text>
+<text x="58" y="309" class="label" >A · 开放式 HL</text>
+<rect x="253" y="293" width="225" height="22" rx="4" fill="#EDF2F6" stroke="none"/>
+<rect x="253" y="293" width="105.68334481137252" height="22" rx="4" fill="#187B6D" stroke="none"/>
+<text x="493" y="309" class="value" >0.1691</text>
+<text x="58" y="354" class="label" >B · 机制驱动 HL</text>
+<rect x="253" y="338" width="225" height="22" rx="4" fill="#EDF2F6" stroke="none"/>
+<rect x="253" y="338" width="135.67014932465418" height="22" rx="4" fill="#428BBA" stroke="none"/>
+<text x="493" y="354" class="value" >0.2171</text>
+<text x="58" y="399" class="label" >有监督 GNN</text>
+<rect x="253" y="383" width="225" height="22" rx="4" fill="#EDF2F6" stroke="none"/>
+<rect x="253" y="383" width="114.44692247286044" height="22" rx="4" fill="#9CA9B7" stroke="none"/>
+<text x="493" y="399" class="value" >0.1831</text>
+<text x="58" y="444" class="label" >重拟合 Rich</text>
+<rect x="253" y="428" width="225" height="22" rx="4" fill="#EDF2F6" stroke="none"/>
+<rect x="253" y="428" width="204.2177412283386" height="22" rx="4" fill="#9CA9B7" stroke="none"/>
+<text x="493" y="444" class="value" >0.3267</text>
+<text x="627" y="309" class="label" >A · 开放式 HL</text>
+<rect x="822" y="293" width="225" height="22" rx="4" fill="#EDF2F6" stroke="none"/>
+<rect x="822" y="293" width="168.32285638489478" height="22" rx="4" fill="#187B6D" stroke="none"/>
+<text x="1062" y="309" class="value" >0.3741</text>
+<text x="627" y="354" class="label" >AlphaGenome 1</text>
+<rect x="822" y="338" width="225" height="22" rx="4" fill="#EDF2F6" stroke="none"/>
+<rect x="822" y="338" width="212.27811617962206" height="22" rx="4" fill="#9CA9B7" stroke="none"/>
+<text x="1062" y="354" class="value" >0.4717</text>
+<text x="58" y="492" class="meta" >原始划分：A 比 GNN 低 7.66%；B 比 Rich 重拟合低 33.6%</text>
+<text x="627" y="421" class="meta" >原文匹配评测：A 仍低于 AlphaGenome 1</text>
+<text x="627" y="452" class="meta" >不同 LOCO 协议的文献对照见结果页</text>
+<text x="38" y="543" class="meta" >Data: data/scores.csv  ·  Frozen-test aggregate point estimates</text>
+</svg>

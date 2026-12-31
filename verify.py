@@ -14,15 +14,27 @@ DATA = ROOT / "data"
 REVISION = "95fb10b57042037abc42383daf4f50d9159b0987"
 
 # Each overview row is tied to a specific panel, method, reference and metric.
+# Each displayed cell is tied to an explicit archived result. Where one row
+# includes separate historical searches, match the corresponding source panel.
 ROWS = [
-    ("dna/array-melt", "array_melt_test", "dG37_MAE", "Ridge regression", "Archived GNN"),
-    ("dna/mfass", "mfass_test", "AP", "Fitted splice classifier", "AlphaGenome 1"),
-    ("dna/nucleosome", "nucleosome_sequencing", "spearman", "Regression ensemble", "Same-feature ridge"),
-    ("protein/megascale", "megascale_single", "median_protein_spearman",
-     "Fitted sequence predictor", "Sequence-only trees"),
-    ("protein/megascale", "megascale_double", "interaction_MAE", "Fitted interaction model", "Training median"),
-    ("protein/secondary-structure", "secondary_structure", "protein_equal_Q3", "Revised structure rules", "CNN"),
-    ("rna/eternabench", "reactivity", "direction", "Revised reactivity rules", "Initial reactivity rules"),
+    ("dna/array-melt", "array_melt_test", "dG37_MAE", (
+        ("Ridge regression",), ("array_melt_energy:Stem context model",),
+        ("Archived GNN", "array_melt_energy:Rich refit"))),
+    ("dna/mfass", "mfass_test", "AP", (
+        ("Fitted splice classifier",), (), ("AlphaGenome 1",))),
+    ("dna/nucleosome", "nucleosome_sequencing", "spearman", (
+        ("Regression ensemble",), ("nucleosome_rules:Revised physical rule",),
+        ("Same-feature ridge",))),
+    ("protein/megascale", "megascale_single", "median_protein_spearman", (
+        ("Fitted sequence predictor",), ("Stability rules",),
+        ("Sequence-only trees", "Structure-assisted trees"))),
+    ("protein/megascale", "megascale_double", "interaction_MAE", (
+        ("Fitted interaction model",), ("Competition rules",),
+        ("Separate trees", "Training median"))),
+    ("protein/secondary-structure", "secondary_structure", "protein_equal_Q3", (
+        (), ("Revised structure rules",), ("CNN", "Initial structure rules"))),
+    ("rna/eternabench", "reactivity", "direction", (
+        (), ("Revised reactivity rules",), ("Initial reactivity rules", "Calibrated EternaFold B"))),
 ]
 PAGES = ("README.md", "README.zh-CN.md")
 LOCO = ("Sequence ensemble", "Splice competition model")
@@ -169,10 +181,10 @@ def check_pages(scores, designs):
     for name in PAGES:
         body = (ROOT / name).read_text(encoding="utf-8")
         rows = table_rows(body)
-        bench = [r for r in rows if len(r) == 6 and "](results/" in r[1]]
+        bench = [r for r in rows if len(r) == 7 and "](results/" in r[1]]
         require(len(bench) == len(ROWS), f"{name}: expected seven results")
-        for row, (slug, panel, metric, method, ref) in zip(bench, ROWS):
-            domain, link, size, title, actual, other = row
+        for row, (slug, panel, metric, groups) in zip(bench, ROWS):
+            domain, link, size, title, *cells = row
             n, _, better = designs[panel, metric]
             require(f"(results/{slug}.md" in link and size.split()[0] == f"{n:,}", name + link)
             expected_domain = slug.split("/")[0]
@@ -181,10 +193,25 @@ def check_pages(scores, designs):
             require(domain.lower() == expected_domain, link)
             require(title.endswith("↑" if better == "higher" else "↓"), name + title)
             fmt = ".2%" if metric in {"protein_equal_Q3", "direction"} else ".4f"
-            for cell, model in [(actual, method), (other, ref)]:
-                require(cell.split("<br>")[0].strip("*") == format(scores[panel, metric, model], fmt), name + model)
-                if name == PAGES[0]:
-                    require(model.lower() in cell.lower(), name + model)
+            def resolve(spec):
+                p, m = spec.split(":", 1) if ":" in spec else (panel, spec)
+                return scores[p, metric, m], m
+            winner = (max if better == "higher" else min)(
+                resolve(spec)[0] for group in groups for spec in group)
+            for cell, group in zip(cells, groups):
+                if not group:
+                    require(cell == "—", name + link + ": untested")
+                    continue
+                fields = cell.split("<br>")
+                require(len(fields) == 2 * len(group), name + link + ": column shape")
+                for i, spec in enumerate(group):
+                    value, model = resolve(spec)
+                    expected_cell = format(value, fmt)
+                    if value == winner:
+                        expected_cell = "**" + expected_cell + "**"
+                    require(fields[2*i] == expected_cell, f"{name}: {model} value/bold")
+                    if name == PAGES[0]:
+                        require(model.lower() in fields[2*i+1].lower(), name + model)
         for method, en, cn in zip(LOCO, ("Open-ended HL", "Mechanism-driven HL"),
                                   ("开放式算法探索", "机制驱动建模")):
             label = en if name == PAGES[0] else cn
@@ -241,6 +268,7 @@ def check_links_and_figures():
                 require(anchor in ids, f"{doc.name}: bad anchor {href}")
     draw = runpy.run_path(str(ROOT / "figures/draw.py"))["all_figures"]
     figures = dict(draw())
+    figures.update(runpy.run_path(str(ROOT / "figures/overview.py"))["all_figures"]())
     for filename, svg in figures.items():
         image = ROOT / "figures" / filename
         require(image.read_text(encoding="utf-8") == svg, f"Outdated figure: {image}")
@@ -249,6 +277,7 @@ def check_links_and_figures():
         intro = body.split("\n\n")[1]
         require("https://trinkle23897.github.io/learning-beyond-gradients/" in intro and
                 "https://github.com/Open-SSI/life.zip" in intro, f"{name}: missing attribution")
+        require(f"](figures/biohl-overview-{lang}.svg)" in body, f"{name}: overview figure")
         for topic, slug in (("Array Melt", "array-melt"), ("MFASS", "mfass")):
             section = body.split("## " + topic + " · ", 1)[1].split("\n## ", 1)[0]
             chart = f"{slug}-iterations-{lang}.svg"

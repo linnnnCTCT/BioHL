@@ -1,6 +1,6 @@
 # Reproducibility / 复现材料
 
-This directory contains curated historical recovery artifacts for the seven BioHL benchmarks. Actual archived artifacts are distinguished from new *replays of frozen programs*. No new candidate search or test selection was performed. Raw assay records are fetched or reconstructed from their original source where permitted, not rehosted here. This is a curated release candidate. The release manifest documents link and privacy edits separately from the original study evidence.
+This directory contains curated historical recovery artifacts for the seven BioHL benchmarks. Actual archived artifacts are distinguished from new *replays of frozen programs*. No new candidate search or test selection was performed. Raw assay records are fetched or reconstructed from their original source where permitted, not rehosted here. This is a curated public reference snapshot. The release manifest documents link and privacy edits separately from the original study evidence.
 
 | Benchmark | Original program and parameters | Data construction and membership | Row predictions / evaluation | Actual task and iteration evidence |
 |---|---|---|---|---|
@@ -22,4 +22,4 @@ Original verified means the actual bytes or preserved digest were checked, with 
 
 逐任务查看上表的原始程序、数据构建、预测与评测、Prompt/Skill/迭代轨迹。Array Melt 可以从原始公共数据重建划分并精确重放冻结模型；MFASS V33 可以交叉核对原始逐样本 TEST 预测，R1-REF 重放全部 112 项指标；MegaScale 单突变可依据原真实 TEST 分数独立复算。核小体、双突变、蛋白二级结构、RNA 各自的审核边界和受限/缺失原件在任务页面注明，不能当作完整端到端复现。
 
-不重新托管原始测量表、隐私映射、凭据或平台内部指令。当前为私有仓库的可复现材料整理，公开之前须完成相应源数据和历史产物的许可核查。
+不重新托管原始测量表、隐私映射、凭据或平台内部指令。本目录是公开参考快照。原始数据和历史产物仍遵循各自的授权范围；详见仓库许可说明。

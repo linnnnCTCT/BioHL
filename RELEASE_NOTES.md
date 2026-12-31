@@ -1,4 +1,4 @@
-# BioHL release candidate
+# BioHL public reference snapshot
 
 Source: current BioHL main, commit 3949eed17f5dbc655631d4dea2afbad8c987117b. The exact preceding snapshot was reconstructed from its Git tree; three current files were overlaid and matched their published Git object hashes. This package contains a standalone file snapshot without the research repository's Git history, unrelated branches, remote configuration or author email metadata.
 
@@ -13,8 +13,12 @@ All numeric scores, final predictor programs and parameters are unchanged. Histo
 - Secondary structure: published structural inputs are retrieved from the original source; sealed author rules, individual records and outputs remain excluded under the study protocol.
 - EternaBench: https://github.com/eternagame/EternaBench (MIT software; external data have separate terms), https://doi.org/10.1038/s41592-022-01605-0. The original licence notice and aggregate-only results scope are preserved; no private test labels, per-item test outputs or custody keys are intended to be distributed.
 
-Publicly accessible source data do not automatically grant republication rights. This candidate preserves original source acknowledgements and third-party notices, excludes the restricted staging branch, and does not include the source repository's Git history. It does not grant a licence over third-party material. The owner must approve the licence, confirm ownership/employer obligations and any outstanding permission scope before public release. The archive remains a private review candidate.
+Publicly accessible source data do not automatically grant republication rights. This public snapshot preserves original source acknowledgements and third-party notices, excludes the restricted staging branch, and does not include the source repository's Git history. It does not grant a licence over third-party material. Publication of the snapshot does not grant additional reuse rights. The licence for original BioHL material remains pending; third-party rights and outstanding permissions are unchanged.
 
 ## Verification
 
-Run python3 verify.py at the repository root to verify aggregate scores, references, figures and documentation links. Each study's reconstruction and replay coverage is documented separately.
+Run python3 verify.py at the repository root to verify aggregate scores, references, figures and documentation links. This is a reporting consistency check, not an end-to-end inference run. Each study's reconstruction and replay coverage is documented separately.
+
+## Public documentation update (2026-12-31)
+
+The two overview pages, summary figure and aggregate verifier were revised together to show both HL strategies, same-test comparisons and separately reported literature results. No data tables, historical predictions, fitted parameters or original experiment logs were modified. New documentation/figure records in RELEASE_CHANGES.tsv use the previous public snapshot as source (a dash denotes a newly created file).
